@@ -1,4 +1,4 @@
-Get first value in [entries] that satisfies the test, like [Array.find()].
+Get first value in [entries] that satisfies a test, like [Array.find()].
 
 ```javascript
 const find = require('@extra-entries/find');

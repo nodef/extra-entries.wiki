@@ -1,4 +1,4 @@
-Check if atleast one value in [entries] passes the test, like [Array.some()].
+Check if atleast one value in [entries] passes a test, like [Array.some()].
 
 ```javascript
 const some = require('@extra-entries/some');

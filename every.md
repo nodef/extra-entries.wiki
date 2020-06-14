@@ -1,4 +1,4 @@
-Check if all values in [entries] satisfy the test, like [Array.every()].
+Check if all values in [entries] satisfy a test, like [Array.every()].
 
 ```javascript
 const every = require('@extra-entries/every');

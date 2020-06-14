@@ -1,4 +1,4 @@
-Filter values in [entries] that pass the test, like [Array.filter()].
+Filter values in [entries] that pass a test, like [Array.filter()].
 
 ```javascript
 const filter = require('@extra-entries/filter');
