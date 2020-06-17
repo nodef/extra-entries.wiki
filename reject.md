@@ -3,10 +3,9 @@ Discards entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-entries.reject(x, fn, [ths]);
-// x:   entries
-// fn:  test function (v, k, x)
-// ths: this argument
+entries.reject(x, ft);
+// x:  entries
+// ft: test function (v, k, x)
 ```
 
 ```javascript
@@ -42,3 +41,10 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/reject
 [:moon:]: https://www.npmjs.com/package/@extra-entries/reject.min
 [:ledger:]: https://unpkg.com/@extra-entries/reject/
+[reject]: https://github.com/nodef/extra-entries/wiki/reject
+[reject$]: https://github.com/nodef/extra-entries/wiki/reject$
+[map]: https://github.com/nodef/extra-entries/wiki/map
+[reduce]: https://github.com/nodef/extra-entries/wiki/reduce
+[filter]: https://github.com/nodef/extra-entries/wiki/filter
+[filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
+[rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt

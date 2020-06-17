@@ -28,3 +28,5 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/shift
 [:moon:]: https://www.npmjs.com/package/@extra-entries/shift.min
 [:ledger:]: https://unpkg.com/@extra-entries/shift/
+[shift]: https://github.com/nodef/extra-entries/wiki/shift
+[shift$]: https://github.com/nodef/extra-entries/wiki/shift$

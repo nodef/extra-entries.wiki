@@ -2,9 +2,9 @@ Lists cartesian product of entries. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-entries.cartesianProduct(xs, fn);
+entries.cartesianProduct(xs, fm);
 // xs: n entries
-// fn: map function (vs, i)
+// fm: map function (vs, i)
 ```
 
 ```javascript
@@ -48,3 +48,5 @@ var y = [['d', 10], ['e', 20]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/cartesian-product.min
 [:ledger:]: https://unpkg.com/@extra-entries/cartesian-product/
 [:vhs:]: https://asciinema.org/a/340297
+[cartesianProduct]: https://github.com/nodef/extra-entries/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-entries/wiki/zip

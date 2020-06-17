@@ -23,3 +23,6 @@ var x = [['a', 1], ['b', 2], ['c', 3]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/values
 [:moon:]: https://www.npmjs.com/package/@extra-entries/values.min
 [:ledger:]: https://unpkg.com/@extra-entries/values/
+[value]: https://github.com/nodef/extra-entries/wiki/value
+[values]: https://github.com/nodef/extra-entries/wiki/values
+[isValue]: https://github.com/nodef/extra-entries/wiki/isValue

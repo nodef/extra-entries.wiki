@@ -32,3 +32,6 @@ entries.max(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-entries/max
 [:moon:]: https://www.npmjs.com/package/@extra-entries/max.min
 [:ledger:]: https://unpkg.com/@extra-entries/max/
+[min]: https://github.com/nodef/extra-entries/wiki/min
+[max]: https://github.com/nodef/extra-entries/wiki/max
+[range]: https://github.com/nodef/extra-entries/wiki/range

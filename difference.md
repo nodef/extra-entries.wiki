@@ -36,3 +36,9 @@ var y = [['b', -2], ['d', -4]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/difference.min
 [:ledger:]: https://unpkg.com/@extra-entries/difference/
 [:vhs:]: https://asciinema.org/a/340302
+[difference]: https://github.com/nodef/extra-entries/wiki/difference
+[difference$]: https://github.com/nodef/extra-entries/wiki/difference$
+[union]: https://github.com/nodef/extra-entries/wiki/union
+[intersection]: https://github.com/nodef/extra-entries/wiki/intersection
+[symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint

@@ -3,9 +3,9 @@ Finds values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-entries.findAll(x, fn);
+entries.findAll(x, ft);
 // x:  entries
-// fn: test function (v, k, x)
+// ft: test function (v, k, x)
 ```
 
 ```javascript
@@ -30,3 +30,7 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/find-all
 [:moon:]: https://www.npmjs.com/package/@extra-entries/find-all.min
 [:ledger:]: https://unpkg.com/@extra-entries/find-all/
+[find]: https://github.com/nodef/extra-entries/wiki/find
+[findAll]: https://github.com/nodef/extra-entries/wiki/findAll
+[search]: https://github.com/nodef/extra-entries/wiki/search
+[searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue

@@ -2,9 +2,9 @@ Finds key of first entry not passing a test. [:running:] [:vhs:] [:package:] [:m
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-entries.scanWhile(x, fn);
+entries.scanWhile(x, ft);
 // x:  entries
-// fn: test function (v, k, x)
+// ft: test function (v, k, x)
 ```
 
 ```javascript
@@ -29,3 +29,5 @@ entries.scanWhile(x, v => v % 8 !== 0);
 [:package:]: https://www.npmjs.com/package/@extra-entries/scan-while
 [:moon:]: https://www.npmjs.com/package/@extra-entries/scan-while.min
 [:ledger:]: https://unpkg.com/@extra-entries/scan-while/
+[scanWhile]: https://github.com/nodef/extra-entries/wiki/scanWhile
+[scanUntil]: https://github.com/nodef/extra-entries/wiki/scanUntil

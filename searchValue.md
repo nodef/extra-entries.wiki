@@ -35,3 +35,6 @@ entries.searchValue(x, 2, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-entries/search-value
 [:moon:]: https://www.npmjs.com/package/@extra-entries/search-value.min
 [:ledger:]: https://unpkg.com/@extra-entries/search-value/
+[searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
+[searchValueAll]: https://github.com/nodef/extra-entries/wiki/searchValueAll
+[search]: https://github.com/nodef/extra-entries/wiki/search

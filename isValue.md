@@ -33,3 +33,6 @@ entries.isValue(x, 3, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-value
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-value.min
 [:ledger:]: https://unpkg.com/@extra-entries/is-value/
+[value]: https://github.com/nodef/extra-entries/wiki/value
+[values]: https://github.com/nodef/extra-entries/wiki/values
+[isValue]: https://github.com/nodef/extra-entries/wiki/isValue

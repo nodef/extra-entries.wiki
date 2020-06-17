@@ -2,9 +2,9 @@ Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [some], [every].
 
 ```javascript
-entries.some(x, fn);
+entries.some(x, ft);
 // x:  entries
-// fn: test function (v, k, x)
+// ft: test function (v, k, x)
 ```
 
 ```javascript
@@ -29,3 +29,5 @@ entries.some(x, v => v < 0);
 [:package:]: https://www.npmjs.com/package/@extra-entries/some
 [:moon:]: https://www.npmjs.com/package/@extra-entries/some.min
 [:ledger:]: https://unpkg.com/@extra-entries/some/
+[some]: https://github.com/nodef/extra-entries/wiki/some
+[every]: https://github.com/nodef/extra-entries/wiki/every

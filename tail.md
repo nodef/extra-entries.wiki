@@ -28,3 +28,5 @@ var x = [['a', 1]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/tail
 [:moon:]: https://www.npmjs.com/package/@extra-entries/tail.min
 [:ledger:]: https://unpkg.com/@extra-entries/tail/
+[head]: https://github.com/nodef/extra-entries/wiki/head
+[tail]: https://github.com/nodef/extra-entries/wiki/tail

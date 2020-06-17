@@ -30,3 +30,7 @@ var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/set
 [:moon:]: https://www.npmjs.com/package/@extra-entries/set.min
 [:ledger:]: https://unpkg.com/@extra-entries/set/
+[set]: https://github.com/nodef/extra-entries/wiki/set
+[set$]: https://github.com/nodef/extra-entries/wiki/set$
+[get]: https://github.com/nodef/extra-entries/wiki/get
+[remove]: https://github.com/nodef/extra-entries/wiki/remove

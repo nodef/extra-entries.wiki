@@ -2,9 +2,9 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-entries.partitionAs(x, fn);
+entries.partitionAs(x, fm);
 // x:  entries
-// fn: map function (v, k, x)
+// fm: map function (v, k, x)
 ```
 
 ```javascript
@@ -35,3 +35,5 @@ entries.partitionAs(x, v => v % 3);
 [:package:]: https://www.npmjs.com/package/@extra-entries/partition-as
 [:moon:]: https://www.npmjs.com/package/@extra-entries/partition-as.min
 [:ledger:]: https://unpkg.com/@extra-entries/partition-as/
+[partition]: https://github.com/nodef/extra-entries/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-entries/wiki/partitionAs

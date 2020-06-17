@@ -3,9 +3,9 @@ Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-entries.search(x, fn);
+entries.search(x, ft);
 // x:  entries
-// fn: test function (v, k, x)
+// ft: test function (v, k, x)
 ```
 
 ```javascript
@@ -30,3 +30,7 @@ entries.search(x, v => v === 4);
 [:package:]: https://www.npmjs.com/package/@extra-entries/search
 [:moon:]: https://www.npmjs.com/package/@extra-entries/search.min
 [:ledger:]: https://unpkg.com/@extra-entries/search/
+[search]: https://github.com/nodef/extra-entries/wiki/search
+[searchAll]: https://github.com/nodef/extra-entries/wiki/searchAll
+[find]: https://github.com/nodef/extra-entries/wiki/find
+[searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue

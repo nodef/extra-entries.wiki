@@ -33,3 +33,6 @@ entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-entry
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-entry.min
 [:ledger:]: https://unpkg.com/@extra-entries/is-entry/
+[entry]: https://github.com/nodef/extra-entries/wiki/entry
+[entries]: https://github.com/nodef/extra-entries/wiki/entries
+[isEntry]: https://github.com/nodef/extra-entries/wiki/isEntry

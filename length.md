@@ -24,3 +24,5 @@ entries.length(x);
 [:package:]: https://www.npmjs.com/package/@extra-entries/length
 [:moon:]: https://www.npmjs.com/package/@extra-entries/length.min
 [:ledger:]: https://unpkg.com/@extra-entries/length/
+[size]: https://github.com/nodef/extra-entries/wiki/size
+[isEmpty]: https://github.com/nodef/extra-entries/wiki/isEmpty

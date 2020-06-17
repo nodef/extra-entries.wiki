@@ -30,3 +30,5 @@ entries.isEmpty(x);
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-empty
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-empty.min
 [:ledger:]: https://unpkg.com/@extra-entries/is-empty/
+[size]: https://github.com/nodef/extra-entries/wiki/size
+[isEmpty]: https://github.com/nodef/extra-entries/wiki/isEmpty

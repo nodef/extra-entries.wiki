@@ -30,3 +30,5 @@ entries.head(x, ['', -1]);
 [:package:]: https://www.npmjs.com/package/@extra-entries/head
 [:moon:]: https://www.npmjs.com/package/@extra-entries/head.min
 [:ledger:]: https://unpkg.com/@extra-entries/head/
+[head]: https://github.com/nodef/extra-entries/wiki/head
+[tail]: https://github.com/nodef/extra-entries/wiki/tail

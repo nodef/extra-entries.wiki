@@ -27,3 +27,6 @@ entries.value(x, 0.5);
 [:package:]: https://www.npmjs.com/package/@extra-entries/value
 [:moon:]: https://www.npmjs.com/package/@extra-entries/value.min
 [:ledger:]: https://unpkg.com/@extra-entries/value/
+[value]: https://github.com/nodef/extra-entries/wiki/value
+[values]: https://github.com/nodef/extra-entries/wiki/values
+[isValue]: https://github.com/nodef/extra-entries/wiki/isValue

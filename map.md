@@ -3,9 +3,9 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-entries.map(x, fn);
+entries.map(x, fm);
 // x:  entries
-// fn: map function (v, k, x)
+// fm: map function (v, k, x)
 ```
 
 ```javascript
@@ -29,3 +29,10 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/map
 [:moon:]: https://www.npmjs.com/package/@extra-entries/map.min
 [:ledger:]: https://unpkg.com/@extra-entries/map/
+[map]: https://github.com/nodef/extra-entries/wiki/map
+[map$]: https://github.com/nodef/extra-entries/wiki/map$
+[reduce]: https://github.com/nodef/extra-entries/wiki/reduce
+[filter]: https://github.com/nodef/extra-entries/wiki/filter
+[filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
+[reject]: https://github.com/nodef/extra-entries/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt

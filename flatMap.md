@@ -2,9 +2,10 @@ Flattens nested entries, using map function. [:running:] [:vhs:] [:package:] [:m
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-entries.flatMap(x, [fn]);
+entries.flatMap(x, [fm], [ft]);
 // x:  nested entries
-// fn: map function (v, k, x)
+// fm: map function (v, k, x)
+// ft: test function (v, k, x)
 ```
 
 ```javascript
@@ -59,3 +60,5 @@ entries.flatMap(x, v => entries.flat(v));
 [:package:]: https://www.npmjs.com/package/@extra-entries/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-entries/flat-map.min
 [:ledger:]: https://unpkg.com/@extra-entries/flat-map/
+[flat]: https://github.com/nodef/extra-entries/wiki/flat
+[flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap

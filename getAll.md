@@ -29,3 +29,6 @@ entries.getAll(x, ['e']);
 [:package:]: https://www.npmjs.com/package/@extra-entries/get-all
 [:moon:]: https://www.npmjs.com/package/@extra-entries/get-all.min
 [:ledger:]: https://unpkg.com/@extra-entries/get-all/
+[get]: https://github.com/nodef/extra-entries/wiki/get
+[set]: https://github.com/nodef/extra-entries/wiki/set
+[remove]: https://github.com/nodef/extra-entries/wiki/remove

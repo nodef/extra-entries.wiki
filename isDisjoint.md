@@ -30,3 +30,8 @@ entries.isDisjoint(x, y);
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-disjoint.min
 [:ledger:]: https://unpkg.com/@extra-entries/is-disjoint/
+[union]: https://github.com/nodef/extra-entries/wiki/union
+[intersection]: https://github.com/nodef/extra-entries/wiki/intersection
+[difference]: https://github.com/nodef/extra-entries/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint

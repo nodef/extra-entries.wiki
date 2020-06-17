@@ -2,9 +2,10 @@ Flattens nested entries to given depth. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-entries.flat(x, [dep]);
-// x:   nested entries
-// dep: maximum depth (-1)
+entries.flat(x, [n], [ft]);
+// x:  nested entries
+// n:  maximum depth (-1 => all)
+// ft: test function (v, k, x)
 ```
 
 ```javascript
@@ -59,3 +60,5 @@ entries.flat(x, 2);
 [:package:]: https://www.npmjs.com/package/@extra-entries/flat
 [:moon:]: https://www.npmjs.com/package/@extra-entries/flat.min
 [:ledger:]: https://unpkg.com/@extra-entries/flat/
+[flat]: https://github.com/nodef/extra-entries/wiki/flat
+[flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap

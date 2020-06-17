@@ -3,10 +3,10 @@ Gives entries present in any entries. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-entries.union(x, y, [fn]);
+entries.union(x, y, [fc]);
 // x:  entries
 // y:  another entries
-// fn: combine function (a, b)
+// fc: combine function (a, b)
 ```
 
 ```javascript
@@ -35,3 +35,9 @@ var y = [['b', 20], ['c', 30], ['d', 40]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/union
 [:moon:]: https://www.npmjs.com/package/@extra-entries/union.min
 [:ledger:]: https://unpkg.com/@extra-entries/union/
+[union]: https://github.com/nodef/extra-entries/wiki/union
+[union$]: https://github.com/nodef/extra-entries/wiki/union$
+[intersection]: https://github.com/nodef/extra-entries/wiki/intersection
+[difference]: https://github.com/nodef/extra-entries/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint

@@ -30,3 +30,5 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/swap
 [:moon:]: https://www.npmjs.com/package/@extra-entries/swap.min
 [:ledger:]: https://unpkg.com/@extra-entries/swap/
+[swap]: https://github.com/nodef/extra-entries/wiki/swap
+[swap$]: https://github.com/nodef/extra-entries/wiki/swap$

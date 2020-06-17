@@ -34,3 +34,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/submap
 [:moon:]: https://www.npmjs.com/package/@extra-entries/submap.min
 [:ledger:]: https://unpkg.com/@extra-entries/submap/
+[subobject]: https://github.com/nodef/extra-entries/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-entries/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-entries/wiki/isSubobject

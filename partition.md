@@ -2,9 +2,9 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-entries.partition(x, fn);
+entries.partition(x, ft);
 // x:  entries
-// fn: test function (v, k, x)
+// ft: test function (v, k, x)
 // --> [satisfies, doesnt]
 ```
 
@@ -29,3 +29,5 @@ entries.partition(x, v => v % 2 == 1).map(x => [...x]);
 [:package:]: https://www.npmjs.com/package/@extra-entries/partition
 [:moon:]: https://www.npmjs.com/package/@extra-entries/partition.min
 [:ledger:]: https://unpkg.com/@extra-entries/partition/
+[partition]: https://github.com/nodef/extra-entries/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-entries/wiki/partitionAs

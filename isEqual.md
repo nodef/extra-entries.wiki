@@ -2,7 +2,7 @@ Checks if two maps are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Similar: [compare], [isEqual].
 
 ```javascript
-map.isEqual(x, y, [fc], [fm]);
+entries.isEqual(x, y, [fc], [fm]);
 // x:  a map
 // y:  another map
 // fc: compare function (a, b)
@@ -35,3 +35,9 @@ entries.isEqual(x, y, null, v => v % 10);
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 
 [:vhs:]: https://asciinema.org/a/339023
+[compare]: https://github.com/nodef/extra-entries/wiki/compare
+[isEqual]: https://github.com/nodef/extra-entries/wiki/isEqual
+[:running:]: https://npm.runkit.com/@extra-entries/is-equal
+[:package:]: https://www.npmjs.com/package/@extra-entries/is-equal
+[:moon:]: https://www.npmjs.com/package/@extra-entries/is-equal.min
+[:ledger:]: https://unpkg.com/@extra-entries/is-equal/

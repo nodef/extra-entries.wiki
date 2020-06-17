@@ -1,10 +1,10 @@
-Compares two maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Compares two entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [compare], [isEqual].
 
 ```javascript
-map.compare(x, y, [fc], [fm]);
-// x:  a map
-// y:  another map
+entries.compare(x, y, [fc], [fm]);
+// x:  entries
+// y:  another entries
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 // --> x=y: 0, otherwise: -ve/+ve
@@ -40,3 +40,9 @@ entries.compare(x, y, null, v => Math.abs(v));
 - [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
 
 [:vhs:]: https://asciinema.org/a/338989
+[compare]: https://github.com/nodef/extra-entries/wiki/compare
+[isEqual]: https://github.com/nodef/extra-entries/wiki/isEqual
+[:running:]: https://npm.runkit.com/@extra-entries/compare
+[:package:]: https://www.npmjs.com/package/@extra-entries/compare
+[:moon:]: https://www.npmjs.com/package/@extra-entries/compare.min
+[:ledger:]: https://unpkg.com/@extra-entries/compare/

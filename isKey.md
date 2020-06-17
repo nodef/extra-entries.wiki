@@ -28,3 +28,6 @@ entries.isKey(x, 'c');
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-key
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-key.min
 [:ledger:]: https://unpkg.com/@extra-entries/is-key/
+[key]: https://github.com/nodef/extra-entries/wiki/key
+[keys]: https://github.com/nodef/extra-entries/wiki/keys
+[isKey]: https://github.com/nodef/extra-entries/wiki/isKey

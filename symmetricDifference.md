@@ -35,3 +35,8 @@ var y = [['d', 40], ['e', 50], ['f', 60]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-entries/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-entries/symmetric-difference/
+[union]: https://github.com/nodef/extra-entries/wiki/union
+[intersection]: https://github.com/nodef/extra-entries/wiki/intersection
+[difference]: https://github.com/nodef/extra-entries/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
+[isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint

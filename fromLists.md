@@ -23,3 +23,5 @@ var ls = [['a', 'b', 'c'], [1, 2, 3]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/from-lists
 [:moon:]: https://www.npmjs.com/package/@extra-entries/from-lists.min
 [:ledger:]: https://unpkg.com/@extra-entries/from-lists/
+[from]: https://github.com/nodef/extra-entries/wiki/from
+[fromLists]: https://github.com/nodef/extra-entries/wiki/fromLists

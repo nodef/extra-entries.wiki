@@ -29,3 +29,5 @@ entries.unionKeys(x, y);
 [:package:]: https://www.npmjs.com/package/@extra-entries/union-keys
 [:moon:]: https://www.npmjs.com/package/@extra-entries/union-keys.min
 [:ledger:]: https://unpkg.com/@extra-entries/union-keys/
+[unionKeys]: https://github.com/nodef/extra-entries/wiki/unionKeys
+[intersectionKeys]: https://github.com/nodef/extra-entries/wiki/intersectionKeys

@@ -38,3 +38,6 @@ entries.isSubmap(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-submap
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-submap.min
 [:ledger:]: https://unpkg.com/@extra-entries/is-submap/
+[subobject]: https://github.com/nodef/extra-entries/wiki/subobject
+[subobjects]: https://github.com/nodef/extra-entries/wiki/subobjects
+[isSubobject]: https://github.com/nodef/extra-entries/wiki/isSubobject

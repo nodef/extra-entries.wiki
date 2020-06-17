@@ -2,9 +2,9 @@ Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Alternatives: [count], [countAs].
 
 ```javascript
-entries.count(x, fn);
+entries.count(x, ft);
 // x:  a map
-// fn: test function (v, k, x)
+// ft: test function (v, k, x)
 ```
 
 ```javascript
@@ -30,3 +30,5 @@ entries.count(x, v => v % 2 === 0);
 [:moon:]: https://www.npmjs.com/package/@extra-entries/count.min
 [:ledger:]: https://unpkg.com/@extra-entries/count/
 [:vhs:]: https://asciinema.org/a/340300
+[count]: https://github.com/nodef/extra-entries/wiki/count
+[countAs]: https://github.com/nodef/extra-entries/wiki/countAs
