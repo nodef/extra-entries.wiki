@@ -1,5 +1,5 @@
 Checks if entries has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [entry], [entries], [isEntry].
+> Similar: [entry], [isEntry].
 
 ```javascript
 entries.isEntry(x, e, [fc], [fm]);
@@ -33,6 +33,5 @@ entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-entry.min
 [:ledger:]: https://unpkg.com/@extra-entries/is-entry/
 [entry]: https://github.com/nodef/extra-entries/wiki/entry
-[entries]: https://github.com/nodef/extra-entries/wiki/entries
 [isEntry]: https://github.com/nodef/extra-entries/wiki/isEntry
 [:vhs:]: https://asciinema.org/a/340369
