@@ -11,12 +11,12 @@ entries.take(x, [n]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.take(x, 2);
-// Map(2) { 'a' => 1, 'b' => 2 }
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+[...entries.take(x, 2)];
+// [ [ 'a', 1 ], [ 'b', 2 ] ]
 
-map.take(x, 3);
-// Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
+[...entries.take(x, 3)];
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
 ```
 
 ### references

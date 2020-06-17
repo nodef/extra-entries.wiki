@@ -12,13 +12,13 @@ entries.union(x, y, [fn]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-var y = new Map([['b', 20], ['c', 30], ['d', 40]]);
-map.union(x, y);
-// Map(4) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 40 }
+var x = [['a', 1], ['b', 2], ['c', 3]];
+var y = [['b', 20], ['c', 30], ['d', 40]];
+[...entries.union(x, y)];
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 40 ] ]
 
-map.union(x, y, (a, b) => b);
-// Map(4) { 'a' => 1, 'b' => 20, 'c' => 30, 'd' => 40 }
+[...entries.union(x, y, (a, b) => b)];
+// [ [ 'a', 1 ], [ 'b', 20 ], [ 'c', 30 ], [ 'd', 40 ] ]
 ```
 
 ### references

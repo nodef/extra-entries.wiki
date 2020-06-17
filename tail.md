@@ -9,13 +9,13 @@ entries.tail(x);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.tail(x);
-// Map(2) { 'b' => 2, 'c' => 3 }
+var x = [['a', 1], ['b', 2], ['c', 3]];
+[...entries.tail(x)];
+// [ [ 'b', 2 ], [ 'c', 3 ] ]
 
-var x = new Map([['a', 1]]);
-map.tail(x);
-// Map(0) {}
+var x = [['a', 1]];
+[...entries.tail(x)];
+// []
 ```
 
 ### references

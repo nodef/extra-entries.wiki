@@ -10,14 +10,14 @@ entries.symmetricDifference(x, y);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-var y = new Map([['c', 30], ['d', 40], ['e', 50], ['f', 60]]);
-map.symmetricDifference(x, y);
-// Map(4) { 'a' => 1, 'b' => 2, 'e' => 50, 'f' => 60 }
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var y = [['c', 30], ['d', 40], ['e', 50], ['f', 60]];
+[...entries.symmetricDifference(x, y)];
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'e', 50 ], [ 'f', 60 ] ]
 
-var y = new Map([['d', 40], ['e', 50], ['f', 60]]);
-map.symmetricDifference(x, y);
-// Map(5) { 'a' => 1, 'b' => 2, 'c' => 3, 'e' => 50, 'f' => 60 }
+var y = [['d', 40], ['e', 50], ['f', 60]];
+[...entries.symmetricDifference(x, y)];
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'e', 50 ], [ 'f', 60 ] ]
 ```
 
 ### references
