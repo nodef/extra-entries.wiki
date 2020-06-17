@@ -10,7 +10,7 @@ entries.union(x, y, [fn]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 var y = new Map([['b', 20], ['c', 30], ['d', 40]]);

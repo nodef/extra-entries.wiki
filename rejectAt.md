@@ -9,7 +9,7 @@ entries.rejectAt(x, ks);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
 map.rejectAt(x, ['a', 'c', 'e']);

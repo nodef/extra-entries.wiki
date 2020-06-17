@@ -10,7 +10,7 @@ entries.isEntry(x, e, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
 map.isEntry(x, ['c', 3]);

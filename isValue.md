@@ -10,7 +10,7 @@ entries.isValue(x, v, [fc], [fm]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
 map.isValue(x, 3);

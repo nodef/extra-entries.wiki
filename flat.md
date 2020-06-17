@@ -8,7 +8,7 @@ entries.flat(x, [dep]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([
   ['ab', new Map([

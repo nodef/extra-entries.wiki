@@ -8,7 +8,7 @@ entries.symmetricDifference(x, y);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
 var y = new Map([['c', 30], ['d', 40], ['e', 50], ['f', 60]]);

@@ -9,7 +9,7 @@ map.concat$(x, ...ys);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([['a', 1], ['b', 2]]);
 var y = new Map([['c', 3], ['d', 4]]);

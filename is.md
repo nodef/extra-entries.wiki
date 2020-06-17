@@ -6,7 +6,7 @@ entries.is(v);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 map.is(new Map([['a', 1], ['b', 2]]));
 // true

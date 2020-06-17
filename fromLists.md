@@ -7,7 +7,7 @@ entries.fromLists(ls);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var ls = [['a', 'b', 'c'], [1, 2, 3]];
 map.fromLists(ls);

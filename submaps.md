@@ -8,7 +8,7 @@ entries.submaps(x, [n]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([['a', 1], ['b', 2]]);
 [...map.submaps(x)];

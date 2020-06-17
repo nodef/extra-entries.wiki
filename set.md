@@ -10,7 +10,7 @@ entries.set(x, k, v);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
 map.set(x, 'b', 40);

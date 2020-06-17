@@ -9,7 +9,7 @@ entries.search(x, fn);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 2]]);
 map.search(x, v => v === 2);

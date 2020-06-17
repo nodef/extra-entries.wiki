@@ -10,7 +10,7 @@ map.zip(xs, [fm], [ft], [vd]);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 const array = require('extra-array');
 
 var x = new Map([['a', 1], ['b', 2], ['c', 3]]);

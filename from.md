@@ -7,7 +7,7 @@ map.from(es);
 ```
 
 ```javascript
-const map = require('extra-map');
+const entries = require('extra-entries');
 
 var es = [['a', 1], ['b', 2], ['c', 3]];
 map.from(es);
