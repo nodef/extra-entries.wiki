@@ -10,11 +10,11 @@ entries.value(x, [r]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.value(x);
+var x = [['a', 1], ['b', 2], ['c', 3]];
+entries.value(x);
 // 3
 
-map.value(x, 0.5);
+entries.value(x, 0.5);
 // 2
 ```
 
