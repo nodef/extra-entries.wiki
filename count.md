@@ -10,11 +10,11 @@ entries.count(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]]);
-map.count(x, v => v % 2 === 1);
+var x = [['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]];
+entries.count(x, v => v % 2 === 1);
 // 2
 
-map.count(x, v => v % 2 === 0);
+entries.count(x, v => v % 2 === 0);
 // 3
 ```
 

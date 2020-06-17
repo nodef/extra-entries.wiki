@@ -9,12 +9,12 @@ entries.isEmpty(x);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.isEmpty(x);
+var x = [['a', 1], ['b', 2], ['c', 3]];
+entries.isEmpty(x);
 // false
 
-var x = new Map();
-map.isEmpty(x);
+var x = [];
+entries.isEmpty(x);
 // true
 ```
 

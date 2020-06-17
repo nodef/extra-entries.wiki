@@ -11,11 +11,11 @@ entries.findAll(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.findAll(x, v => v % 2 === 0);
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+[...entries.findAll(x, v => v % 2 === 0)];
 // [ 2, 4 ]                      ^                   ^
 
-map.findAll(x, v => v % 8 === 0);
+[...entries.findAll(x, v => v % 8 === 0)];
 // []
 ```
 

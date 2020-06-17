@@ -25,10 +25,10 @@ var x = new Map([
     ])]
   ])]
 ]);
-map.flat(x);
+entries.flat(x);
 // Map(5) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4, 'e' => 5 }
 
-map.flat(x, 1);
+entries.flat(x, 1);
 // Map(4) {
 //   'a' => 1,
 //   'b' => 2,
@@ -36,7 +36,7 @@ map.flat(x, 1);
 //   'de' => Map(2) { 'd' => 4, 'e' => Map(1) { 'e' => 5 } }
 // }
 
-map.flat(x, 2);
+entries.flat(x, 2);
 // Map(5) {
 //   'a' => 1,
 //   'b' => 2,

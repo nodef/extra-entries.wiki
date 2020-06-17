@@ -25,7 +25,7 @@ var x = new Map([
     ])]
   ])]
 ]);
-map.flatMap(x);
+entries.flatMap(x);
 // Map(4) {
 //   'a' => 1,
 //   'b' => 2,
@@ -33,7 +33,7 @@ map.flatMap(x);
 //   'de' => Map(2) { 'd' => 4, 'e' => Map(1) { 'e' => 5 } }
 // }
 
-map.flatMap(x, v => map.flat(v, 1));
+entries.flatMap(x, v => entries.flat(v, 1));
 // Map(5) {
 //   'a' => 1,
 //   'b' => 2,
@@ -42,7 +42,7 @@ map.flatMap(x, v => map.flat(v, 1));
 //   'e' => Map(1) { 'e' => 5 }
 // }
 
-map.flatMap(x, v => map.flat(v));
+entries.flatMap(x, v => entries.flat(v));
 // Map(5) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4, 'e' => 5 }
 ```
 

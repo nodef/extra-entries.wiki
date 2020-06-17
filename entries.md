@@ -9,8 +9,8 @@ entries.entries(x);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-[...map.entries(x)];
+var x = [['a', 1], ['b', 2], ['c', 3]];
+[...entries.entries(x)];
 // [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
 ```
 

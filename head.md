@@ -10,13 +10,13 @@ entries.head(x, [ed]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.head(x);
+var x = [['a', 1], ['b', 2], ['c', 3]];
+entries.head(x);
 // [ 'a', 1 ]
 
-var x = new Map();
-map.head(x);
-// [ undefined, undefined ]
+var x = [];
+entries.head(x, ['', -1]);
+// [ '', -1 ]
 ```
 
 ### references

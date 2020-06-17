@@ -12,14 +12,14 @@ entries.isEntry(x, e, [fc], [fm]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
-map.isEntry(x, ['c', 3]);
+var x = [['a', 1], ['b', 2], ['c', -3]];
+entries.isEntry(x, ['c', 3]);
 // false
 
-map.isEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
+entries.isEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-map.isEntry(x, ['c', 3], null, v => Math.abs(v));
+entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
 // true
 ```
 

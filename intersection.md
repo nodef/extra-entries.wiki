@@ -12,13 +12,13 @@ entries.intersection(x, y, [fn]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-var y = new Map([['b', 20], ['c', 30], ['e', 50]]);
-map.intersection(x, y);
-// Map(2) { 'b' => 2, 'c' => 3 }
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var y = [['b', 20], ['c', 30], ['e', 50]];
+[...entries.intersection(x, y)];
+// [ [ 'b', 2 ], [ 'c', 3 ] ]
 
-map.intersection(x, y, (a, b) => b);
-// Map(2) { 'b' => 20, 'c' => 30 }
+[...entries.intersection(x, y, (a, b) => b)];
+// [ [ 'b', 20 ], [ 'c', 30 ] ]
 ```
 
 ### references

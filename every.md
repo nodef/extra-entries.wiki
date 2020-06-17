@@ -10,11 +10,11 @@ entries.every(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.every(x, v => v > 0);
+var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+entries.every(x, v => v > 0);
 // false
 
-map.every(x, v => v > -10);
+entries.every(x, v => v > -10);
 // true
 ```
 

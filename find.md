@@ -11,11 +11,11 @@ entries.find(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.find(x, v => v % 2 === 0);
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+entries.find(x, v => v % 2 === 0);
 // 2                             ^
 
-map.find(x, v => v % 8 === 0);
+entries.find(x, v => v % 8 === 0);
 // undefined
 ```
 

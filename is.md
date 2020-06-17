@@ -8,13 +8,13 @@ entries.is(v);
 ```javascript
 const entries = require('extra-entries');
 
-map.is(new Map([['a', 1], ['b', 2]]));
+entries.is([['a', 1], ['b', 2]]);
 // true
 
-map.is(new Map());
+entries.is([]);
 // true
 
-map.is(1);
+entries.is(1);
 // false
 ```
 

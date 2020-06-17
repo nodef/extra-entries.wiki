@@ -11,12 +11,12 @@ entries.countAs(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]]);
-map.countAs(x);
+var x = [['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]];
+entries.countAs(x);
 // Map(3) { 1 => 2, 2 => 2, 4 => 1 }
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.countAs(x, v => v % 2);
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+entries.countAs(x, v => v % 2);
 // Map(2) { 1 => 2, 0 => 2 }
 ```
 

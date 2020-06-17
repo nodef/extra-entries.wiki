@@ -10,11 +10,11 @@ entries.getAll(x, ks);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
-map.getAll(x, ['b', 'd']);
+var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
+entries.getAll(x, ['b', 'd']);
 // [ 4, 8 ]
 
-map.getAll(x, ['e']);
+entries.getAll(x, ['e']);
 // [ undefined ]
 ```
 

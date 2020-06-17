@@ -13,23 +13,23 @@ map.compare(x, y, [fc], [fm]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2]]);
-var y = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.compare(x, y);
+var x = [['a', 1], ['b', 2]];
+var y = [['a', 1], ['b', 2], ['c', 3]];
+entries.compare(x, y);
 // -1
 
-var y = new Map([['a', 1], ['b', 2]]);
-map.compare(x, y);
+var y = [['a', 1], ['b', 2]];
+entries.compare(x, y);
 // 0
 
-var y = new Map([['a', 1], ['b', -2]]);
-map.compare(x, y);
+var y = [['a', 1], ['b', -2]];
+entries.compare(x, y);
 // 1
 
-map.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+entries.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // 0
 
-map.compare(x, y, null, v => Math.abs(v));
+entries.compare(x, y, null, v => Math.abs(v));
 // 0
 ```
 
