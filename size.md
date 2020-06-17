@@ -19,7 +19,6 @@ entries.size(x);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[:vhs:]: https://asciinema.org/a/339055
 [:running:]: https://npm.runkit.com/@extra-entries/size
 [:package:]: https://www.npmjs.com/package/@extra-entries/size
 [:moon:]: https://www.npmjs.com/package/@extra-entries/size.min

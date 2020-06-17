@@ -25,7 +25,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', -2]];
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:vhs:]: https://asciinema.org/a/339048
 [:running:]: https://npm.runkit.com/@extra-entries/search-all
 [:package:]: https://www.npmjs.com/package/@extra-entries/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-entries/search-all.min

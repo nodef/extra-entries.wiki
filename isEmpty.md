@@ -25,7 +25,6 @@ entries.isEmpty(x);
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 - [Array.isEmpty: sugarjs](https://sugarjs.com/docs/#/Array/isEmpty)
 
-[:vhs:]: https://asciinema.org/a/339021
 [:running:]: https://npm.runkit.com/@extra-entries/is-empty
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-empty
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-empty.min

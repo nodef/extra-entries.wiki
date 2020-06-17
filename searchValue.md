@@ -30,7 +30,6 @@ entries.searchValue(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:vhs:]: https://asciinema.org/a/339049
 [:running:]: https://npm.runkit.com/@extra-entries/search-value
 [:package:]: https://www.npmjs.com/package/@extra-entries/search-value
 [:moon:]: https://www.npmjs.com/package/@extra-entries/search-value.min

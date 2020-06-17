@@ -22,7 +22,6 @@ entries.key(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:vhs:]: https://asciinema.org/a/339028
 [:running:]: https://npm.runkit.com/@extra-entries/key
 [:package:]: https://www.npmjs.com/package/@extra-entries/key
 [:moon:]: https://www.npmjs.com/package/@extra-entries/key.min

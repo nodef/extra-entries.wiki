@@ -23,7 +23,6 @@ entries.isKey(x, 'c');
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:vhs:]: https://asciinema.org/a/339024
 [:running:]: https://npm.runkit.com/@extra-entries/is-key
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-key
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is-key.min

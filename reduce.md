@@ -26,7 +26,6 @@ entries.reduce(x, (acc, v) => acc+v, 100);
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 - [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
 
-[:vhs:]: https://asciinema.org/a/339038
 [:running:]: https://npm.runkit.com/@extra-entries/reduce
 [:package:]: https://www.npmjs.com/package/@extra-entries/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-entries/reduce.min

@@ -27,7 +27,6 @@ entries.max(x, null, v => Math.abs(v));
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
 
-[:vhs:]: https://asciinema.org/a/339033
 [:running:]: https://npm.runkit.com/@extra-entries/max
 [:package:]: https://www.npmjs.com/package/@extra-entries/max
 [:moon:]: https://www.npmjs.com/package/@extra-entries/max.min

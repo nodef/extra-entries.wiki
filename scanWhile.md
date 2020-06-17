@@ -24,7 +24,6 @@ entries.scanWhile(x, v => v % 8 !== 0);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:vhs:]: https://asciinema.org/a/339046
 [:running:]: https://npm.runkit.com/@extra-entries/scan-while
 [:package:]: https://www.npmjs.com/package/@extra-entries/scan-while
 [:moon:]: https://www.npmjs.com/package/@extra-entries/scan-while.min

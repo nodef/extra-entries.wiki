@@ -55,7 +55,6 @@ entries.flat(x, 2);
 - [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
 
-[:vhs:]: https://asciinema.org/a/339009
 [:running:]: https://npm.runkit.com/@extra-entries/flat
 [:package:]: https://www.npmjs.com/package/@extra-entries/flat
 [:moon:]: https://www.npmjs.com/package/@extra-entries/flat.min

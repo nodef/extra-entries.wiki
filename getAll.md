@@ -24,7 +24,6 @@ entries.getAll(x, ['e']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[:vhs:]: https://asciinema.org/a/340125
 [:running:]: https://npm.runkit.com/@extra-entries/get-all
 [:package:]: https://www.npmjs.com/package/@extra-entries/get-all
 [:moon:]: https://www.npmjs.com/package/@extra-entries/get-all.min

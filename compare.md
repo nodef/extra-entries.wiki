@@ -39,7 +39,6 @@ entries.compare(x, y, null, v => Math.abs(v));
 - [string::compare: cplusplus](http://www.cplusplus.com/reference/string/string/compare/)
 - [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
 
-[:vhs:]: https://asciinema.org/a/338989
 [compare]: https://github.com/nodef/extra-entries/wiki/compare
 [isEqual]: https://github.com/nodef/extra-entries/wiki/isEqual
 [:running:]: https://npm.runkit.com/@extra-entries/compare

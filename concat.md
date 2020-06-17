@@ -28,6 +28,5 @@ var z = [['d', 40], ['e', 50]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/concat
 [:moon:]: https://www.npmjs.com/package/@extra-entries/concat.min
 [:ledger:]: https://unpkg.com/@extra-entries/concat/
-[:vhs:]: https://asciinema.org/a/340299
 [concat]: https://github.com/nodef/extra-entries/wiki/concat
 [concat$]: https://github.com/nodef/extra-entries/wiki/concat$

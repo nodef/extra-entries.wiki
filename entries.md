@@ -22,7 +22,6 @@ var x = [['a', 1], ['b', 2], ['c', 3]];
 [:package:]: https://www.npmjs.com/package/@extra-entries/entries
 [:moon:]: https://www.npmjs.com/package/@extra-entries/entries.min
 [:ledger:]: https://unpkg.com/@extra-entries/entries/
-[:vhs:]: https://asciinema.org/a/340304
 [keys]: https://github.com/nodef/extra-entries/wiki/keys
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [entries]: https://github.com/nodef/extra-entries/wiki/entries

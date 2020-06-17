@@ -34,7 +34,6 @@ entries.isEqual(x, y, null, v => v % 10);
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 
-[:vhs:]: https://asciinema.org/a/339023
 [compare]: https://github.com/nodef/extra-entries/wiki/compare
 [isEqual]: https://github.com/nodef/extra-entries/wiki/isEqual
 [:running:]: https://npm.runkit.com/@extra-entries/is-equal

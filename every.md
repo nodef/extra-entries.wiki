@@ -29,6 +29,5 @@ entries.every(x, v => v > -10);
 [:package:]: https://www.npmjs.com/package/@extra-entries/every
 [:moon:]: https://www.npmjs.com/package/@extra-entries/every.min
 [:ledger:]: https://unpkg.com/@extra-entries/every/
-[:vhs:]: https://asciinema.org/a/340306
 [some]: https://github.com/nodef/extra-entries/wiki/some
 [every]: https://github.com/nodef/extra-entries/wiki/every

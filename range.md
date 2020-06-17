@@ -27,7 +27,6 @@ entries.range(x, null, v => Math.abs(v));
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
-[:vhs:]: https://asciinema.org/a/339037
 [:running:]: https://npm.runkit.com/@extra-entries/range
 [:package:]: https://www.npmjs.com/package/@extra-entries/range
 [:moon:]: https://www.npmjs.com/package/@extra-entries/range.min

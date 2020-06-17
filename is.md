@@ -23,7 +23,6 @@ entries.is(1);
 - [Array.isArray: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray)
 - [Array.isArray: sugarjs](https://sugarjs.com/docs/#/ES5/Array/isArray)
 
-[:vhs:]: https://asciinema.org/a/339019
 [:running:]: https://npm.runkit.com/@extra-entries/is
 [:package:]: https://www.npmjs.com/package/@extra-entries/is
 [:moon:]: https://www.npmjs.com/package/@extra-entries/is.min

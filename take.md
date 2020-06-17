@@ -26,7 +26,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [_.take: lodash](https://lodash.com/docs/4.17.15#take)
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
-[:vhs:]: https://asciinema.org/a/339064
 [:running:]: https://npm.runkit.com/@extra-entries/take
 [:package:]: https://www.npmjs.com/package/@extra-entries/take
 [:moon:]: https://www.npmjs.com/package/@extra-entries/take.min

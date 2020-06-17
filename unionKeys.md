@@ -24,7 +24,6 @@ entries.unionKeys(x, y);
 - [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
-[:vhs:]: https://asciinema.org/a/339067
 [:running:]: https://npm.runkit.com/@extra-entries/union-keys
 [:package:]: https://www.npmjs.com/package/@extra-entries/union-keys
 [:moon:]: https://www.npmjs.com/package/@extra-entries/union-keys.min

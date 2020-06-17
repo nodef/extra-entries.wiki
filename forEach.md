@@ -24,7 +24,6 @@ entries.forEach(x, v => console.log(v));
 - [Array.forEach: sugarjs](https://sugarjs.com/docs/#/ES5/Array/forEach)
 - [foreach: @manuelstofer](https://www.npmjs.com/package/foreach)
 
-[:vhs:]: https://asciinema.org/a/339011
 [:running:]: https://npm.runkit.com/@extra-entries/for-each
 [:package:]: https://www.npmjs.com/package/@extra-entries/for-each
 [:moon:]: https://www.npmjs.com/package/@extra-entries/for-each.min

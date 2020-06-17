@@ -22,7 +22,6 @@ entries.value(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:vhs:]: https://asciinema.org/a/339068
 [:running:]: https://npm.runkit.com/@extra-entries/value
 [:package:]: https://www.npmjs.com/package/@extra-entries/value
 [:moon:]: https://www.npmjs.com/package/@extra-entries/value.min

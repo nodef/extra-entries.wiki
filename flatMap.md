@@ -55,7 +55,6 @@ entries.flatMap(x, v => entries.flat(v));
 - [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
 
-[:vhs:]: https://asciinema.org/a/339010
 [:running:]: https://npm.runkit.com/@extra-entries/flat-map
 [:package:]: https://www.npmjs.com/package/@extra-entries/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-entries/flat-map.min

@@ -30,7 +30,6 @@ entries.partitionAs(x, v => v % 3);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[:vhs:]: https://asciinema.org/a/339036
 [:running:]: https://npm.runkit.com/@extra-entries/partition-as
 [:package:]: https://www.npmjs.com/package/@extra-entries/partition-as
 [:moon:]: https://www.npmjs.com/package/@extra-entries/partition-as.min

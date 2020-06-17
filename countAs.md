@@ -30,6 +30,5 @@ entries.countAs(x, v => v % 2);
 [:package:]: https://www.npmjs.com/package/@extra-entries/count-as
 [:moon:]: https://www.npmjs.com/package/@extra-entries/count-as.min
 [:ledger:]: https://unpkg.com/@extra-entries/count-as/
-[:vhs:]: https://asciinema.org/a/340301
 [count]: https://github.com/nodef/extra-entries/wiki/count
 [countAs]: https://github.com/nodef/extra-entries/wiki/countAs
