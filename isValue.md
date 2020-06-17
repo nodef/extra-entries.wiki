@@ -35,3 +35,4 @@ entries.isValue(x, 3, null, v => Math.abs(v));
 [value]: https://github.com/nodef/extra-entries/wiki/value
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [isValue]: https://github.com/nodef/extra-entries/wiki/isValue
+[:vhs:]: https://asciinema.org/a/340373

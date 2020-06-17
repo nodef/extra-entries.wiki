@@ -26,3 +26,4 @@ entries.join(x, ', ', ' => ');
 [:package:]: https://www.npmjs.com/package/@extra-entries/join
 [:moon:]: https://www.npmjs.com/package/@extra-entries/join.min
 [:ledger:]: https://unpkg.com/@extra-entries/join/
+[:vhs:]: https://asciinema.org/a/340374

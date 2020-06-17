@@ -30,3 +30,4 @@ entries.scanWhile(x, v => v % 8 !== 0);
 [:ledger:]: https://unpkg.com/@extra-entries/scan-while/
 [scanWhile]: https://github.com/nodef/extra-entries/wiki/scanWhile
 [scanUntil]: https://github.com/nodef/extra-entries/wiki/scanUntil
+[:vhs:]: https://asciinema.org/a/340389

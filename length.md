@@ -25,3 +25,4 @@ entries.length(x);
 [:ledger:]: https://unpkg.com/@extra-entries/length/
 [size]: https://github.com/nodef/extra-entries/wiki/size
 [isEmpty]: https://github.com/nodef/extra-entries/wiki/isEmpty
+[:vhs:]: https://asciinema.org/a/340377

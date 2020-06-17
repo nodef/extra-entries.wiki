@@ -29,3 +29,4 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [:ledger:]: https://unpkg.com/@extra-entries/shift/
 [shift]: https://github.com/nodef/extra-entries/wiki/shift
 [shift$]: https://github.com/nodef/extra-entries/wiki/shift$
+[:vhs:]: https://asciinema.org/a/340395

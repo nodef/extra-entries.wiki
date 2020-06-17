@@ -29,3 +29,4 @@ entries.entry(x, 0.5);
 [entry]: https://github.com/nodef/extra-entries/wiki/entry
 [entries]: https://github.com/nodef/extra-entries/wiki/entries
 [isEntry]: https://github.com/nodef/extra-entries/wiki/isEntry
+[:vhs:]: https://asciinema.org/a/340350

@@ -24,3 +24,4 @@ var ls = [['a', 'b', 'c'], [1, 2, 3]];
 [:ledger:]: https://unpkg.com/@extra-entries/from-lists/
 [from]: https://github.com/nodef/extra-entries/wiki/from
 [fromLists]: https://github.com/nodef/extra-entries/wiki/fromLists
+[:vhs:]: https://asciinema.org/a/340359

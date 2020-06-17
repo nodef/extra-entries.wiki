@@ -32,3 +32,4 @@ var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 [remove$]: https://github.com/nodef/extra-entries/wiki/remove$
 [get]: https://github.com/nodef/extra-entries/wiki/get
 [set]: https://github.com/nodef/extra-entries/wiki/set
+[:vhs:]: https://asciinema.org/a/340387

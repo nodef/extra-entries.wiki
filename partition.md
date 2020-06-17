@@ -30,3 +30,4 @@ entries.partition(x, v => v % 2 == 1).map(x => [...x]);
 [:ledger:]: https://unpkg.com/@extra-entries/partition/
 [partition]: https://github.com/nodef/extra-entries/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-entries/wiki/partitionAs
+[:vhs:]: https://asciinema.org/a/340381

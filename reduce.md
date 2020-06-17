@@ -36,3 +36,4 @@ entries.reduce(x, (acc, v) => acc+v, 100);
 [filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
 [reject]: https://github.com/nodef/extra-entries/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
+[:vhs:]: https://asciinema.org/a/340384

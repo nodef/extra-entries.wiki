@@ -29,3 +29,4 @@ entries.value(x, 0.5);
 [value]: https://github.com/nodef/extra-entries/wiki/value
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [isValue]: https://github.com/nodef/extra-entries/wiki/isValue
+[:vhs:]: https://asciinema.org/a/340406

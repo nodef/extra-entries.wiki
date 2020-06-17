@@ -45,3 +45,4 @@ entries.compare(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-entries/compare
 [:moon:]: https://www.npmjs.com/package/@extra-entries/compare.min
 [:ledger:]: https://unpkg.com/@extra-entries/compare/
+[:vhs:]: https://asciinema.org/a/340343

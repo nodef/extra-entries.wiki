@@ -55,3 +55,4 @@ entries.chunk(x, 4, 3).map(x => [...x]);
 [:package:]: https://www.npmjs.com/package/@extra-entries/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-entries/chunk.min
 [:ledger:]: https://unpkg.com/@extra-entries/chunk/
+[:vhs:]: https://asciinema.org/a/340342

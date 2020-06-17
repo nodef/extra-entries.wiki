@@ -31,3 +31,4 @@ entries.count(x, v => v % 2 === 0);
 [:ledger:]: https://unpkg.com/@extra-entries/count/
 [count]: https://github.com/nodef/extra-entries/wiki/count
 [countAs]: https://github.com/nodef/extra-entries/wiki/countAs
+[:vhs:]: https://asciinema.org/a/340345

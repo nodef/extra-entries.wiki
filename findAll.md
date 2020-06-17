@@ -33,3 +33,4 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [findAll]: https://github.com/nodef/extra-entries/wiki/findAll
 [search]: https://github.com/nodef/extra-entries/wiki/search
 [searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
+[:vhs:]: https://asciinema.org/a/340355

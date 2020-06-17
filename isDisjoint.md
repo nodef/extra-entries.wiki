@@ -34,3 +34,4 @@ entries.isDisjoint(x, y);
 [difference]: https://github.com/nodef/extra-entries/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/340366

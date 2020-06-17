@@ -39,3 +39,4 @@ var x = [['a', 1], ['b', 2], ['c', 3]];
 [subobject]: https://github.com/nodef/extra-entries/wiki/subobject
 [subobjects]: https://github.com/nodef/extra-entries/wiki/subobjects
 [isSubobject]: https://github.com/nodef/extra-entries/wiki/isSubobject
+[:vhs:]: https://asciinema.org/a/340399

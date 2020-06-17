@@ -39,3 +39,4 @@ var y = [['d', 40], ['e', 50], ['f', 60]];
 [difference]: https://github.com/nodef/extra-entries/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/340401

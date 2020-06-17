@@ -35,3 +35,4 @@ entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
 [entry]: https://github.com/nodef/extra-entries/wiki/entry
 [entries]: https://github.com/nodef/extra-entries/wiki/entries
 [isEntry]: https://github.com/nodef/extra-entries/wiki/isEntry
+[:vhs:]: https://asciinema.org/a/340369

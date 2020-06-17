@@ -33,3 +33,4 @@ entries.find(x, v => v % 8 === 0);
 [findAll]: https://github.com/nodef/extra-entries/wiki/findAll
 [search]: https://github.com/nodef/extra-entries/wiki/search
 [searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
+[:vhs:]: https://asciinema.org/a/340354

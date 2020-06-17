@@ -31,3 +31,4 @@ entries.every(x, v => v > -10);
 [:ledger:]: https://unpkg.com/@extra-entries/every/
 [some]: https://github.com/nodef/extra-entries/wiki/some
 [every]: https://github.com/nodef/extra-entries/wiki/every
+[:vhs:]: https://asciinema.org/a/340351

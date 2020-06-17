@@ -61,3 +61,4 @@ entries.flat(x, 2);
 [:ledger:]: https://unpkg.com/@extra-entries/flat/
 [flat]: https://github.com/nodef/extra-entries/wiki/flat
 [flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap
+[:vhs:]: https://asciinema.org/a/340356

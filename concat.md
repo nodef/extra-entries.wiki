@@ -30,3 +30,4 @@ var z = [['d', 40], ['e', 50]];
 [:ledger:]: https://unpkg.com/@extra-entries/concat/
 [concat]: https://github.com/nodef/extra-entries/wiki/concat
 [concat$]: https://github.com/nodef/extra-entries/wiki/concat$
+[:vhs:]: https://asciinema.org/a/340344

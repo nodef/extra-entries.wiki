@@ -36,3 +36,4 @@ entries.partitionAs(x, v => v % 3);
 [:ledger:]: https://unpkg.com/@extra-entries/partition-as/
 [partition]: https://github.com/nodef/extra-entries/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-entries/wiki/partitionAs
+[:vhs:]: https://asciinema.org/a/340382

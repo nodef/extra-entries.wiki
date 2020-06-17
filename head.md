@@ -31,3 +31,4 @@ entries.head(x, ['', -1]);
 [:ledger:]: https://unpkg.com/@extra-entries/head/
 [head]: https://github.com/nodef/extra-entries/wiki/head
 [tail]: https://github.com/nodef/extra-entries/wiki/tail
+[:vhs:]: https://asciinema.org/a/340363

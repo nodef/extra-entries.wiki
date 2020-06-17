@@ -31,3 +31,4 @@ entries.getAll(x, ['e']);
 [get]: https://github.com/nodef/extra-entries/wiki/get
 [set]: https://github.com/nodef/extra-entries/wiki/set
 [remove]: https://github.com/nodef/extra-entries/wiki/remove
+[:vhs:]: https://asciinema.org/a/340361

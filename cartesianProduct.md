@@ -49,3 +49,4 @@ var y = [['d', 10], ['e', 20]];
 [:ledger:]: https://unpkg.com/@extra-entries/cartesian-product/
 [cartesianProduct]: https://github.com/nodef/extra-entries/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-entries/wiki/zip
+[:vhs:]: https://asciinema.org/a/340340

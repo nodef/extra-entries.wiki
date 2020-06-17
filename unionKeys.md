@@ -30,3 +30,4 @@ entries.unionKeys(x, y);
 [:ledger:]: https://unpkg.com/@extra-entries/union-keys/
 [unionKeys]: https://github.com/nodef/extra-entries/wiki/unionKeys
 [intersectionKeys]: https://github.com/nodef/extra-entries/wiki/intersectionKeys
+[:vhs:]: https://asciinema.org/a/340405

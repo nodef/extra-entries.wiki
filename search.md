@@ -33,3 +33,4 @@ entries.search(x, v => v === 4);
 [searchAll]: https://github.com/nodef/extra-entries/wiki/searchAll
 [find]: https://github.com/nodef/extra-entries/wiki/find
 [searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
+[:vhs:]: https://asciinema.org/a/340390

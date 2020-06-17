@@ -29,3 +29,4 @@ var x = [['a', 1]];
 [:ledger:]: https://unpkg.com/@extra-entries/tail/
 [head]: https://github.com/nodef/extra-entries/wiki/head
 [tail]: https://github.com/nodef/extra-entries/wiki/tail
+[:vhs:]: https://asciinema.org/a/340402

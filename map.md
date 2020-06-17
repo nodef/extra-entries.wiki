@@ -35,3 +35,4 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
 [reject]: https://github.com/nodef/extra-entries/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
+[:vhs:]: https://asciinema.org/a/340378

@@ -25,3 +25,4 @@ var x = [['a', 1], ['b', 2], ['c', 3]];
 [keys]: https://github.com/nodef/extra-entries/wiki/keys
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [entries]: https://github.com/nodef/extra-entries/wiki/entries
+[:vhs:]: https://asciinema.org/a/340349

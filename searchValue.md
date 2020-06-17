@@ -37,3 +37,4 @@ entries.searchValue(x, 2, null, v => Math.abs(v));
 [searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
 [searchValueAll]: https://github.com/nodef/extra-entries/wiki/searchValueAll
 [search]: https://github.com/nodef/extra-entries/wiki/search
+[:vhs:]: https://asciinema.org/a/340392
