@@ -2,8 +2,8 @@ Lists all key-value pairs. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [keys], [values], [entries].
 
 ```javascript
-map.entries(x);
-// x: a map
+entries.entries(x);
+// x: entries
 ```
 
 ```javascript
@@ -25,4 +25,8 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 [keys]: https://github.com/nodef/extra-map/wiki/keys
 [values]: https://github.com/nodef/extra-map/wiki/values
 [entries]: https://github.com/nodef/extra-map/wiki/entries
-[:vhs:]: https://asciinema.org/a/338998
+[:running:]: https://npm.runkit.com/@extra-entries/entries
+[:package:]: https://www.npmjs.com/package/@extra-entries/entries
+[:moon:]: https://www.npmjs.com/package/@extra-entries/entries.min
+[:ledger:]: https://unpkg.com/@extra-entries/entries/
+[:vhs:]: https://asciinema.org/a/340304

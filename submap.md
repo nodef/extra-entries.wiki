@@ -1,9 +1,9 @@
-Picks an arbitrary submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives an arbitrary submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-map.submap(x, [n], [r]);
-// x: a map
+entries.submap(x, [n], [r]);
+// x: entries
 // n: number of entries (-1 => any)
 // r: random seed 0->1
 ```
@@ -41,3 +41,7 @@ map.submap(x, 2, 0.3);
 [:moon:]: https://www.npmjs.com/package/@extra-map/submap.min
 [:ledger:]: https://unpkg.com/@extra-map/submap/
 [:vhs:]: https://asciinema.org/a/339057
+[:running:]: https://npm.runkit.com/@extra-entries/submap
+[:package:]: https://www.npmjs.com/package/@extra-entries/submap
+[:moon:]: https://www.npmjs.com/package/@extra-entries/submap.min
+[:ledger:]: https://unpkg.com/@extra-entries/submap/

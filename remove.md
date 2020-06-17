@@ -3,8 +3,8 @@ Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-map.remove(x, k);
-// x: a map
+entries.remove(x, k);
+// x: entries
 // k: key
 ```
 
@@ -33,3 +33,7 @@ map.remove(x, 'd');
 [get]: https://github.com/nodef/extra-map/wiki/get
 [set]: https://github.com/nodef/extra-map/wiki/set
 [:vhs:]: https://asciinema.org/a/339044
+[:running:]: https://npm.runkit.com/@extra-entries/remove
+[:package:]: https://www.npmjs.com/package/@extra-entries/remove
+[:moon:]: https://www.npmjs.com/package/@extra-entries/remove.min
+[:ledger:]: https://unpkg.com/@extra-entries/remove/

@@ -1,9 +1,9 @@
-Gets map without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets entries without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
-map.tail(x);
-// x: a map
+entries.tail(x);
+// x: entries
 ```
 
 ```javascript
@@ -30,3 +30,7 @@ map.tail(x);
 [head]: https://github.com/nodef/extra-map/wiki/head
 [tail]: https://github.com/nodef/extra-map/wiki/tail
 [:vhs:]: https://asciinema.org/a/339062
+[:running:]: https://npm.runkit.com/@extra-entries/tail
+[:package:]: https://www.npmjs.com/package/@extra-entries/tail
+[:moon:]: https://www.npmjs.com/package/@extra-entries/tail.min
+[:ledger:]: https://unpkg.com/@extra-entries/tail/

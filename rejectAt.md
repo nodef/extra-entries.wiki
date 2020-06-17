@@ -1,10 +1,10 @@
-Gets map without given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets entries without given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [rejectAt], [rejectAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.rejectAt(x, ks);
-// x:  a map
+entries.rejectAt(x, ks);
+// x:  entries
 // ks: keys
 ```
 
@@ -48,3 +48,7 @@ map.rejectAt(x, ['b', 'd']);
 [filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [:vhs:]: https://asciinema.org/a/339042
+[:running:]: https://npm.runkit.com/@extra-entries/reject-at
+[:package:]: https://www.npmjs.com/package/@extra-entries/reject-at
+[:moon:]: https://www.npmjs.com/package/@extra-entries/reject-at.min
+[:ledger:]: https://unpkg.com/@extra-entries/reject-at/

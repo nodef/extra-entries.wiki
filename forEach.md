@@ -1,10 +1,9 @@
 Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-map.forEach(x, fn, [ths]);
-// x:   a map
-// fn:  called function (v, k, x)
-// ths: this argument
+entries.forEach(x, fn);
+// x:  entries
+// fn: called function (v, k, x)
 ```
 
 ```javascript
@@ -30,3 +29,7 @@ map.forEach(x, v => console.log(v));
 [:moon:]: https://www.npmjs.com/package/@extra-map/for-each.min
 [:ledger:]: https://unpkg.com/@extra-map/for-each/
 [:vhs:]: https://asciinema.org/a/339011
+[:running:]: https://npm.runkit.com/@extra-entries/for-each
+[:package:]: https://www.npmjs.com/package/@extra-entries/for-each
+[:moon:]: https://www.npmjs.com/package/@extra-entries/for-each.min
+[:ledger:]: https://unpkg.com/@extra-entries/for-each/

@@ -2,8 +2,8 @@ Lists all keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [isKey].
 
 ```javascript
-map.keys(x);
-// x: a map
+entries.keys(x);
+// x: entries
 ```
 
 ```javascript
@@ -26,3 +26,7 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 [keys]: https://github.com/nodef/extra-map/wiki/keys
 [isKey]: https://github.com/nodef/extra-map/wiki/isKey
 [:vhs:]: https://asciinema.org/a/339029
+[:running:]: https://npm.runkit.com/@extra-entries/keys
+[:package:]: https://www.npmjs.com/package/@extra-entries/keys
+[:moon:]: https://www.npmjs.com/package/@extra-entries/keys.min
+[:ledger:]: https://unpkg.com/@extra-entries/keys/

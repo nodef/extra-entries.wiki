@@ -2,8 +2,8 @@ Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [swap], [swap$].
 
 ```javascript
-map.swap(x, k, l);
-// x: a map
+entries.swap(x, k, l);
+// x: entries
 // k: a key
 // l: another key
 ```
@@ -32,3 +32,7 @@ map.swap(x, 'a', 'd');
 [swap]: https://github.com/nodef/extra-map/wiki/swap
 [swap$]: https://github.com/nodef/extra-map/wiki/swap$
 [:vhs:]: https://asciinema.org/a/339060
+[:running:]: https://npm.runkit.com/@extra-entries/swap
+[:package:]: https://www.npmjs.com/package/@extra-entries/swap
+[:moon:]: https://www.npmjs.com/package/@extra-entries/swap.min
+[:ledger:]: https://unpkg.com/@extra-entries/swap/

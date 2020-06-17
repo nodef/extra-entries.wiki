@@ -2,8 +2,8 @@ Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [min], [max], [range].
 
 ```javascript
-map.range(x, [fc], [fm]);
-// x:  a map
+entries.range(x, [fc], [fm]);
+// x:  entries
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
 // --> [smallest, largest]
@@ -35,3 +35,7 @@ map.range(x, null, v => Math.abs(v));
 [max]: https://github.com/nodef/extra-map/wiki/max
 [range]: https://github.com/nodef/extra-map/wiki/range
 [:vhs:]: https://asciinema.org/a/339037
+[:running:]: https://npm.runkit.com/@extra-entries/range
+[:package:]: https://www.npmjs.com/package/@extra-entries/range
+[:moon:]: https://www.npmjs.com/package/@extra-entries/range.min
+[:ledger:]: https://unpkg.com/@extra-entries/range/

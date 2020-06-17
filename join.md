@@ -1,8 +1,8 @@
 Joins entries together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-map.join(x, [sep], [asc]);
-// x:   a map
+entries.join(x, [sep], [asc]);
+// x:   entries
 // sep: separator (,)
 // asc: associator (=)
 ```
@@ -27,3 +27,7 @@ map.join(x, ', ', ' => ');
 [:moon:]: https://www.npmjs.com/package/@extra-map/join.min
 [:ledger:]: https://unpkg.com/@extra-map/join/
 [:vhs:]: https://asciinema.org/a/340126
+[:running:]: https://npm.runkit.com/@extra-entries/join
+[:package:]: https://www.npmjs.com/package/@extra-entries/join
+[:moon:]: https://www.npmjs.com/package/@extra-entries/join.min
+[:ledger:]: https://unpkg.com/@extra-entries/join/

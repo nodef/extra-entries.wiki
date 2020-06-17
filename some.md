@@ -2,10 +2,9 @@ Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [some], [every].
 
 ```javascript
-map.some(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
-// ths: this argument
+entries.some(x, fn);
+// x:  entries
+// fn: test function (v, k, x)
 ```
 
 ```javascript
@@ -32,3 +31,7 @@ map.some(x, v => v < 0);
 [some]: https://github.com/nodef/extra-map/wiki/some
 [every]: https://github.com/nodef/extra-map/wiki/every
 [:vhs:]: https://asciinema.org/a/339056
+[:running:]: https://npm.runkit.com/@extra-entries/some
+[:package:]: https://www.npmjs.com/package/@extra-entries/some
+[:moon:]: https://www.npmjs.com/package/@extra-entries/some.min
+[:ledger:]: https://unpkg.com/@extra-entries/some/

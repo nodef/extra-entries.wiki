@@ -1,11 +1,10 @@
-Flattens nested map, using map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested entries, using map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-map.flatMap(x, [fn], [ths]);
-// x:   a nested map
-// fn:  map function (v, k, x)
-// ths: this argument
+entries.flatMap(x, [fn]);
+// x:  nested entries
+// fn: map function (v, k, x)
 ```
 
 ```javascript
@@ -62,3 +61,7 @@ map.flatMap(x, v => map.flat(v));
 [flat]: https://github.com/nodef/extra-map/wiki/flat
 [flatMap]: https://github.com/nodef/extra-map/wiki/flatMap
 [:vhs:]: https://asciinema.org/a/339010
+[:running:]: https://npm.runkit.com/@extra-entries/flat-map
+[:package:]: https://www.npmjs.com/package/@extra-entries/flat-map
+[:moon:]: https://www.npmjs.com/package/@extra-entries/flat-map.min
+[:ledger:]: https://unpkg.com/@extra-entries/flat-map/

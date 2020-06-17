@@ -2,8 +2,8 @@ Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.reduce(x, fn, [acc]);
-// x:   a map
+entries.reduce(x, fn, [acc]);
+// x:   entries
 // fn:  reduce function (acc, v, k, x)
 // acc: initial value
 ```
@@ -37,3 +37,7 @@ map.reduce(x, (acc, v) => acc+v, 100);
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339038
+[:running:]: https://npm.runkit.com/@extra-entries/reduce
+[:package:]: https://www.npmjs.com/package/@extra-entries/reduce
+[:moon:]: https://www.npmjs.com/package/@extra-entries/reduce.min
+[:ledger:]: https://unpkg.com/@extra-entries/reduce/

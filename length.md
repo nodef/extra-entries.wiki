@@ -1,9 +1,9 @@
-Gets size of map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets size of entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [size], [isEmpty].
 
 ```javascript
-map.length(x);
-// x: a map
+entries.length(x);
+// x: entries
 ```
 
 ```javascript
@@ -26,3 +26,7 @@ map.length(x);
 [size]: https://github.com/nodef/extra-map/wiki/size
 [isEmpty]: https://github.com/nodef/extra-map/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/339030
+[:running:]: https://npm.runkit.com/@extra-entries/length
+[:package:]: https://www.npmjs.com/package/@extra-entries/length
+[:moon:]: https://www.npmjs.com/package/@extra-entries/length.min
+[:ledger:]: https://unpkg.com/@extra-entries/length/

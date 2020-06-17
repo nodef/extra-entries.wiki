@@ -2,8 +2,9 @@ Gets first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail].
 
 ```javascript
-map.head(x);
-// x: a map
+entries.head(x, [ed]);
+// x:  entries
+// ed: default entry
 ```
 
 ```javascript
@@ -31,3 +32,7 @@ map.head(x);
 [head]: https://github.com/nodef/extra-map/wiki/head
 [tail]: https://github.com/nodef/extra-map/wiki/tail
 [:vhs:]: https://asciinema.org/a/339015
+[:running:]: https://npm.runkit.com/@extra-entries/head
+[:package:]: https://www.npmjs.com/package/@extra-entries/head
+[:moon:]: https://www.npmjs.com/package/@extra-entries/head.min
+[:ledger:]: https://unpkg.com/@extra-entries/head/

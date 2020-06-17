@@ -1,9 +1,9 @@
-Combines entries from maps, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Appends entries from maps, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [concat], [concat$].
 
 ```javascript
-map.concat(...xs);
-// xs: maps
+entries.concat(...xs);
+// xs: n entries
 ```
 
 ```javascript
@@ -30,4 +30,8 @@ map.concat(x, y, z);
 [:ledger:]: https://unpkg.com/@extra-map/concat/
 [concat]: https://github.com/nodef/extra-map/wiki/concat
 [concat$]: https://github.com/nodef/extra-map/wiki/concat$
-[:vhs:]: https://asciinema.org/a/338991
+[:running:]: https://npm.runkit.com/@extra-entries/concat
+[:package:]: https://www.npmjs.com/package/@extra-entries/concat
+[:moon:]: https://www.npmjs.com/package/@extra-entries/concat.min
+[:ledger:]: https://unpkg.com/@extra-entries/concat/
+[:vhs:]: https://asciinema.org/a/340299

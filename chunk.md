@@ -1,8 +1,8 @@
-Breaks map into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks entries into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-map.chunk(x, [n], [s]);
-// x: a map
+entries.chunk(x, [n], [s]);
+// x: entries
 // n: chunk size (1)
 // s: chunk step (n)
 ```
@@ -55,4 +55,8 @@ map.chunk(x, 4, 3);
 [:package:]: https://www.npmjs.com/package/@extra-map/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-map/chunk.min
 [:ledger:]: https://unpkg.com/@extra-map/chunk/
-[:vhs:]: https://asciinema.org/a/338988
+[:running:]: https://npm.runkit.com/@extra-entries/chunk
+[:package:]: https://www.npmjs.com/package/@extra-entries/chunk
+[:moon:]: https://www.npmjs.com/package/@extra-entries/chunk.min
+[:ledger:]: https://unpkg.com/@extra-entries/chunk/
+[:vhs:]: https://asciinema.org/a/340298

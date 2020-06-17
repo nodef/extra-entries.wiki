@@ -3,8 +3,8 @@ Finds keys with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [search], [searchValue].
 
 ```javascript
-map.searchValueAll(x, v, [fc], [fm]);
-// x:  a map
+entries.searchValueAll(x, v, [fc], [fm]);
+// x:  entries
 // v:  search value
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
@@ -38,3 +38,7 @@ map.searchValueAll(x, 2, null, v => Math.abs(v));
 [searchValueAll]: https://github.com/nodef/extra-map/wiki/searchValueAll
 [search]: https://github.com/nodef/extra-map/wiki/search
 [:vhs:]: https://asciinema.org/a/339050
+[:running:]: https://npm.runkit.com/@extra-entries/search-value-all
+[:package:]: https://www.npmjs.com/package/@extra-entries/search-value-all
+[:moon:]: https://www.npmjs.com/package/@extra-entries/search-value-all.min
+[:ledger:]: https://unpkg.com/@extra-entries/search-value-all/

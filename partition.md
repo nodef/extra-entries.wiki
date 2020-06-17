@@ -2,10 +2,9 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [partition], [partitionAs].
 
 ```javascript
-map.partition(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
-// ths: this argument
+entries.partition(x, fn);
+// x:  entries
+// fn: test function (v, k, x)
 // --> [satisfies, doesnt]
 ```
 
@@ -35,3 +34,7 @@ map.partition(x, v => v % 2 == 1);
 [partition]: https://github.com/nodef/extra-map/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
 [:vhs:]: https://asciinema.org/a/339035
+[:running:]: https://npm.runkit.com/@extra-entries/partition
+[:package:]: https://www.npmjs.com/package/@extra-entries/partition
+[:moon:]: https://www.npmjs.com/package/@extra-entries/partition.min
+[:ledger:]: https://unpkg.com/@extra-entries/partition/

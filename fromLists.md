@@ -1,8 +1,8 @@
-Creates map from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Creates entries from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [fromLists].
 
 ```javascript
-map.fromLists(ls);
+entries.fromLists(ls);
 // ls: lists, i.e. [keys, values]
 ```
 
@@ -25,3 +25,7 @@ map.fromLists(ls);
 [from]: https://github.com/nodef/extra-map/wiki/from
 [fromLists]: https://github.com/nodef/extra-map/wiki/fromLists
 [:vhs:]: https://asciinema.org/a/339013
+[:running:]: https://npm.runkit.com/@extra-entries/from-lists
+[:package:]: https://www.npmjs.com/package/@extra-entries/from-lists
+[:moon:]: https://www.npmjs.com/package/@extra-entries/from-lists.min
+[:ledger:]: https://unpkg.com/@extra-entries/from-lists/

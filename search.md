@@ -3,10 +3,9 @@ Finds key of an entry passing a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [find], [search], [searchValue].
 
 ```javascript
-map.search(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
-// ths: this argument
+entries.search(x, fn);
+// x:  entries
+// fn: test function (v, k, x)
 ```
 
 ```javascript
@@ -35,3 +34,7 @@ map.search(x, v => v === 4);
 [searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
 [find]: https://github.com/nodef/extra-map/wiki/find
 [:vhs:]: https://asciinema.org/a/339047
+[:running:]: https://npm.runkit.com/@extra-entries/search
+[:package:]: https://www.npmjs.com/package/@extra-entries/search
+[:moon:]: https://www.npmjs.com/package/@extra-entries/search.min
+[:ledger:]: https://unpkg.com/@extra-entries/search/

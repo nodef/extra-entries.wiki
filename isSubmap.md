@@ -1,9 +1,9 @@
-Checks if map has a submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if entries has a submap. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subobject], [subobjects], [isSubobject].
 
 ```javascript
-map.isSubmap(x, y, [fc], [fm]);
-// x:  a map
+entries.isSubmap(x, y, [fc], [fm]);
+// x:  entries
 // y:  submap?
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
@@ -45,3 +45,7 @@ map.isSubmap(x, y, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-map/is-submap.min
 [:ledger:]: https://unpkg.com/@extra-map/is-submap/
 [:vhs:]: https://asciinema.org/a/339025
+[:running:]: https://npm.runkit.com/@extra-entries/is-submap
+[:package:]: https://www.npmjs.com/package/@extra-entries/is-submap
+[:moon:]: https://www.npmjs.com/package/@extra-entries/is-submap.min
+[:ledger:]: https://unpkg.com/@extra-entries/is-submap/

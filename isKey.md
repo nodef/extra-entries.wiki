@@ -1,9 +1,9 @@
-Checks if map has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if entries has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [key], [keys], [isKey].
 
 ```javascript
-map.isKey(x, k);
-// x: a map
+entries.isKey(x, k);
+// x: entries
 // k: key?
 ```
 
@@ -31,3 +31,7 @@ map.isKey(x, 'c');
 [keys]: https://github.com/nodef/extra-map/wiki/keys
 [isKey]: https://github.com/nodef/extra-map/wiki/isKey
 [:vhs:]: https://asciinema.org/a/339024
+[:running:]: https://npm.runkit.com/@extra-entries/is-key
+[:package:]: https://www.npmjs.com/package/@extra-entries/is-key
+[:moon:]: https://www.npmjs.com/package/@extra-entries/is-key.min
+[:ledger:]: https://unpkg.com/@extra-entries/is-key/

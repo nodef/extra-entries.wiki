@@ -2,7 +2,7 @@ Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
-map.isValue(x, v, [fc], [fm]);
+entries.isValue(x, v, [fc], [fm]);
 // x:  a map
 // v:  value?
 // fc: compare function (a, b)
@@ -36,3 +36,7 @@ map.isValue(x, 3, null, v => Math.abs(v));
 [values]: https://github.com/nodef/extra-map/wiki/values
 [isValue]: https://github.com/nodef/extra-map/wiki/isValue
 [:vhs:]: https://asciinema.org/a/339027
+[:running:]: https://npm.runkit.com/@extra-entries/is-value
+[:package:]: https://www.npmjs.com/package/@extra-entries/is-value
+[:moon:]: https://www.npmjs.com/package/@extra-entries/is-value.min
+[:ledger:]: https://unpkg.com/@extra-entries/is-value/

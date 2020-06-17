@@ -3,8 +3,8 @@ Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-map.set(x, k, v);
-// x: a map
+entries.set(x, k, v);
+// x: entries
 // k: key
 // v: value
 ```
@@ -34,3 +34,7 @@ map.set(x, 'd', 80);
 [get]: https://github.com/nodef/extra-map/wiki/get
 [remove]: https://github.com/nodef/extra-map/wiki/remove
 [:vhs:]: https://asciinema.org/a/339052
+[:running:]: https://npm.runkit.com/@extra-entries/set
+[:package:]: https://www.npmjs.com/package/@extra-entries/set
+[:moon:]: https://www.npmjs.com/package/@extra-entries/set.min
+[:ledger:]: https://unpkg.com/@extra-entries/set/

@@ -3,10 +3,9 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.map(x, fn, [ths]);
-// x:   a map
-// fn:  map function (v, k, x)
-// ths: this argument
+entries.map(x, fn);
+// x:  entries
+// fn: map function (v, k, x)
 ```
 
 ```javascript
@@ -37,3 +36,7 @@ map.map(x, v => v * 2);
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339032
+[:running:]: https://npm.runkit.com/@extra-entries/map
+[:package:]: https://www.npmjs.com/package/@extra-entries/map
+[:moon:]: https://www.npmjs.com/package/@extra-entries/map.min
+[:ledger:]: https://unpkg.com/@extra-entries/map/

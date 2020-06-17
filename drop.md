@@ -3,8 +3,8 @@ Removes first n entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [take], [drop].
 
 ```javascript
-map.drop(x, [n]);
-// x: a map
+entries.drop(x, [n]);
+// x: entries
 // n: number of entries (1)
 ```
 
@@ -32,4 +32,8 @@ map.drop(x, 3);
 [drop]: https://github.com/nodef/extra-map/wiki/drop
 [drop$]: https://github.com/nodef/extra-map/wiki/drop$
 [take]: https://github.com/nodef/extra-map/wiki/take
-[:vhs:]: https://asciinema.org/a/338997
+[:running:]: https://npm.runkit.com/@extra-entries/drop
+[:package:]: https://www.npmjs.com/package/@extra-entries/drop
+[:moon:]: https://www.npmjs.com/package/@extra-entries/drop.min
+[:ledger:]: https://unpkg.com/@extra-entries/drop/
+[:vhs:]: https://asciinema.org/a/340303

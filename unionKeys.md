@@ -1,9 +1,9 @@
-Gives keys present in any map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives keys present in any entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [unionKeys], [intersectionKeys].
 
 ```javascript
-map.unionKeys(...xs);
-// xs: maps
+entries.unionKeys(...xs);
+// xs: n entries
 ```
 
 ```javascript
@@ -31,3 +31,7 @@ map.unionKeys(x, y);
 [unionKeys]: https://github.com/nodef/extra-map/wiki/unionKeys
 [intersectionKeys]: https://github.com/nodef/extra-map/wiki/intersectionKeys
 [:vhs:]: https://asciinema.org/a/339067
+[:running:]: https://npm.runkit.com/@extra-entries/union-keys
+[:package:]: https://www.npmjs.com/package/@extra-entries/union-keys
+[:moon:]: https://www.npmjs.com/package/@extra-entries/union-keys.min
+[:ledger:]: https://unpkg.com/@extra-entries/union-keys/

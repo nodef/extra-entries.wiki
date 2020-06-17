@@ -3,10 +3,9 @@ Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-map.filter(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
-// ths: this argument
+entries.filter(x, fn);
+// x:  entries
+// fn: test function (v, k, x)
 ```
 
 ```javascript
@@ -49,3 +48,7 @@ map.filter(x, v => v % 2 === 0);
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339003
+[:running:]: https://npm.runkit.com/@extra-entries/filter
+[:package:]: https://www.npmjs.com/package/@extra-entries/filter
+[:moon:]: https://www.npmjs.com/package/@extra-entries/filter.min
+[:ledger:]: https://unpkg.com/@extra-entries/filter/

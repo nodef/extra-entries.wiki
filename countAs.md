@@ -2,10 +2,9 @@ Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Alternatives: [count], [countAs].
 
 ```javascript
-map.countAs(x, fn, [ths]);
-// x:   a map
-// fn:  map function (v, k, x)
-// ths: this argument
+entries.countAs(x, fn);
+// x:  entries
+// fn: map function (v, k, x)
 // --> Map {value => count}
 ```
 
@@ -33,4 +32,8 @@ map.countAs(x, v => v % 2);
 [:ledger:]: https://unpkg.com/@extra-map/count-as/
 [count]: https://github.com/nodef/extra-map/wiki/count
 [countAs]: https://github.com/nodef/extra-map/wiki/countAs
-[:vhs:]: https://asciinema.org/a/338993
+[:running:]: https://npm.runkit.com/@extra-entries/count-as
+[:package:]: https://www.npmjs.com/package/@extra-entries/count-as
+[:moon:]: https://www.npmjs.com/package/@extra-entries/count-as.min
+[:ledger:]: https://unpkg.com/@extra-entries/count-as/
+[:vhs:]: https://asciinema.org/a/340301

@@ -3,8 +3,8 @@ Keeps first n entries only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [take], [drop].
 
 ```javascript
-map.take(x, [n]);
-// x: a map
+entries.take(x, [n]);
+// x: entries
 // n: number of entries (1)
 ```
 
@@ -34,3 +34,7 @@ map.take(x, 3);
 [take$]: https://github.com/nodef/extra-map/wiki/take$
 [drop]: https://github.com/nodef/extra-map/wiki/drop
 [:vhs:]: https://asciinema.org/a/339064
+[:running:]: https://npm.runkit.com/@extra-entries/take
+[:package:]: https://www.npmjs.com/package/@extra-entries/take
+[:moon:]: https://www.npmjs.com/package/@extra-entries/take.min
+[:ledger:]: https://unpkg.com/@extra-entries/take/

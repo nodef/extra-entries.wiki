@@ -2,10 +2,9 @@ Finds key of first entry passing a test. [:running:] [:vhs:] [:package:] [:moon:
 > Alternatives: [scanWhile], [scanUntil].
 
 ```javascript
-map.scanUntil(x, fn, [ths]);
-// x:   a map
-// fn:  test function (v, k, x)
-// ths: this argument
+entries.scanUntil(x, fn);
+// x:  entries
+// fn: test function (v, k, x)
 ```
 
 ```javascript
@@ -36,3 +35,7 @@ map.scanUntil(x, v => v % 8 === 0);
 [:moon:]: https://www.npmjs.com/package/@extra-map/scan-until.min
 [:ledger:]: https://unpkg.com/@extra-map/scan-until/
 [:vhs:]: https://asciinema.org/a/339045
+[:running:]: https://npm.runkit.com/@extra-entries/scan-until
+[:package:]: https://www.npmjs.com/package/@extra-entries/scan-until
+[:moon:]: https://www.npmjs.com/package/@extra-entries/scan-until.min
+[:ledger:]: https://unpkg.com/@extra-entries/scan-until/

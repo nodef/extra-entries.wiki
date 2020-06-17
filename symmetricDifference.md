@@ -1,10 +1,10 @@
-Gives entries not present in both maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries not present in both entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
-map.symmetricDifference(x, y);
-// x: a map
-// y: another map
+entries.symmetricDifference(x, y);
+// x: entries
+// y: another entries
 ```
 
 ```javascript
@@ -40,3 +40,7 @@ map.symmetricDifference(x, y);
 [symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/339061
+[:running:]: https://npm.runkit.com/@extra-entries/symmetric-difference
+[:package:]: https://www.npmjs.com/package/@extra-entries/symmetric-difference
+[:moon:]: https://www.npmjs.com/package/@extra-entries/symmetric-difference.min
+[:ledger:]: https://unpkg.com/@extra-entries/symmetric-difference/

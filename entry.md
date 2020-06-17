@@ -2,8 +2,8 @@ Picks an arbitrary entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [entry], [entries], [isEntry].
 
 ```javascript
-map.entry(x, [r]);
-// x: a map
+entries.entry(x, [r]);
+// x: entries
 // r: random seed 0->1
 ```
 
@@ -29,4 +29,8 @@ map.entry(x, 0.5);
 [entry]: https://github.com/nodef/extra-map/wiki/entry
 [entries]: https://github.com/nodef/extra-map/wiki/entries
 [isEntry]: https://github.com/nodef/extra-map/wiki/isEntry
-[:vhs:]: https://asciinema.org/a/338999
+[:running:]: https://npm.runkit.com/@extra-entries/entry
+[:package:]: https://www.npmjs.com/package/@extra-entries/entry
+[:moon:]: https://www.npmjs.com/package/@extra-entries/entry.min
+[:ledger:]: https://unpkg.com/@extra-entries/entry/
+[:vhs:]: https://asciinema.org/a/340305
