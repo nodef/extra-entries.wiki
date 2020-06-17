@@ -27,10 +27,6 @@ map.getAll(x, ['e']);
 [get]: https://github.com/nodef/extra-map/wiki/get
 [set]: https://github.com/nodef/extra-map/wiki/set
 [remove]: https://github.com/nodef/extra-map/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-map/get-all
-[:package:]: https://www.npmjs.com/package/@extra-map/get-all
-[:moon:]: https://www.npmjs.com/package/@extra-map/get-all.min
-[:ledger:]: https://unpkg.com/@extra-map/get-all/
 [:vhs:]: https://asciinema.org/a/340125
 [:running:]: https://npm.runkit.com/@extra-entries/get-all
 [:package:]: https://www.npmjs.com/package/@extra-entries/get-all

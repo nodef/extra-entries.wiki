@@ -25,10 +25,6 @@ map.searchAll(x, v => Math.abs(v) === 2);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-map/search-all
-[:package:]: https://www.npmjs.com/package/@extra-map/search-all
-[:moon:]: https://www.npmjs.com/package/@extra-map/search-all.min
-[:ledger:]: https://unpkg.com/@extra-map/search-all/
 [search]: https://github.com/nodef/extra-map/wiki/search
 [searchAll]: https://github.com/nodef/extra-map/wiki/searchAll
 [searchValue]: https://github.com/nodef/extra-map/wiki/searchValue

@@ -36,10 +36,6 @@ map.filter(x, v => v % 2 === 0);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-map/filter
-[:package:]: https://www.npmjs.com/package/@extra-map/filter
-[:moon:]: https://www.npmjs.com/package/@extra-map/filter.min
-[:ledger:]: https://unpkg.com/@extra-map/filter/
 [filter]: https://github.com/nodef/extra-map/wiki/filter
 [filter$]: https://github.com/nodef/extra-map/wiki/filter$
 [map]: https://github.com/nodef/extra-map/wiki/map

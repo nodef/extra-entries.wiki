@@ -26,10 +26,6 @@ map.reduce(x, (acc, v) => acc+v, 100);
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 - [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
 
-[:running:]: https://npm.runkit.com/@extra-map/reduce
-[:package:]: https://www.npmjs.com/package/@extra-map/reduce
-[:moon:]: https://www.npmjs.com/package/@extra-map/reduce.min
-[:ledger:]: https://unpkg.com/@extra-map/reduce/
 [map]: https://github.com/nodef/extra-map/wiki/map
 [reduce]: https://github.com/nodef/extra-map/wiki/reduce
 [filter]: https://github.com/nodef/extra-map/wiki/filter

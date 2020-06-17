@@ -24,10 +24,6 @@ map.forEach(x, v => console.log(v));
 - [Array.forEach: sugarjs](https://sugarjs.com/docs/#/ES5/Array/forEach)
 - [foreach: @manuelstofer](https://www.npmjs.com/package/foreach)
 
-[:running:]: https://npm.runkit.com/@extra-map/for-each
-[:package:]: https://www.npmjs.com/package/@extra-map/for-each
-[:moon:]: https://www.npmjs.com/package/@extra-map/for-each.min
-[:ledger:]: https://unpkg.com/@extra-map/for-each/
 [:vhs:]: https://asciinema.org/a/339011
 [:running:]: https://npm.runkit.com/@extra-entries/for-each
 [:package:]: https://www.npmjs.com/package/@extra-entries/for-each

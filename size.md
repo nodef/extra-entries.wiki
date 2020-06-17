@@ -19,10 +19,6 @@ map.size(x);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[:running:]: https://npm.runkit.com/@extra-map/size
-[:package:]: https://www.npmjs.com/package/@extra-map/size
-[:moon:]: https://www.npmjs.com/package/@extra-map/size.min
-[:ledger:]: https://unpkg.com/@extra-map/size/
 [size]: https://github.com/nodef/extra-map/wiki/size
 [isEmpty]: https://github.com/nodef/extra-map/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/339055

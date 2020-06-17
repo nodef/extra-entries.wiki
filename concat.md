@@ -24,10 +24,6 @@ map.concat(x, y, z);
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
 
-[:running:]: https://npm.runkit.com/@extra-map/concat
-[:package:]: https://www.npmjs.com/package/@extra-map/concat
-[:moon:]: https://www.npmjs.com/package/@extra-map/concat.min
-[:ledger:]: https://unpkg.com/@extra-map/concat/
 [concat]: https://github.com/nodef/extra-map/wiki/concat
 [concat$]: https://github.com/nodef/extra-map/wiki/concat$
 [:running:]: https://npm.runkit.com/@extra-entries/concat

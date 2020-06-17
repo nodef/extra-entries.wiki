@@ -24,10 +24,6 @@ map.map(x, v => v * 2);
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
 
-[:running:]: https://npm.runkit.com/@extra-map/map
-[:package:]: https://www.npmjs.com/package/@extra-map/map
-[:moon:]: https://www.npmjs.com/package/@extra-map/map.min
-[:ledger:]: https://unpkg.com/@extra-map/map/
 [map]: https://github.com/nodef/extra-map/wiki/map
 [map$]: https://github.com/nodef/extra-map/wiki/map$
 [reduce]: https://github.com/nodef/extra-map/wiki/reduce

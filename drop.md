@@ -25,10 +25,6 @@ map.drop(x, 3);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [_.drop: lodash](https://lodash.com/docs/4.17.15#drop)
 
-[:running:]: https://npm.runkit.com/@extra-map/drop
-[:package:]: https://www.npmjs.com/package/@extra-map/drop
-[:moon:]: https://www.npmjs.com/package/@extra-map/drop.min
-[:ledger:]: https://unpkg.com/@extra-map/drop/
 [drop]: https://github.com/nodef/extra-map/wiki/drop
 [drop$]: https://github.com/nodef/extra-map/wiki/drop$
 [take]: https://github.com/nodef/extra-map/wiki/take

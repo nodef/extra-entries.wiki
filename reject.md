@@ -37,10 +37,6 @@ map.reject(x, v => v % 2 === 0);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-map/reject
-[:package:]: https://www.npmjs.com/package/@extra-map/reject
-[:moon:]: https://www.npmjs.com/package/@extra-map/reject.min
-[:ledger:]: https://unpkg.com/@extra-map/reject/
 [reject]: https://github.com/nodef/extra-map/wiki/reject
 [reject$]: https://github.com/nodef/extra-map/wiki/reject$
 [map]: https://github.com/nodef/extra-map/wiki/map

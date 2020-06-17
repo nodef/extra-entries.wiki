@@ -22,10 +22,6 @@ map.entry(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:running:]: https://npm.runkit.com/@extra-map/entry
-[:package:]: https://www.npmjs.com/package/@extra-map/entry
-[:moon:]: https://www.npmjs.com/package/@extra-map/entry.min
-[:ledger:]: https://unpkg.com/@extra-map/entry/
 [entry]: https://github.com/nodef/extra-map/wiki/entry
 [entries]: https://github.com/nodef/extra-map/wiki/entries
 [isEntry]: https://github.com/nodef/extra-map/wiki/isEntry

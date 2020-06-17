@@ -24,10 +24,6 @@ map.get(x, 'd');
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[:running:]: https://npm.runkit.com/@extra-map/get
-[:package:]: https://www.npmjs.com/package/@extra-map/get
-[:moon:]: https://www.npmjs.com/package/@extra-map/get.min
-[:ledger:]: https://unpkg.com/@extra-map/get/
 [get]: https://github.com/nodef/extra-map/wiki/get
 [set]: https://github.com/nodef/extra-map/wiki/set
 [remove]: https://github.com/nodef/extra-map/wiki/remove

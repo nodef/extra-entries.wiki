@@ -51,10 +51,6 @@ map.chunk(x, 4, 3);
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
 
-[:running:]: https://npm.runkit.com/@extra-map/chunk
-[:package:]: https://www.npmjs.com/package/@extra-map/chunk
-[:moon:]: https://www.npmjs.com/package/@extra-map/chunk.min
-[:ledger:]: https://unpkg.com/@extra-map/chunk/
 [:running:]: https://npm.runkit.com/@extra-entries/chunk
 [:package:]: https://www.npmjs.com/package/@extra-entries/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-entries/chunk.min

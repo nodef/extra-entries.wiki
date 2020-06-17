@@ -23,10 +23,6 @@ map.is(1);
 - [Array.isArray: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray)
 - [Array.isArray: sugarjs](https://sugarjs.com/docs/#/ES5/Array/isArray)
 
-[:running:]: https://npm.runkit.com/@extra-map/is
-[:package:]: https://www.npmjs.com/package/@extra-map/is
-[:moon:]: https://www.npmjs.com/package/@extra-map/is.min
-[:ledger:]: https://unpkg.com/@extra-map/is/
 [:vhs:]: https://asciinema.org/a/339019
 [:running:]: https://npm.runkit.com/@extra-entries/is
 [:package:]: https://www.npmjs.com/package/@extra-entries/is
