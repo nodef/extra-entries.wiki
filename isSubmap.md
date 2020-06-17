@@ -12,19 +12,19 @@ entries.isSubmap(x, y, [fc], [fm]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-var y = new Map([['b', 2], ['d', 4]]);
-map.isSubmap(x, y);
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var y = [['b', 2], ['d', 4]];
+entries.isSubmap(x, y);
 // true
 
-var y = new Map([['b', -2], ['d', -4]]);
-map.isSubmap(x, y);
+var y = [['b', -2], ['d', -4]];
+entries.isSubmap(x, y);
 // false
 
-map.isSubmap(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+entries.isSubmap(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-map.isSubmap(x, y, null, v => Math.abs(v));
+entries.isSubmap(x, y, null, v => Math.abs(v));
 // true
 ```
 
@@ -33,9 +33,6 @@ map.isSubmap(x, y, null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[subobject]: https://github.com/nodef/extra-map/wiki/subobject
-[subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
-[isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
 [:vhs:]: https://asciinema.org/a/339025
 [:running:]: https://npm.runkit.com/@extra-entries/is-submap
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-submap

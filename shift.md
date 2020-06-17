@@ -9,13 +9,13 @@ entries.shift(x);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.shift(x);
-// Map(2) { 'b' => 2, 'c' => 3 }
+var x = [['a', 1], ['b', 2], ['c', 3]];
+[...entries.shift(x)];
+// [ [ 'b', 2 ], [ 'c', 3 ] ]
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.shift(x);
-// Map(3) { 'b' => 2, 'c' => 3, 'd' => 4 }
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+[...entries.shift(x)];
+// [ [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ] ]
 ```
 
 ### references
@@ -23,8 +23,6 @@ map.shift(x);
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[shift]: https://github.com/nodef/extra-map/wiki/shift
-[shift$]: https://github.com/nodef/extra-map/wiki/shift$
 [:vhs:]: https://asciinema.org/a/339054
 [:running:]: https://npm.runkit.com/@extra-entries/shift
 [:package:]: https://www.npmjs.com/package/@extra-entries/shift

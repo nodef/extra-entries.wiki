@@ -22,9 +22,6 @@ entries.value(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[value]: https://github.com/nodef/extra-map/wiki/value
-[values]: https://github.com/nodef/extra-map/wiki/values
-[isValue]: https://github.com/nodef/extra-map/wiki/isValue
 [:vhs:]: https://asciinema.org/a/339068
 [:running:]: https://npm.runkit.com/@extra-entries/value
 [:package:]: https://www.npmjs.com/package/@extra-entries/value

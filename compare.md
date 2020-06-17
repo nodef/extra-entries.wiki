@@ -39,10 +39,4 @@ map.compare(x, y, null, v => Math.abs(v));
 - [string::compare: cplusplus](http://www.cplusplus.com/reference/string/string/compare/)
 - [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
 
-[:running:]: https://npm.runkit.com/@extra-map/compare
-[:package:]: https://www.npmjs.com/package/@extra-map/compare
-[:moon:]: https://www.npmjs.com/package/@extra-map/compare.min
-[:ledger:]: https://unpkg.com/@extra-map/compare/
-[compare]: https://github.com/nodef/extra-map/wiki/compare
-[isEqual]: https://github.com/nodef/extra-map/wiki/isEqual
 [:vhs:]: https://asciinema.org/a/338989

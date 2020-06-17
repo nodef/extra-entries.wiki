@@ -13,14 +13,14 @@ entries.searchValue(x, v, [fc], [fm]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', -2], ['c', 3], ['d', 2], ['e', 5]]);
-map.searchValue(x, 2);
+var x = [['a', 1], ['b', -2], ['c', 3], ['d', 2], ['e', 5]];
+entries.searchValue(x, 2);
 // 'd'                                            ^
 
-map.searchValue(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
+entries.searchValue(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 // 'b'                       ^
 
-map.searchValue(x, 2, null, v => Math.abs(v));
+entries.searchValue(x, 2, null, v => Math.abs(v));
 // 'b'                       ^
 ```
 
@@ -30,9 +30,6 @@ map.searchValue(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
-[searchValueAll]: https://github.com/nodef/extra-map/wiki/searchValueAll
-[search]: https://github.com/nodef/extra-map/wiki/search
 [:vhs:]: https://asciinema.org/a/339049
 [:running:]: https://npm.runkit.com/@extra-entries/search-value
 [:package:]: https://www.npmjs.com/package/@extra-entries/search-value

@@ -11,9 +11,9 @@ entries.map(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.map(x, v => v * 2);
-// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 8 }
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+[...entries.map(x, v => v * 2)];
+// [ [ 'a', 2 ], [ 'b', 4 ], [ 'c', 6 ], [ 'd', 8 ] ]
 ```
 
 ### references
@@ -24,13 +24,6 @@ map.map(x, v => v * 2);
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
 
-[map]: https://github.com/nodef/extra-map/wiki/map
-[map$]: https://github.com/nodef/extra-map/wiki/map$
-[reduce]: https://github.com/nodef/extra-map/wiki/reduce
-[filter]: https://github.com/nodef/extra-map/wiki/filter
-[filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
-[reject]: https://github.com/nodef/extra-map/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339032
 [:running:]: https://npm.runkit.com/@extra-entries/map
 [:package:]: https://www.npmjs.com/package/@extra-entries/map

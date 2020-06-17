@@ -9,8 +9,8 @@ entries.length(x);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.length(x);
+var x = [['a', 1], ['b', 2], ['c', 3]];
+entries.length(x);
 // 3
 ```
 
@@ -19,8 +19,6 @@ map.length(x);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[size]: https://github.com/nodef/extra-map/wiki/size
-[isEmpty]: https://github.com/nodef/extra-map/wiki/isEmpty
 [:vhs:]: https://asciinema.org/a/339030
 [:running:]: https://npm.runkit.com/@extra-entries/length
 [:package:]: https://www.npmjs.com/package/@extra-entries/length

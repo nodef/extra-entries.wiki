@@ -11,24 +11,19 @@ entries.partition(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.partition(x, v => v % 2 == 0);
-// [ Map(2) { 'b' => 2, 'd' => 4 }, Map(2) { 'a' => 1, 'c' => 3 } ]
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+entries.partition(x, v => v % 2 == 0).map(x => [...x]);
+// [ [ [ 'b', 2 ], [ 'd', 4 ] ], [ [ 'a', 1 ], [ 'c', 3 ] ] ]
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.partition(x, v => v % 2 == 1);
-// [
-//   Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 },
-//   Map(2) { 'b' => 2, 'd' => 4 }
-// ]
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
+entries.partition(x, v => v % 2 == 1).map(x => [...x]);
+// [ [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ], [ [ 'b', 2 ], [ 'd', 4 ] ] ]
 ```
 
 ### references
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[partition]: https://github.com/nodef/extra-map/wiki/partition
-[partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
 [:vhs:]: https://asciinema.org/a/339035
 [:running:]: https://npm.runkit.com/@extra-entries/partition
 [:package:]: https://www.npmjs.com/package/@extra-entries/partition

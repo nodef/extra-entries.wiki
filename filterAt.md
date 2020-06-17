@@ -36,13 +36,6 @@ map.filterAt(x, ['b', 'd']);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
-[filterAt$]: https://github.com/nodef/extra-map/wiki/filterAt$
-[map]: https://github.com/nodef/extra-map/wiki/map
-[reduce]: https://github.com/nodef/extra-map/wiki/reduce
-[filter]: https://github.com/nodef/extra-map/wiki/filter
-[reject]: https://github.com/nodef/extra-map/wiki/reject
-[rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
 [:vhs:]: https://asciinema.org/a/339005
 [:running:]: https://npm.runkit.com/@extra-entries/filter-at
 [:package:]: https://www.npmjs.com/package/@extra-entries/filter-at

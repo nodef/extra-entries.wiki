@@ -13,15 +13,15 @@ entries.searchValueAll(x, v, [fc], [fm]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', -2], ['c', 3], ['d', 2], ['e', 5]]);
-map.searchValueAll(x, 2);
-// [ 'd' ]                                        ^
+var x = [['a', 1], ['b', -2], ['c', 3], ['d', 2], ['e', 5]];
+[...entries.searchValueAll(x, 2)];
+// [ 'd' ]                                ^
 
-map.searchValueAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 'b', 'd' ]               ^                   ^
+[...entries.searchValueAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b))];
+// [ 'b', 'd' ]      ^                    ^
 
-map.searchValueAll(x, 2, null, v => Math.abs(v));
-// [ 'b', 'd' ]               ^                   ^
+[...entries.searchValueAll(x, 2, null, v => Math.abs(v))];
+// [ 'b', 'd' ]      ^                    ^
 ```
 
 ### references
@@ -30,9 +30,6 @@ map.searchValueAll(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
-[searchValueAll]: https://github.com/nodef/extra-map/wiki/searchValueAll
-[search]: https://github.com/nodef/extra-map/wiki/search
 [:vhs:]: https://asciinema.org/a/339050
 [:running:]: https://npm.runkit.com/@extra-entries/search-value-all
 [:package:]: https://www.npmjs.com/package/@extra-entries/search-value-all

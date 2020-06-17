@@ -25,8 +25,6 @@ map.head(x);
 - [_.head: lodash](https://lodash.com/docs/4.17.15#head)
 - [Array.first: sugarjs](https://sugarjs.com/docs/#/Array/first)
 
-[head]: https://github.com/nodef/extra-map/wiki/head
-[tail]: https://github.com/nodef/extra-map/wiki/tail
 [:vhs:]: https://asciinema.org/a/339015
 [:running:]: https://npm.runkit.com/@extra-entries/head
 [:package:]: https://www.npmjs.com/package/@extra-entries/head

@@ -11,11 +11,11 @@ entries.search(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 2]]);
-map.search(x, v => v === 2);
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 2]];
+entries.search(x, v => v === 2);
 // 'b'                       ^
 
-map.search(x, v => v === 4);
+entries.search(x, v => v === 4);
 // undefined
 ```
 
@@ -25,10 +25,6 @@ map.search(x, v => v === 4);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[search]: https://github.com/nodef/extra-map/wiki/search
-[searchAll]: https://github.com/nodef/extra-map/wiki/searchAll
-[searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
-[find]: https://github.com/nodef/extra-map/wiki/find
 [:vhs:]: https://asciinema.org/a/339047
 [:running:]: https://npm.runkit.com/@extra-entries/search
 [:package:]: https://www.npmjs.com/package/@extra-entries/search

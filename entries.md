@@ -18,9 +18,6 @@ var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 
-[keys]: https://github.com/nodef/extra-map/wiki/keys
-[values]: https://github.com/nodef/extra-map/wiki/values
-[entries]: https://github.com/nodef/extra-map/wiki/entries
 [:running:]: https://npm.runkit.com/@extra-entries/entries
 [:package:]: https://www.npmjs.com/package/@extra-entries/entries
 [:moon:]: https://www.npmjs.com/package/@extra-entries/entries.min

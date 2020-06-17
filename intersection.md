@@ -30,12 +30,6 @@ map.intersection(x, y, (a, b) => b);
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
-[union]: https://github.com/nodef/extra-map/wiki/union
-[intersection]: https://github.com/nodef/extra-map/wiki/intersection
-[difference]: https://github.com/nodef/extra-map/wiki/difference
-[symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
-[isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
-[intersection$]: https://github.com/nodef/extra-map/wiki/intersection$
 [:vhs:]: https://asciinema.org/a/339017
 [:running:]: https://npm.runkit.com/@extra-entries/intersection
 [:package:]: https://www.npmjs.com/package/@extra-entries/intersection

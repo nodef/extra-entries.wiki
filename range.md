@@ -12,14 +12,14 @@ entries.range(x, [fc], [fm]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.range(x);
+var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+entries.range(x);
 // [ [ 'd', -4 ], [ 'b', 2 ] ]
 
-map.range(x, (a, b) => Math.abs(a) - Math.abs(b));
+entries.range(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ [ 'a', 1 ], [ 'd', -4 ] ]
 
-map.range(x, null, v => Math.abs(v));
+entries.range(x, null, v => Math.abs(v));
 // [ [ 'a', 1 ], [ 'd', -4 ] ]
 ```
 
@@ -27,9 +27,6 @@ map.range(x, null, v => Math.abs(v));
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
-[min]: https://github.com/nodef/extra-map/wiki/min
-[max]: https://github.com/nodef/extra-map/wiki/max
-[range]: https://github.com/nodef/extra-map/wiki/range
 [:vhs:]: https://asciinema.org/a/339037
 [:running:]: https://npm.runkit.com/@extra-entries/range
 [:package:]: https://www.npmjs.com/package/@extra-entries/range

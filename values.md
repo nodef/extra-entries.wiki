@@ -18,9 +18,6 @@ var x = [['a', 1], ['b', 2], ['c', 3]];
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 
-[value]: https://github.com/nodef/extra-map/wiki/value
-[values]: https://github.com/nodef/extra-map/wiki/values
-[isValue]: https://github.com/nodef/extra-map/wiki/isValue
 [:vhs:]: https://asciinema.org/a/339070
 [:running:]: https://npm.runkit.com/@extra-entries/values
 [:package:]: https://www.npmjs.com/package/@extra-entries/values

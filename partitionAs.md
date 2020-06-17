@@ -10,15 +10,15 @@ entries.partitionAs(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.partitionAs(x, v => v % 2 == 0);
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+entries.partitionAs(x, v => v % 2 == 0);
 // Map(2) {
 //   false => Map(2) { 'a' => 1, 'c' => 3 },
 //   true => Map(2) { 'b' => 2, 'd' => 4 }
 // }
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.partitionAs(x, v => v % 3);
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
+entries.partitionAs(x, v => v % 3);
 // Map(3) {
 //   1 => Map(2) { 'a' => 1, 'd' => 4 },
 //   2 => Map(2) { 'b' => 2, 'e' => 5 },
@@ -30,8 +30,6 @@ map.partitionAs(x, v => v % 3);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[partition]: https://github.com/nodef/extra-map/wiki/partition
-[partitionAs]: https://github.com/nodef/extra-map/wiki/partitionAs
 [:vhs:]: https://asciinema.org/a/339036
 [:running:]: https://npm.runkit.com/@extra-entries/partition-as
 [:package:]: https://www.npmjs.com/package/@extra-entries/partition-as

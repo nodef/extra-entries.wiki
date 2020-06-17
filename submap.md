@@ -29,9 +29,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 - [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
-[subobject]: https://github.com/nodef/extra-map/wiki/subobject
-[subobjects]: https://github.com/nodef/extra-map/wiki/subobjects
-[isSubobject]: https://github.com/nodef/extra-map/wiki/isSubobject
 [:vhs:]: https://asciinema.org/a/339057
 [:running:]: https://npm.runkit.com/@extra-entries/submap
 [:package:]: https://www.npmjs.com/package/@extra-entries/submap

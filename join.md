@@ -10,11 +10,11 @@ entries.join(x, [sep], [asc]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
-map.join(x);
+var x = [['a', 1], ['b', 2], ['c', 3]];
+entries.join(x);
 // 'a=1,b=2,c=3'
 
-map.join(x, ', ', ' => ');
+entries.join(x, ', ', ' => ');
 // 'a => 1, b => 2, c => 3'
 ```
 

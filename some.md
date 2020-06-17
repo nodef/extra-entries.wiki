@@ -24,8 +24,6 @@ entries.some(x, v => v < 0);
 - [any: Python](https://docs.python.org/3/library/functions.html#any)
 - [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
 
-[some]: https://github.com/nodef/extra-map/wiki/some
-[every]: https://github.com/nodef/extra-map/wiki/every
 [:vhs:]: https://asciinema.org/a/339056
 [:running:]: https://npm.runkit.com/@extra-entries/some
 [:package:]: https://www.npmjs.com/package/@extra-entries/some

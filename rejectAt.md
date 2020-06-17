@@ -11,12 +11,12 @@ entries.rejectAt(x, ks);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]]);
-map.rejectAt(x, ['a', 'c', 'e']);
-// Map(2) { 'b' => 2, 'd' => 4 }
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
+[...entries.rejectAt(x, ['a', 'c', 'e'])];
+// [ [ 'b', 2 ], [ 'd', 4 ] ]
 
-map.rejectAt(x, ['b', 'd']);
-// Map(3) { 'a' => 1, 'c' => 3, 'e' => 5 }
+[...entries.rejectAt(x, ['b', 'd'])];
+// [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ]
 ```
 
 ### references
@@ -36,13 +36,6 @@ map.rejectAt(x, ['b', 'd']);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
-[rejectAt$]: https://github.com/nodef/extra-map/wiki/rejectAt$
-[map]: https://github.com/nodef/extra-map/wiki/map
-[reduce]: https://github.com/nodef/extra-map/wiki/reduce
-[filter]: https://github.com/nodef/extra-map/wiki/filter
-[filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
-[reject]: https://github.com/nodef/extra-map/wiki/reject
 [:vhs:]: https://asciinema.org/a/339042
 [:running:]: https://npm.runkit.com/@extra-entries/reject-at
 [:package:]: https://www.npmjs.com/package/@extra-entries/reject-at

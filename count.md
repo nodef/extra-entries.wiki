@@ -25,8 +25,6 @@ map.count(x, v => v % 2 === 0);
 - [Array.count: sugarjs](https://sugarjs.com/docs/#/Array/count)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[count]: https://github.com/nodef/extra-map/wiki/count
-[countAs]: https://github.com/nodef/extra-map/wiki/countAs
 [:running:]: https://npm.runkit.com/@extra-entries/count
 [:package:]: https://www.npmjs.com/package/@extra-entries/count
 [:moon:]: https://www.npmjs.com/package/@extra-entries/count.min

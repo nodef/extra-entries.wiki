@@ -25,10 +25,6 @@ map.find(x, v => v % 8 === 0);
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
 
-[find]: https://github.com/nodef/extra-map/wiki/find
-[findAll]: https://github.com/nodef/extra-map/wiki/findAll
-[search]: https://github.com/nodef/extra-map/wiki/search
-[searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
 [:vhs:]: https://asciinema.org/a/339007
 [:running:]: https://npm.runkit.com/@extra-entries/find
 [:package:]: https://www.npmjs.com/package/@extra-entries/find

@@ -10,11 +10,11 @@ entries.scanWhile(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 2]]);
-map.scanWhile(x, v => v % 2 !== 0);
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 2]];
+entries.scanWhile(x, v => v % 2 !== 0);
 // 'b'                       ^
 
-map.scanWhile(x, v => v % 8 !== 0);
+entries.scanWhile(x, v => v % 8 !== 0);
 // undefined
 ```
 
@@ -24,8 +24,6 @@ map.scanWhile(x, v => v % 8 !== 0);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[scanWhile]: https://github.com/nodef/extra-map/wiki/scanWhile
-[scanUntil]: https://github.com/nodef/extra-map/wiki/scanUntil
 [:vhs:]: https://asciinema.org/a/339046
 [:running:]: https://npm.runkit.com/@extra-entries/scan-while
 [:package:]: https://www.npmjs.com/package/@extra-entries/scan-while

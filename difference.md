@@ -31,12 +31,6 @@ map.difference(x, y);
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
-[union]: https://github.com/nodef/extra-map/wiki/union
-[intersection]: https://github.com/nodef/extra-map/wiki/intersection
-[difference]: https://github.com/nodef/extra-map/wiki/difference
-[symmetricDifference]: https://github.com/nodef/extra-map/wiki/symmetricDifference
-[isDisjoint]: https://github.com/nodef/extra-map/wiki/isDisjoint
-[difference$]: https://github.com/nodef/extra-map/wiki/difference$
 [:running:]: https://npm.runkit.com/@extra-entries/difference
 [:package:]: https://www.npmjs.com/package/@extra-entries/difference
 [:moon:]: https://www.npmjs.com/package/@extra-entries/difference.min

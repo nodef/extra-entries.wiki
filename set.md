@@ -12,12 +12,12 @@ entries.set(x, k, v);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 2], ['b', 4], ['c', 6], ['d', 8]]);
-map.set(x, 'b', 40);
-// Map(4) { 'a' => 2, 'b' => 40, 'c' => 6, 'd' => 8 }
+var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
+[...entries.set(x, 'b', 40)];
+// [ [ 'a', 2 ], [ 'b', 40 ], [ 'c', 6 ], [ 'd', 8 ] ]
 
-map.set(x, 'd', 80);
-// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 80 }
+[...entries.set(x, 'd', 80)];
+// [ [ 'a', 2 ], [ 'b', 4 ], [ 'c', 6 ], [ 'd', 80 ] ]
 ```
 
 ### references
@@ -25,10 +25,6 @@ map.set(x, 'd', 80);
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
-[set]: https://github.com/nodef/extra-map/wiki/set
-[set$]: https://github.com/nodef/extra-map/wiki/set$
-[get]: https://github.com/nodef/extra-map/wiki/get
-[remove]: https://github.com/nodef/extra-map/wiki/remove
 [:vhs:]: https://asciinema.org/a/339052
 [:running:]: https://npm.runkit.com/@extra-entries/set
 [:package:]: https://www.npmjs.com/package/@extra-entries/set

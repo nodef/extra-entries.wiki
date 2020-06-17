@@ -11,14 +11,14 @@ entries.min(x, [fc], [fm]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.min(x);
+var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+entries.min(x);
 // [ 'd', -4 ]
 
-map.min(x, (a, b) => Math.abs(a) - Math.abs(b));
+entries.min(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 'a', 1 ]
 
-map.min(x, null, v => Math.abs(v));
+entries.min(x, null, v => Math.abs(v));
 // [ 'a', 1 ]
 ```
 
@@ -27,9 +27,6 @@ map.min(x, null, v => Math.abs(v));
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 - [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)
 
-[min]: https://github.com/nodef/extra-map/wiki/min
-[max]: https://github.com/nodef/extra-map/wiki/max
-[range]: https://github.com/nodef/extra-map/wiki/range
 [:vhs:]: https://asciinema.org/a/339034
 [:running:]: https://npm.runkit.com/@extra-entries/min
 [:package:]: https://www.npmjs.com/package/@extra-entries/min

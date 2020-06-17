@@ -12,14 +12,14 @@ entries.isValue(x, v, [fc], [fm]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3]]);
-map.isValue(x, 3);
+var x = [['a', 1], ['b', 2], ['c', -3]];
+entries.isValue(x, 3);
 // false
 
-map.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+entries.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-map.isValue(x, 3, null, v => Math.abs(v));
+entries.isValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
@@ -28,9 +28,6 @@ map.isValue(x, 3, null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[value]: https://github.com/nodef/extra-map/wiki/value
-[values]: https://github.com/nodef/extra-map/wiki/values
-[isValue]: https://github.com/nodef/extra-map/wiki/isValue
 [:vhs:]: https://asciinema.org/a/339027
 [:running:]: https://npm.runkit.com/@extra-entries/is-value
 [:package:]: https://www.npmjs.com/package/@extra-entries/is-value

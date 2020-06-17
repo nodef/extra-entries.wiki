@@ -11,14 +11,14 @@ entries.max(x, [fc], [fm]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.max(x);
+var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+entries.max(x);
 // [ 'b', 2 ]
 
-map.max(x, (a, b) => Math.abs(a) - Math.abs(b));
+entries.max(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 'd', -4 ]
 
-map.max(x, null, v => Math.abs(v));
+entries.max(x, null, v => Math.abs(v));
 // [ 'd', -4 ]
 ```
 
@@ -27,9 +27,6 @@ map.max(x, null, v => Math.abs(v));
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
 
-[min]: https://github.com/nodef/extra-map/wiki/min
-[max]: https://github.com/nodef/extra-map/wiki/max
-[range]: https://github.com/nodef/extra-map/wiki/range
 [:vhs:]: https://asciinema.org/a/339033
 [:running:]: https://npm.runkit.com/@extra-entries/max
 [:package:]: https://www.npmjs.com/package/@extra-entries/max
