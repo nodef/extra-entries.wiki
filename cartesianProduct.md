@@ -10,16 +10,16 @@ entries.cartesianProduct(xs, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new [['a', 1], ['b', 2], ['c', 3]];
-var y = new [['d', 10], ['e', 20]];
-[...entries.cartesianProduct([x, y])];
+var x = [['a', 1], ['b', 2], ['c', 3]];
+var y = [['d', 10], ['e', 20]];
+[...entries.cartesianProduct([x, y])].map(x => [...x]);
 // [
-//   Map(2) { 'a' => 1, 'd' => 10 },
-//   Map(2) { 'a' => 1, 'e' => 20 },
-//   Map(2) { 'b' => 2, 'd' => 10 },
-//   Map(2) { 'b' => 2, 'e' => 20 },
-//   Map(2) { 'c' => 3, 'd' => 10 },
-//   Map(2) { 'c' => 3, 'e' => 20 }
+//   [ [ 'a', 1 ], [ 'd', 10 ] ],
+//   [ [ 'a', 1 ], [ 'e', 20 ] ],
+//   [ [ 'b', 2 ], [ 'd', 10 ] ],
+//   [ [ 'b', 2 ], [ 'e', 20 ] ],
+//   [ [ 'c', 3 ], [ 'd', 10 ] ],
+//   [ [ 'c', 3 ], [ 'e', 20 ] ]
 // ]
 
 [...entries.cartesianProduct([x, y], a => entries.max(a))];
