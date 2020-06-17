@@ -1,21 +1,37 @@
-Get first value in [entries] that satisfies a test, like [Array.find()].
+Finds a value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [find], [findAll].<br>
+> Similar: [find], [search], [searchValue].
 
 ```javascript
-const find = require('@extra-entries/find');
-// find(<entries>, <test function>, [this], [begin=0], [end])
-// - <test function>(<value>, <key>, <entries>)
-// -> <first value>
-
-find([5, 3, 9, 1, 1, 6].entries(), (v) => v>5);
-// 9
-find(new Set(['length', 'mass', 'time']).entries(), (v, k, ent) => k.includes('i'));
-// 'time'
-find(Object.entries({t: 20, i: 9, m: 13, e: 5}), (v, k, ent) => v<10);
-// 9
+map.find(x, fn, [ths]);
+// x:   a map
+// fn:  test function (v, k, x)
+// ths: this argument
 ```
 
+```javascript
+const map = require('extra-map');
 
-[![extra-entries](https://i.imgur.com/iICkjUV.jpg)](https://www.npmjs.com/package/extra-entries)
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.find(x, v => v % 2 === 0);
+// 2                             ^
 
-[entries]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries
-[Array.find()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find
+map.find(x, v => v % 8 === 0);
+// undefined
+```
+
+### references
+
+- [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
+- [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
+- [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
+
+[:running:]: https://npm.runkit.com/@extra-map/find
+[:package:]: https://www.npmjs.com/package/@extra-map/find
+[:moon:]: https://www.npmjs.com/package/@extra-map/find.min
+[:ledger:]: https://unpkg.com/@extra-map/find/
+[find]: https://github.com/nodef/extra-map/wiki/find
+[findAll]: https://github.com/nodef/extra-map/wiki/findAll
+[search]: https://github.com/nodef/extra-map/wiki/search
+[searchValue]: https://github.com/nodef/extra-map/wiki/searchValue
+[:vhs:]: https://asciinema.org/a/339007

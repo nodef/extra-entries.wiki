@@ -1,21 +1,35 @@
-Check if all values in [entries] satisfy a test, like [Array.every()].
+Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [some], [every].
 
 ```javascript
-const every = require('@extra-entries/every');
-// every(<entries>, <test function>, [this], [begin=0], [end])
-// - <test function>(<value>, <key>, <entries>)
-// -> true | false
+map.every(x, fn, [ths]);
+// x:   a map
+// fn:  test function (v, k, x)
+// ths: this argument
+```
 
-every(['potter', 'bolt', 'paddington'].entries(), (v) => v.length>3);
-// true
-every(new Set(['peake', 'malala', 'attenborough']).entries(), (v, k, ent) => v.length+k.length<20);
+```javascript
+const map = require('extra-map');
+
+var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
+map.every(x, v => v > 0);
 // false
-every(Object.entries({mobot: 2017, serena: 2017}), (v, k, ent) => v===2017 && k.length>2);
+
+map.every(x, v => v > -10);
 // true
 ```
 
+### references
 
-[![extra-entries](https://i.imgur.com/iICkjUV.jpg)](https://www.npmjs.com/package/extra-entries)
+- [Array.prototype.every: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
+- [all: Python](https://docs.python.org/3/library/functions.html#all)
+- [Array.every: sugarjs](https://sugarjs.com/docs/#/Array/every)
+- [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
 
-[entries]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries
-[Array.every()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every
+[:running:]: https://npm.runkit.com/@extra-map/every
+[:package:]: https://www.npmjs.com/package/@extra-map/every
+[:moon:]: https://www.npmjs.com/package/@extra-map/every.min
+[:ledger:]: https://unpkg.com/@extra-map/every/
+[some]: https://github.com/nodef/extra-map/wiki/some
+[every]: https://github.com/nodef/extra-map/wiki/every
+[:vhs:]: https://asciinema.org/a/339000

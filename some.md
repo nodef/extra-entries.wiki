@@ -1,21 +1,34 @@
-Check if atleast one value in [entries] passes a test, like [Array.some()].
+Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [some], [every].
 
 ```javascript
-const some = require('@extra-entries/some');
-// some(<entries>, <test function>, [this], [begin=0], [end])
-// - <test function>(<value>, <key>, <entries>)
-// -> true | false
-
-some(['LT', 'RT', 'FD', 'BK'].entries(), (v, i) => v.length===i);
-// true
-some(new Set(['Logo', 'GWBASIC', 'QuickBASIC', 'Java']).entries(), (v, k, ent) => v.includes('BAS'));
-// true
-some(Object.entries({f1: 'help', f2: 'run', f10: 'restart'}), (v, k, ent) => k==='f'+ent.length);
-// false
+map.some(x, fn, [ths]);
+// x:   a map
+// fn:  test function (v, k, x)
+// ths: this argument
 ```
 
+```javascript
+const map = require('extra-map');
 
-[![extra-entries](https://i.imgur.com/iICkjUV.jpg)](https://www.npmjs.com/package/extra-entries)
+var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
+map.some(x, v => v > 10);
+// false
 
-[entries]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries
-[Array.some()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some
+map.some(x, v => v < 0);
+// true
+```
+
+### references
+
+- [Array.prototype.some: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
+- [any: Python](https://docs.python.org/3/library/functions.html#any)
+- [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
+
+[:running:]: https://npm.runkit.com/@extra-map/some
+[:package:]: https://www.npmjs.com/package/@extra-map/some
+[:moon:]: https://www.npmjs.com/package/@extra-map/some.min
+[:ledger:]: https://unpkg.com/@extra-map/some/
+[some]: https://github.com/nodef/extra-map/wiki/some
+[every]: https://github.com/nodef/extra-map/wiki/every
+[:vhs:]: https://asciinema.org/a/339056

@@ -1,22 +1,29 @@
-Join values of [entries] into string, like [Array.join()].
+Joins entries together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-const join = require('@extra-entries/join');
-// join(<entries>, [format=%k=%v], [separator=,], [start index=0], [values target], [values at], [begin=0], [end], [target=''])
-// -> <target>
-
-join(new Map().set('a', 'from').set('b', '1985').entries());
-// 'a=from,b=1985'
-join(Object.entries({a: 'to', b: '1955'}), "%k = '%v'");
-// "a = 'to',b = '1955'"
-join(Object.entries({a: 'the', b: 'future'}), '%k = $%i', ' OR ', 1);
-// "a = $1 OR b = $2"
-join(Object.entries({a: 'back', b: 'to'}), '%k = $%i', ' AND ', 1, val=[]);
-// "a = $1 AND b = $2", val = ["back", "to"]
+map.join(x, [sep], [asc]);
+// x:   a map
+// sep: separator (,)
+// asc: associator (=)
 ```
 
+```javascript
+const map = require('extra-map');
 
-[![extra-entries](https://i.imgur.com/iICkjUV.jpg)](https://www.npmjs.com/package/extra-entries)
+var x = new Map([['a', 1], ['b', 2], ['c', 3]]);
+map.join(x);
+// 'a=1,b=2,c=3'
 
-[entries]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries
-[Array.join()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join
+map.join(x, ', ', ' => ');
+// 'a => 1, b => 2, c => 3'
+```
+
+### references
+
+- [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
+
+[:running:]: https://npm.runkit.com/@extra-map/join
+[:package:]: https://www.npmjs.com/package/@extra-map/join
+[:moon:]: https://www.npmjs.com/package/@extra-map/join.min
+[:ledger:]: https://unpkg.com/@extra-map/join/
+[:vhs:]: https://asciinema.org/a/340126

@@ -1,21 +1,39 @@
-Map values in [entries] to new values, like [Array.map()].
+Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [map], [map$].<br>
+> Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-const map = require('@extra-entries/map');
-// map(<entries>, <map function>, [this], [begin=0], [end], [target=[]], [at])
-// - <map function>(<value>, <key>, <entries>)
-// -> <target>
-
-map(['WorldWideWeb', 'Mosaic', 'Netscape Navigator'].entries(), (v) => v.toLowerCase());
-// [[0, 'worldwideweb'], [1, 'mosaic'], [2, 'netscape navigator']]
-map(new Set().add('Internet Explorer').add('Opera').entries(), (v, k, ent) => v.toLowerCase());
-// [['Internet Explorer', 'internet explorer'], ['Opera', 'opera']]
-map(new Map().set(2002, 'Mozilla Navigator').set(2003, 'Safari').entries(), (v, k, ent) => v.toLowerCase());
-// [[2002, 'mozilla navigator'], [2003, 'safari']]
+map.map(x, fn, [ths]);
+// x:   a map
+// fn:  map function (v, k, x)
+// ths: this argument
 ```
 
+```javascript
+const map = require('extra-map');
 
-[![extra-entries](https://i.imgur.com/iICkjUV.jpg)](https://www.npmjs.com/package/extra-entries)
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.map(x, v => v * 2);
+// Map(4) { 'a' => 2, 'b' => 4, 'c' => 6, 'd' => 8 }
+```
 
-[entries]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries
-[Array.map()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+### references
+
+- [Data.List.map: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
+- [Array.prototype.map: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+- [array_map: PHP](https://www.php.net/manual/en/function.array-map.php)
+- [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
+- [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
+
+[:running:]: https://npm.runkit.com/@extra-map/map
+[:package:]: https://www.npmjs.com/package/@extra-map/map
+[:moon:]: https://www.npmjs.com/package/@extra-map/map.min
+[:ledger:]: https://unpkg.com/@extra-map/map/
+[map]: https://github.com/nodef/extra-map/wiki/map
+[map$]: https://github.com/nodef/extra-map/wiki/map$
+[reduce]: https://github.com/nodef/extra-map/wiki/reduce
+[filter]: https://github.com/nodef/extra-map/wiki/filter
+[filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
+[reject]: https://github.com/nodef/extra-map/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
+[:vhs:]: https://asciinema.org/a/339032

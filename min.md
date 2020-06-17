@@ -1,0 +1,37 @@
+Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [min], [max], [range].
+
+```javascript
+map.min(x, [fc], [fm]);
+// x:  a map
+// fc: compare function (a, b)
+// fm: map function (v, k, x)
+```
+
+```javascript
+const map = require('extra-map');
+
+var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
+map.min(x);
+// [ 'd', -4 ]
+
+map.min(x, (a, b) => Math.abs(a) - Math.abs(b));
+// [ 'a', 1 ]
+
+map.min(x, null, v => Math.abs(v));
+// [ 'a', 1 ]
+```
+
+### references
+
+- [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
+- [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)
+
+[:running:]: https://npm.runkit.com/@extra-map/min
+[:package:]: https://www.npmjs.com/package/@extra-map/min
+[:moon:]: https://www.npmjs.com/package/@extra-map/min.min
+[:ledger:]: https://unpkg.com/@extra-map/min/
+[min]: https://github.com/nodef/extra-map/wiki/min
+[max]: https://github.com/nodef/extra-map/wiki/max
+[range]: https://github.com/nodef/extra-map/wiki/range
+[:vhs:]: https://asciinema.org/a/339034

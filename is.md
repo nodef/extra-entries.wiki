@@ -1,21 +1,30 @@
-Check if value is [entries].
+Checks if value is map. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-const is = require('@extra-entries/is');
-// is(<value>)
-// -> true | false
+map.is(v);
+// v: value
+```
 
-is(['bright', 'lighted'].entries());
+```javascript
+const map = require('extra-map');
+
+map.is(new Map([['a', 1], ['b', 2]]));
 // true
-is(Object.entries({d: 4, i: 9, m: 13}));
+
+map.is(new Map());
 // true
-is(new Map().entries());
-// true
-is(['speed', 'of', 'causality']);
+
+map.is(1);
 // false
 ```
 
+### references
 
-[![extra-entries](https://i.imgur.com/iICkjUV.jpg)](https://www.npmjs.com/package/extra-entries)
+- [Array.isArray: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray)
+- [Array.isArray: sugarjs](https://sugarjs.com/docs/#/ES5/Array/isArray)
 
-[entries]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries
+[:running:]: https://npm.runkit.com/@extra-map/is
+[:package:]: https://www.npmjs.com/package/@extra-map/is
+[:moon:]: https://www.npmjs.com/package/@extra-map/is.min
+[:ledger:]: https://unpkg.com/@extra-map/is/
+[:vhs:]: https://asciinema.org/a/339019

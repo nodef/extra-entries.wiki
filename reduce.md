@@ -1,21 +1,39 @@
-Reduce [entries] to single value with accumulator and values, like [Array.reduce()].
+Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
-const reduce = require('@extra-entries/reduce');
-// reduce(<entries>, <reduce function>, [initial value], [begin=0], [end])
-// - <reduce function>(<accumulator>, <value>, <key>, <entries>)
-// -> <accumulator>
-
-reduce([22, 338, 618].entries(), (acc, v) => acc+v);
-// 978
-reduce(new Set([74, 207, 281]).entries(), (acc, v, k, ent) => acc+v+k, 0);
-// 1124
-reduce(new Map().set('GIMPS', 'prime').entries(), (acc, v, k, ent) => acc+v+k, '!');
-// '!primeGIMPS'
+map.reduce(x, fn, [acc]);
+// x:   a map
+// fn:  reduce function (acc, v, k, x)
+// acc: initial value
 ```
 
+```javascript
+const map = require('extra-map');
 
-[![extra-entries](https://i.imgur.com/iICkjUV.jpg)](https://www.npmjs.com/package/extra-entries)
+var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
+map.reduce(x, (acc, v) => acc+v);
+// 10
 
-[entries]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries
-[Array.reduce()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce
+map.reduce(x, (acc, v) => acc+v, 100);
+// 110
+```
+
+### references
+
+- [Data.List.reduce: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:reduce)
+- [Array.prototype.reduce: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
+- [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
+- [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
+
+[:running:]: https://npm.runkit.com/@extra-map/reduce
+[:package:]: https://www.npmjs.com/package/@extra-map/reduce
+[:moon:]: https://www.npmjs.com/package/@extra-map/reduce.min
+[:ledger:]: https://unpkg.com/@extra-map/reduce/
+[map]: https://github.com/nodef/extra-map/wiki/map
+[reduce]: https://github.com/nodef/extra-map/wiki/reduce
+[filter]: https://github.com/nodef/extra-map/wiki/filter
+[filterAt]: https://github.com/nodef/extra-map/wiki/filterAt
+[reject]: https://github.com/nodef/extra-map/wiki/reject
+[rejectAt]: https://github.com/nodef/extra-map/wiki/rejectAt
+[:vhs:]: https://asciinema.org/a/339038
