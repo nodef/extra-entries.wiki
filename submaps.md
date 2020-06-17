@@ -11,6 +11,7 @@ entries.submaps(x, [n]);
 const entries = require('extra-entries');
 
 var x = [['a', 1], ['b', 2]];
+[...entries.submaps(x)].map(a => [...a]);
 // [ [], [ [ 'a', 1 ] ], [ [ 'b', 2 ] ], [ [ 'a', 1 ], [ 'b', 2 ] ] ]
 
 var x = [['a', 1], ['b', 2], ['c', 3]];

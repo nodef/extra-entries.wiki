@@ -10,11 +10,11 @@ entries.some(x, fn);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', -3], ['d', -4]]);
-map.some(x, v => v > 10);
+var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+entries.some(x, v => v > 10);
 // false
 
-map.some(x, v => v < 0);
+entries.some(x, v => v < 0);
 // true
 ```
 

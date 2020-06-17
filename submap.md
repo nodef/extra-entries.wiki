@@ -11,15 +11,15 @@ entries.submap(x, [n], [r]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([['a', 1], ['b', 2], ['c', 3], ['d', 4]]);
-map.submap(x);
-// Map(2) { 'b' => 2, 'c' => 3 }
+var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+[...entries.submap(x)];
+// [ [ 'a', 1 ], [ 'd', 4 ] ]
 
-map.submap(x, 3, 0.3);
-// Map(3) { 'a' => 1, 'b' => 2, 'd' => 4 }
+[...entries.submap(x, 3, 0.3)];
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'd', 4 ] ]
 
-map.submap(x, 2, 0.3);
-// Map(2) { 'b' => 2, 'd' => 4 }
+[...entries.submap(x, 2, 0.3)];
+// [ [ 'b', 2 ], [ 'd', 4 ] ]
 ```
 
 ### references
