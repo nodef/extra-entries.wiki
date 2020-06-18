@@ -45,3 +45,4 @@ var x = [
 [:ledger:]: https://unpkg.com/@extra-entries/flat-map/
 [flat]: https://github.com/nodef/extra-entries/wiki/flat
 [flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap
+[:vhs:]: https://asciinema.org/a/340675
