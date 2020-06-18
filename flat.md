@@ -2,49 +2,34 @@ Flattens nested entries to given depth. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-entries.flat(x, [n], [ft]);
+entries.flat(x, [n], [fm], [ft]);
 // x:  nested entries
 // n:  maximum depth (-1 => all)
+// fm: map function (v, k, x)
 // ft: test function (v, k, x)
 ```
 
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([
-  ['ab', new Map([
-    ['a', 1],
-    ['b', 2]
-  ])],
-  ['cde', new Map([
-    ['c', 3],
-    ['de', new Map([
-      ['d', 4],
-      ['e', new Map([
-        ['e', 5]
-      ])]
-    ])]
-  ])]
-]);
-entries.flat(x);
-// Map(5) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4, 'e' => 5 }
+var x = [
+  ['ab', [['a', 1], ['b', 2]]],
+  ['cde', [['c', 3], ['de', [['d', 4], ['e', [['e', 5]]]]]]]
+];
+[...entries.flat(x)];
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ], [ 'e', 5 ] ]
 
-entries.flat(x, 1);
-// Map(4) {
-//   'a' => 1,
-//   'b' => 2,
-//   'c' => 3,
-//   'de' => Map(2) { 'd' => 4, 'e' => Map(1) { 'e' => 5 } }
-// }
+[...entries.flat(x, 1)];
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'de', [ [Array], [Array] ] ] ]
 
-entries.flat(x, 2);
-// Map(5) {
-//   'a' => 1,
-//   'b' => 2,
-//   'c' => 3,
-//   'd' => 4,
-//   'e' => Map(1) { 'e' => 5 }
-// }
+[...entries.flat(x, 2)];
+// [
+//   [ 'a', 1 ],
+//   [ 'b', 2 ],
+//   [ 'c', 3 ],
+//   [ 'd', 4 ],
+//   [ 'e', [ [Array] ] ]
+// ]
 ```
 
 ### references
@@ -61,4 +46,3 @@ entries.flat(x, 2);
 [:ledger:]: https://unpkg.com/@extra-entries/flat/
 [flat]: https://github.com/nodef/extra-entries/wiki/flat
 [flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap
-[:vhs:]: https://asciinema.org/a/340356

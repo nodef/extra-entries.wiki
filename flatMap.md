@@ -11,40 +11,24 @@ entries.flatMap(x, [fm], [ft]);
 ```javascript
 const entries = require('extra-entries');
 
-var x = new Map([
-  ['ab', new Map([
-    ['a', 1],
-    ['b', 2]
-  ])],
-  ['cde', new Map([
-    ['c', 3],
-    ['de', new Map([
-      ['d', 4],
-      ['e', new Map([
-        ['e', 5]
-      ])]
-    ])]
-  ])]
-]);
-entries.flatMap(x);
-// Map(4) {
-//   'a' => 1,
-//   'b' => 2,
-//   'c' => 3,
-//   'de' => Map(2) { 'd' => 4, 'e' => Map(1) { 'e' => 5 } }
-// }
+var x = [
+  ['ab', [['a', 1], ['b', 2]]],
+  ['cde', [['c', 3], ['de', [['d', 4], ['e', [['e', 5]]]]]]]
+];
+[...entries.flatMap(x)];
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'de', [ [Array], [Array] ] ] ]
 
-entries.flatMap(x, v => entries.flat(v, 1));
-// Map(5) {
-//   'a' => 1,
-//   'b' => 2,
-//   'c' => 3,
-//   'd' => 4,
-//   'e' => Map(1) { 'e' => 5 }
-// }
+[...entries.flatMap(x, v => entries.flat(v, 1))];
+// [
+//   [ 'a', 1 ],
+//   [ 'b', 2 ],
+//   [ 'c', 3 ],
+//   [ 'd', 4 ],
+//   [ 'e', [ [Array] ] ]
+// ]
 
-entries.flatMap(x, v => entries.flat(v));
-// Map(5) { 'a' => 1, 'b' => 2, 'c' => 3, 'd' => 4, 'e' => 5 }
+[...entries.flatMap(x, v => entries.flat(v))];
+// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ], [ 'e', 5 ] ]
 ```
 
 ### references
@@ -61,4 +45,3 @@ entries.flatMap(x, v => entries.flat(v));
 [:ledger:]: https://unpkg.com/@extra-entries/flat-map/
 [flat]: https://github.com/nodef/extra-entries/wiki/flat
 [flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap
-[:vhs:]: https://asciinema.org/a/340357
