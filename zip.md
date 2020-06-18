@@ -1,9 +1,9 @@
-Combines matching entries from maps. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines matching entries from all entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-map.zip(xs, [fm], [ft], [vd]);
-// xs: maps
+entries.zip(xs, [fm], [ft], [vd]);
+// xs: n entries
 // fm: map function (vs, k)
 // ft: till function (dones) (some)
 // vd: default value
@@ -39,10 +39,10 @@ var y = [['a', 10], ['b', 20]];
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [Array.zip: sugarjs](https://sugarjs.com/docs/#/Array/zip)
 
-[:running:]: https://npm.runkit.com/@extra-map/zip
-[:package:]: https://www.npmjs.com/package/@extra-map/zip
-[:moon:]: https://www.npmjs.com/package/@extra-map/zip.min
-[:ledger:]: https://unpkg.com/@extra-map/zip/
-[cartesianProduct]: https://github.com/nodef/extra-map/wiki/cartesianProduct
-[zip]: https://github.com/nodef/extra-map/wiki/zip
-[:vhs:]: https://asciinema.org/a/339071
+[cartesianProduct]: https://github.com/nodef/extra-entries/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-entries/wiki/zip
+[:running:]: https://npm.runkit.com/@extra-entries/zip
+[:vhs:]: https://asciinema.org/a/340724
+[:package:]: https://www.npmjs.com/package/@extra-entries/zip
+[:moon:]: https://www.npmjs.com/package/@extra-entries/zip.min
+[:ledger:]: https://unpkg.com/@extra-entries/zip/
