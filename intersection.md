@@ -1,5 +1,4 @@
 Gives entries present in both entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [intersection], [intersection$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
@@ -35,7 +34,6 @@ var y = [['b', 20], ['c', 30], ['e', 50]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/intersection.min
 [:ledger:]: https://unpkg.com/@extra-entries/intersection/
 [intersection]: https://github.com/nodef/extra-entries/wiki/intersection
-[intersection$]: https://github.com/nodef/extra-entries/wiki/intersection$
 [union]: https://github.com/nodef/extra-entries/wiki/union
 [difference]: https://github.com/nodef/extra-entries/wiki/difference
 [symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference

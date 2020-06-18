@@ -1,5 +1,4 @@
 Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [swap], [swap$].
 
 ```javascript
 entries.swap(x, k, l);
@@ -30,5 +29,4 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/swap.min
 [:ledger:]: https://unpkg.com/@extra-entries/swap/
 [swap]: https://github.com/nodef/extra-entries/wiki/swap
-[swap$]: https://github.com/nodef/extra-entries/wiki/swap$
 [:vhs:]: https://asciinema.org/a/340400

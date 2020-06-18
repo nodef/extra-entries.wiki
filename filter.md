@@ -1,5 +1,4 @@
 Keeps entries which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [filter], [filter$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
@@ -41,7 +40,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/filter.min
 [:ledger:]: https://unpkg.com/@extra-entries/filter/
 [filter]: https://github.com/nodef/extra-entries/wiki/filter
-[filter$]: https://github.com/nodef/extra-entries/wiki/filter$
 [map]: https://github.com/nodef/extra-entries/wiki/map
 [reduce]: https://github.com/nodef/extra-entries/wiki/reduce
 [filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt

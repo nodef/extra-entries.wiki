@@ -1,5 +1,4 @@
 Gives entries not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [difference], [difference$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript
@@ -36,7 +35,6 @@ var y = [['b', -2], ['d', -4]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/difference.min
 [:ledger:]: https://unpkg.com/@extra-entries/difference/
 [difference]: https://github.com/nodef/extra-entries/wiki/difference
-[difference$]: https://github.com/nodef/extra-entries/wiki/difference$
 [union]: https://github.com/nodef/extra-entries/wiki/union
 [intersection]: https://github.com/nodef/extra-entries/wiki/intersection
 [symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference

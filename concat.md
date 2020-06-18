@@ -1,5 +1,4 @@
 Appends entries from maps, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [concat], [concat$].
 
 ```javascript
 entries.concat(...xs);
@@ -29,5 +28,4 @@ var z = [['d', 40], ['e', 50]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/concat.min
 [:ledger:]: https://unpkg.com/@extra-entries/concat/
 [concat]: https://github.com/nodef/extra-entries/wiki/concat
-[concat$]: https://github.com/nodef/extra-entries/wiki/concat$
 [:vhs:]: https://asciinema.org/a/340344

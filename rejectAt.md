@@ -1,5 +1,4 @@
 Gets entries without given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [rejectAt], [rejectAt$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
@@ -41,7 +40,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/reject-at.min
 [:ledger:]: https://unpkg.com/@extra-entries/reject-at/
 [rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
-[rejectAt$]: https://github.com/nodef/extra-entries/wiki/rejectAt$
 [map]: https://github.com/nodef/extra-entries/wiki/map
 [reduce]: https://github.com/nodef/extra-entries/wiki/reduce
 [filter]: https://github.com/nodef/extra-entries/wiki/filter

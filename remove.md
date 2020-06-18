@@ -1,5 +1,4 @@
 Deletes an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [remove], [remove$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
@@ -29,7 +28,6 @@ var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/remove.min
 [:ledger:]: https://unpkg.com/@extra-entries/remove/
 [remove]: https://github.com/nodef/extra-entries/wiki/remove
-[remove$]: https://github.com/nodef/extra-entries/wiki/remove$
 [get]: https://github.com/nodef/extra-entries/wiki/get
 [set]: https://github.com/nodef/extra-entries/wiki/set
 [:vhs:]: https://asciinema.org/a/340387

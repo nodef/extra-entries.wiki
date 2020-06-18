@@ -1,5 +1,4 @@
 Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [set], [set$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
@@ -30,7 +29,6 @@ var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/set.min
 [:ledger:]: https://unpkg.com/@extra-entries/set/
 [set]: https://github.com/nodef/extra-entries/wiki/set
-[set$]: https://github.com/nodef/extra-entries/wiki/set$
 [get]: https://github.com/nodef/extra-entries/wiki/get
 [remove]: https://github.com/nodef/extra-entries/wiki/remove
 [:vhs:]: https://asciinema.org/a/340394

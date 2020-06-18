@@ -1,5 +1,4 @@
 Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [map], [map$].<br>
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript
@@ -29,7 +28,6 @@ var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 [:moon:]: https://www.npmjs.com/package/@extra-entries/map.min
 [:ledger:]: https://unpkg.com/@extra-entries/map/
 [map]: https://github.com/nodef/extra-entries/wiki/map
-[map$]: https://github.com/nodef/extra-entries/wiki/map$
 [reduce]: https://github.com/nodef/extra-entries/wiki/reduce
 [filter]: https://github.com/nodef/extra-entries/wiki/filter
 [filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
