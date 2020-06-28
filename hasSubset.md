@@ -1,5 +1,6 @@
 Checks if entries has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [subset], [subsets], [isSubset].
+> Alternatives: [has], [hasValue], [hasEntry], [hasSubset].<br>
+> Similar: [subset], [subsets], [hasSubset].
 
 ```javascript
 entries.isSubset(x, y, [fc], [fm]);
@@ -33,11 +34,3 @@ entries.isSubset(x, y, null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[subset]: https://github.com/nodef/extra-entries/wiki/subset
-[subsets]: https://github.com/nodef/extra-entries/wiki/subsets
-[isSubset]: https://github.com/nodef/extra-entries/wiki/isSubset
-[:running:]: https://npm.runkit.com/@extra-entries/is-subset
-[:vhs:]: https://asciinema.org/a/341126
-[:package:]: https://www.npmjs.com/package/@extra-entries/is-subset
-[:moon:]: https://www.npmjs.com/package/@extra-entries/is-subset.min
-[:ledger:]: https://unpkg.com/@extra-entries/is-subset/

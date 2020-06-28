@@ -1,5 +1,6 @@
 Checks if entries has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [entry], [isEntry].
+> Alternatives: [has], [hasValue], [hasEntry], [hasSubset].<br>
+> Similar: [entry], [hasEntry].
 
 ```javascript
 entries.isEntry(x, e, [fc], [fm]);
@@ -28,10 +29,3 @@ entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-entries/is-entry
-[:package:]: https://www.npmjs.com/package/@extra-entries/is-entry
-[:moon:]: https://www.npmjs.com/package/@extra-entries/is-entry.min
-[:ledger:]: https://unpkg.com/@extra-entries/is-entry/
-[entry]: https://github.com/nodef/extra-entries/wiki/entry
-[isEntry]: https://github.com/nodef/extra-entries/wiki/isEntry
-[:vhs:]: https://asciinema.org/a/340369
