@@ -1,12 +1,12 @@
-Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets value at path in nested entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [hasPath], [getPath].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
-entries.get(x, k);
-// x: entries
-// k: key
+entries.getPath(x, p);
+// x: nested entries
+// p: path
 ```
 
 ```javascript
@@ -30,3 +30,14 @@ entries.getPath(y, ['x', 'b', 'c']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
+[get]: https://github.com/nodef/extra-entries/wiki/get
+[getAll]: https://github.com/nodef/extra-entries/wiki/getAll
+[getPath]: https://github.com/nodef/extra-entries/wiki/getPath
+[hasPath]: https://github.com/nodef/extra-entries/wiki/hasPath
+[set]: https://github.com/nodef/extra-entries/wiki/set
+[remove]: https://github.com/nodef/extra-entries/wiki/remove
+[:running:]: https://npm.runkit.com/@extra-entries/get-path
+[:vhs:]: https://asciinema.org/a/343724
+[:package:]: https://www.npmjs.com/package/@extra-entries/get-path
+[:moon:]: https://www.npmjs.com/package/@extra-entries/get-path.min
+[:ledger:]: https://unpkg.com/@extra-entries/get-path/

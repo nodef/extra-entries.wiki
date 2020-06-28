@@ -1,11 +1,11 @@
-Gets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if nested entries has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [hasPath], [getPath].
 
 ```javascript
-entries.get(x, k);
-// x: entries
-// k: key
+entries.hasPath(x, p);
+// x: nested entries
+// p: path
 ```
 
 ```javascript
@@ -29,3 +29,14 @@ entries.hasPath(y, ['x', 'b', 'c']);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
+[has]: https://github.com/nodef/extra-entries/wiki/has
+[hasValue]: https://github.com/nodef/extra-entries/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-entries/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-entries/wiki/hasSubset
+[hasPath]: https://github.com/nodef/extra-entries/wiki/hasPath
+[getPath]: https://github.com/nodef/extra-entries/wiki/getPath
+[:running:]: https://npm.runkit.com/@extra-entries/has-path
+[:vhs:]: https://asciinema.org/a/343725
+[:package:]: https://www.npmjs.com/package/@extra-entries/has-path
+[:moon:]: https://www.npmjs.com/package/@extra-entries/has-path.min
+[:ledger:]: https://unpkg.com/@extra-entries/has-path/

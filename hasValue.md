@@ -40,3 +40,4 @@ entries.hasValue(x, 3, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-entries/has-value.min
 [:ledger:]: https://unpkg.com/@extra-entries/has-value/
 [:vhs:]: https://asciinema.org/a/343722
+[hasPath]: https://github.com/nodef/extra-entries/wiki/hasPath

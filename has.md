@@ -35,3 +35,4 @@ entries.has(x, 'c');
 [:package:]: https://www.npmjs.com/package/@extra-entries/has
 [:moon:]: https://www.npmjs.com/package/@extra-entries/has.min
 [:ledger:]: https://unpkg.com/@extra-entries/has/
+[hasPath]: https://github.com/nodef/extra-entries/wiki/hasPath
