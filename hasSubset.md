@@ -44,3 +44,4 @@ entries.hasSubset(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-entries/has-subset
 [:moon:]: https://www.npmjs.com/package/@extra-entries/has-subset.min
 [:ledger:]: https://unpkg.com/@extra-entries/has-subset/
+[:vhs:]: https://asciinema.org/a/343721

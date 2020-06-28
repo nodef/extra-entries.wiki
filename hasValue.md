@@ -39,3 +39,4 @@ entries.hasValue(x, 3, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-entries/has-value
 [:moon:]: https://www.npmjs.com/package/@extra-entries/has-value.min
 [:ledger:]: https://unpkg.com/@extra-entries/has-value/
+[:vhs:]: https://asciinema.org/a/343722
