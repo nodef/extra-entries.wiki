@@ -3,7 +3,7 @@ Checks if map has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [hasValue].
 
 ```javascript
-entries.isValue(x, v, [fc], [fm]);
+entries.hasValue(x, v, [fc], [fm]);
 // x:  a map
 // v:  value?
 // fc: compare function (a, b)
@@ -29,3 +29,14 @@ entries.isValue(x, 3, null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
+[has]: https://github.com/nodef/extra-entries/wiki/has
+[hasValue]: https://github.com/nodef/extra-entries/wiki/hasValue
+[hasEntry]: https://github.com/nodef/extra-entries/wiki/hasEntry
+[hasSubset]: https://github.com/nodef/extra-entries/wiki/hasSubset
+[value]: https://github.com/nodef/extra-entries/wiki/value
+[values]: https://github.com/nodef/extra-entries/wiki/values
+[:running:]: https://npm.runkit.com/@extra-entries/has-value
+[:vhs:]: https://asciinema.org/a/343719
+[:package:]: https://www.npmjs.com/package/@extra-entries/has-value
+[:moon:]: https://www.npmjs.com/package/@extra-entries/has-value.min
+[:ledger:]: https://unpkg.com/@extra-entries/has-value/
