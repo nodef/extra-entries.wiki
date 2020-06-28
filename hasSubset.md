@@ -1,5 +1,5 @@
 Checks if entries has a subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [has], [hasValue], [hasEntry], [hasSubset].<br>
+> Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [subset], [subsets], [hasSubset].
 
 ```javascript

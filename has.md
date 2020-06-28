@@ -1,5 +1,5 @@
 Checks if entries has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [has], [hasValue], [hasEntry], [hasSubset].<br>
+> Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [key], [keys], [has].
 
 ```javascript
