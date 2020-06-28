@@ -15,17 +15,17 @@ const entries = require('extra-entries');
 
 var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
 var y = [['b', 2], ['d', 4]];
-entries.isSubset(x, y);
+entries.hasSubset(x, y);
 // true
 
 var y = [['b', -2], ['d', -4]];
-entries.isSubset(x, y);
+entries.hasSubset(x, y);
 // false
 
-entries.isSubset(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+entries.hasSubset(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-entries.isSubset(x, y, null, v => Math.abs(v));
+entries.hasSubset(x, y, null, v => Math.abs(v));
 // true
 ```
 
@@ -41,7 +41,6 @@ entries.isSubset(x, y, null, v => Math.abs(v));
 [subset]: https://github.com/nodef/extra-entries/wiki/subset
 [subsets]: https://github.com/nodef/extra-entries/wiki/subsets
 [:running:]: https://npm.runkit.com/@extra-entries/has-subset
-[:vhs:]: https://asciinema.org/a/343718
 [:package:]: https://www.npmjs.com/package/@extra-entries/has-subset
 [:moon:]: https://www.npmjs.com/package/@extra-entries/has-subset.min
 [:ledger:]: https://unpkg.com/@extra-entries/has-subset/

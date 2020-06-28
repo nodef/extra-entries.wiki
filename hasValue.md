@@ -14,13 +14,13 @@ entries.hasValue(x, v, [fc], [fm]);
 const entries = require('extra-entries');
 
 var x = [['a', 1], ['b', 2], ['c', -3]];
-entries.isValue(x, 3);
+entries.hasValue(x, 3);
 // false
 
-entries.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+entries.hasValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-entries.isValue(x, 3, null, v => Math.abs(v));
+entries.hasValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 
@@ -36,7 +36,6 @@ entries.isValue(x, 3, null, v => Math.abs(v));
 [value]: https://github.com/nodef/extra-entries/wiki/value
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [:running:]: https://npm.runkit.com/@extra-entries/has-value
-[:vhs:]: https://asciinema.org/a/343719
 [:package:]: https://www.npmjs.com/package/@extra-entries/has-value
 [:moon:]: https://www.npmjs.com/package/@extra-entries/has-value.min
 [:ledger:]: https://unpkg.com/@extra-entries/has-value/

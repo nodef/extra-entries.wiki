@@ -14,13 +14,13 @@ entries.hasEntry(x, e, [fc], [fm]);
 const entries = require('extra-entries');
 
 var x = [['a', 1], ['b', 2], ['c', -3]];
-entries.isEntry(x, ['c', 3]);
+entries.hasEntry(x, ['c', 3]);
 // false
 
-entries.isEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
+entries.hasEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
+entries.hasEntry(x, ['c', 3], null, v => Math.abs(v));
 // true
 ```
 
@@ -35,7 +35,6 @@ entries.isEntry(x, ['c', 3], null, v => Math.abs(v));
 [hasSubset]: https://github.com/nodef/extra-entries/wiki/hasSubset
 [entry]: https://github.com/nodef/extra-entries/wiki/entry
 [:running:]: https://npm.runkit.com/@extra-entries/has-entry
-[:vhs:]: https://asciinema.org/a/343717
 [:package:]: https://www.npmjs.com/package/@extra-entries/has-entry
 [:moon:]: https://www.npmjs.com/package/@extra-entries/has-entry.min
 [:ledger:]: https://unpkg.com/@extra-entries/has-entry/
