@@ -1,5 +1,7 @@
 Joins entries together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 entries.join(x, [sep], [asc]);
 // x:   entries
@@ -18,7 +20,11 @@ entries.join(x, ", ", " => ");
 // "a => 1, b => 2, c => 3"
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
 

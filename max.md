@@ -2,6 +2,8 @@ Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [min], [max], [range].
 
+<br>
+
 ```javascript
 entries.max(x, [fc], [fm]);
 // x:  entries
@@ -23,7 +25,11 @@ entries.max(x, null, v => Math.abs(v));
 // [ "d", -4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)

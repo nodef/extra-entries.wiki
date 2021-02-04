@@ -2,6 +2,8 @@ Creates entries from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [from], [fromLists].
 
+<br>
+
 ```javascript
 entries.fromLists(ls);
 // ls: lists, i.e. [keys, values]
@@ -15,7 +17,11 @@ var ls = [["a", "b", "c"], [1, 2, 3]];
 // [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 

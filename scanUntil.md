@@ -2,6 +2,8 @@ Finds key of first entry passing a test. [:running:] [:vhs:] [:package:] [:moon:
 
 > Alternatives: [scanWhile], [scanUntil].
 
+<br>
+
 ```javascript
 entries.scanUntil(x, ft);
 // x:  entries
@@ -19,7 +21,11 @@ entries.scanUntil(x, v => v % 8 === 0);
 // undefined
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

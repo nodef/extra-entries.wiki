@@ -2,6 +2,8 @@ Flattens nested entries to given depth. [:running:] [:vhs:] [:package:] [:moon:]
 
 > Alternatives: [flat], [flatMap].
 
+<br>
+
 ```javascript
 entries.flat(x, [n], [fm], [ft]);
 // x:  nested entries
@@ -33,7 +35,11 @@ var x = [
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.flat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)

@@ -2,6 +2,8 @@ Checks if entries is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [size], [isEmpty].
 
+<br>
+
 ```javascript
 entries.isEmpty(x);
 // x: entries
@@ -19,7 +21,11 @@ entries.isEmpty(x);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.null: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:null)
 - [List.isEmpty: elm](https://package.elm-lang.org/packages/elm/core/latest/List#isEmpty)

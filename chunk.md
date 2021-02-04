@@ -1,5 +1,7 @@
 Breaks entries into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 entries.chunk(x, [n], [s]);
 // x: entries
@@ -36,7 +38,11 @@ entries.chunk(x, 4, 3).map(x => [...x]);
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.groupsOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
 - [iterable_chunk: PHP](https://www.php.net/manual/en/function.iterable-chunk.php)

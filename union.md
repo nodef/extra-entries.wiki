@@ -2,6 +2,8 @@ Gives entries present in any entries. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 entries.union(x, y, [fc]);
 // x:  entries
@@ -21,7 +23,11 @@ var y = [["b", 20], ["c", 30], ["d", 40]];
 // [ [ "a", 1 ], [ "b", 20 ], [ "c", 30 ], [ "d", 40 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)

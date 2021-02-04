@@ -2,6 +2,8 @@ Lists all keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [key], [keys], [isKey].
 
+<br>
+
 ```javascript
 entries.keys(x);
 // x: entries
@@ -15,7 +17,11 @@ var x = [["a", 1], ["b", 2], ["c", 3]];
 // [ "a", "b", "c" ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 

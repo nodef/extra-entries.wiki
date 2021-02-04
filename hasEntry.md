@@ -3,6 +3,8 @@ Checks if entries has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [entry], [hasEntry].
 
+<br>
+
 ```javascript
 entries.hasEntry(x, e, [fc], [fm]);
 // x:  entries
@@ -25,7 +27,11 @@ entries.hasEntry(x, ["c", 3], null, v => Math.abs(v));
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)

@@ -2,6 +2,8 @@ Gets entries without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [head], [tail].
 
+<br>
+
 ```javascript
 entries.tail(x);
 // x: entries
@@ -19,7 +21,11 @@ var x = [["a", 1]];
 // []
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)

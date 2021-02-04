@@ -3,6 +3,8 @@ Finds keys with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchValue], [searchValueAll].<br>
 > Similar: [search], [searchValue].
 
+<br>
+
 ```javascript
 entries.searchValueAll(x, v, [fc], [fm]);
 // x:  entries
@@ -25,7 +27,11 @@ var x = [["a", 1], ["b", -2], ["c", 3], ["d", 2], ["e", 5]];
 // [ "b", "d" ]      ^                    ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndices: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndices)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

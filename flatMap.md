@@ -2,6 +2,8 @@ Flattens nested entries, using map function. [:running:] [:vhs:] [:package:] [:m
 
 > Alternatives: [flat], [flatMap].
 
+<br>
+
 ```javascript
 entries.flatMap(x, [fm], [ft]);
 // x:  nested entries
@@ -32,7 +34,11 @@ var x = [
 // [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 4 ], [ "e", 5 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.flat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)

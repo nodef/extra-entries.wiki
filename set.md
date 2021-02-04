@@ -2,6 +2,8 @@ Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 entries.set(x, k, v);
 // x: entries
@@ -20,7 +22,11 @@ var x = [["a", 2], ["b", 4], ["c", 6], ["d", 8]];
 // [ [ "a", 2 ], [ "b", 4 ], [ "c", 6 ], [ "d", 80 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))

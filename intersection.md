@@ -2,6 +2,8 @@ Gives entries present in both entries. [:running:] [:vhs:] [:package:] [:moon:] 
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 entries.intersection(x, y, [fc]);
 // x:  entries
@@ -21,7 +23,11 @@ var y = [["b", 20], ["c", 30], ["e", 50]];
 // [ [ "b", 20 ], [ "c", 30 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
 - [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)

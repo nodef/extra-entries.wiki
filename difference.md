@@ -2,6 +2,8 @@ Gives entries not present in another. [:running:] [:vhs:] [:package:] [:moon:] [
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
+<br>
+
 ```javascript
 entries.difference(x, y);
 // x: entries
@@ -21,7 +23,11 @@ var y = [["b", -2], ["d", -4]];
 // [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)

@@ -2,6 +2,8 @@ Keeps first n entries only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [take], [drop].
 
+<br>
+
 ```javascript
 entries.take(x, [n]);
 // x: entries
@@ -19,7 +21,11 @@ var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
 // [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.take: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:take)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)

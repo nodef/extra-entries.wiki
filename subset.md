@@ -2,6 +2,8 @@ Gives an arbitrary subset. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [subset], [subsets], [isSubset].
 
+<br>
+
 ```javascript
 entries.subset(x, [n], [r]);
 // x: entries
@@ -23,7 +25,11 @@ var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
 // [ [ "b", 2 ], [ "d", 4 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [shuffle: PHP](https://www.php.net/manual/en/function.shuffle.php)
 - [shuffle-seed: @webcaetano](https://www.npmjs.com/package/shuffle-seed)
