@@ -1,4 +1,5 @@
 Creates entries from lists. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [from], [fromLists].
 
 ```javascript

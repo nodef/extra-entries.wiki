@@ -1,4 +1,5 @@
 Gets size of entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [size], [isEmpty].
 
 ```javascript

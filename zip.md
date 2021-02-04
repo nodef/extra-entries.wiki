@@ -1,4 +1,5 @@
 Combines matching entries from all entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [cartesianProduct], [zip].
 
 ```javascript

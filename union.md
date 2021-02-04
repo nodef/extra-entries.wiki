@@ -1,4 +1,5 @@
 Gives entries present in any entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
 ```javascript

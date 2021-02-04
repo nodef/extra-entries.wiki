@@ -1,4 +1,5 @@
 Gets entries with given keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 ```javascript

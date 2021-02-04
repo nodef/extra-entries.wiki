@@ -1,4 +1,5 @@
 Checks if nested entries has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [hasPath], [getPath].
 
