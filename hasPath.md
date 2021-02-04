@@ -1,4 +1,12 @@
-Checks if nested entries has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if nested entries has a path.
+[:package:](https://www.npmjs.com/package/@extra-entries/has-path)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/has-path)
+[:vhs:](https://asciinema.org/a/343725)
+[:moon:](https://www.npmjs.com/package/@extra-entries/has-path.min)
+[:scroll:](https://unpkg.com/@extra-entries/has-path/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [hasPath], [getPath].
@@ -42,8 +50,3 @@ entries.hasPath(y, ["x", "b", "c"]);
 [hasSubset]: https://github.com/nodef/extra-entries/wiki/hasSubset
 [hasPath]: https://github.com/nodef/extra-entries/wiki/hasPath
 [getPath]: https://github.com/nodef/extra-entries/wiki/getPath
-[:running:]: https://npm.runkit.com/@extra-entries/has-path
-[:vhs:]: https://asciinema.org/a/343725
-[:package:]: https://www.npmjs.com/package/@extra-entries/has-path
-[:moon:]: https://www.npmjs.com/package/@extra-entries/has-path.min
-[:ledger:]: https://unpkg.com/@extra-entries/has-path/

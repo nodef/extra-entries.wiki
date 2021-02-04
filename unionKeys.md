@@ -1,4 +1,12 @@
-Gives keys present in any entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives keys present in any entries.
+[:package:](https://www.npmjs.com/package/@extra-entries/union-keys)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/union-keys)
+[:vhs:](https://asciinema.org/a/340405)
+[:moon:](https://www.npmjs.com/package/@extra-entries/union-keys.min)
+[:scroll:](https://unpkg.com/@extra-entries/union-keys/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [unionKeys], [intersectionKeys].
 
@@ -31,10 +39,5 @@ entries.unionKeys(x, y);
 - [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
-[:running:]: https://npm.runkit.com/@extra-entries/union-keys
-[:package:]: https://www.npmjs.com/package/@extra-entries/union-keys
-[:moon:]: https://www.npmjs.com/package/@extra-entries/union-keys.min
-[:ledger:]: https://unpkg.com/@extra-entries/union-keys/
 [unionKeys]: https://github.com/nodef/extra-entries/wiki/unionKeys
 [intersectionKeys]: https://github.com/nodef/extra-entries/wiki/intersectionKeys
-[:vhs:]: https://asciinema.org/a/340405

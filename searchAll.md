@@ -1,4 +1,12 @@
-Finds keys of entries passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds keys of entries passing a test.
+[:package:](https://www.npmjs.com/package/@extra-entries/search-all)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/search-all)
+[:vhs:](https://asciinema.org/a/340391)
+[:moon:](https://www.npmjs.com/package/@extra-entries/search-all.min)
+[:scroll:](https://unpkg.com/@extra-entries/search-all/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Alternatives: [search], [searchAll].<br>
 > Similar: [search], [searchValue].
@@ -32,11 +40,6 @@ var x = [["a", 1], ["b", 2], ["c", 3], ["d", -2]];
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-entries/search-all
-[:package:]: https://www.npmjs.com/package/@extra-entries/search-all
-[:moon:]: https://www.npmjs.com/package/@extra-entries/search-all.min
-[:ledger:]: https://unpkg.com/@extra-entries/search-all/
 [search]: https://github.com/nodef/extra-entries/wiki/search
 [searchAll]: https://github.com/nodef/extra-entries/wiki/searchAll
 [searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
-[:vhs:]: https://asciinema.org/a/340391

@@ -1,4 +1,12 @@
-Finds a value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds a value passing a test.
+[:package:](https://www.npmjs.com/package/@extra-entries/find)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/find)
+[:vhs:](https://asciinema.org/a/340354)
+[:moon:](https://www.npmjs.com/package/@extra-entries/find.min)
+[:scroll:](https://unpkg.com/@extra-entries/find/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Alternatives: [find], [findAll].<br>
 > Similar: [find], [search], [searchValue].
@@ -32,12 +40,7 @@ entries.find(x, v => v % 8 === 0);
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
 
-[:running:]: https://npm.runkit.com/@extra-entries/find
-[:package:]: https://www.npmjs.com/package/@extra-entries/find
-[:moon:]: https://www.npmjs.com/package/@extra-entries/find.min
-[:ledger:]: https://unpkg.com/@extra-entries/find/
 [find]: https://github.com/nodef/extra-entries/wiki/find
 [findAll]: https://github.com/nodef/extra-entries/wiki/findAll
 [search]: https://github.com/nodef/extra-entries/wiki/search
 [searchValue]: https://github.com/nodef/extra-entries/wiki/searchValue
-[:vhs:]: https://asciinema.org/a/340354

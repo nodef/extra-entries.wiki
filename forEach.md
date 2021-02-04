@@ -1,4 +1,12 @@
-Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Calls a function for each value.
+[:package:](https://www.npmjs.com/package/@extra-entries/for-each)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/for-each)
+[:vhs:](https://asciinema.org/a/340358)
+[:moon:](https://www.npmjs.com/package/@extra-entries/for-each.min)
+[:scroll:](https://unpkg.com/@extra-entries/for-each/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 <br>
 
@@ -29,9 +37,3 @@ entries.forEach(x, v => console.log(v));
 - [array_walk: PHP](https://www.php.net/manual/en/function.array-walk.php)
 - [Array.forEach: sugarjs](https://sugarjs.com/docs/#/ES5/Array/forEach)
 - [foreach: @manuelstofer](https://www.npmjs.com/package/foreach)
-
-[:running:]: https://npm.runkit.com/@extra-entries/for-each
-[:package:]: https://www.npmjs.com/package/@extra-entries/for-each
-[:moon:]: https://www.npmjs.com/package/@extra-entries/for-each.min
-[:ledger:]: https://unpkg.com/@extra-entries/for-each/
-[:vhs:]: https://asciinema.org/a/340358

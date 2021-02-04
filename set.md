@@ -1,4 +1,12 @@
-Sets value at key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Sets value at key.
+[:package:](https://www.npmjs.com/package/@extra-entries/set)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/set)
+[:vhs:](https://asciinema.org/a/340394)
+[:moon:](https://www.npmjs.com/package/@extra-entries/set.min)
+[:scroll:](https://unpkg.com/@extra-entries/set/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [get], [set], [remove].
 
@@ -31,11 +39,6 @@ var x = [["a", 2], ["b", 4], ["c", 6], ["d", 8]];
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
-[:running:]: https://npm.runkit.com/@extra-entries/set
-[:package:]: https://www.npmjs.com/package/@extra-entries/set
-[:moon:]: https://www.npmjs.com/package/@extra-entries/set.min
-[:ledger:]: https://unpkg.com/@extra-entries/set/
 [set]: https://github.com/nodef/extra-entries/wiki/set
 [get]: https://github.com/nodef/extra-entries/wiki/get
 [remove]: https://github.com/nodef/extra-entries/wiki/remove
-[:vhs:]: https://asciinema.org/a/340394

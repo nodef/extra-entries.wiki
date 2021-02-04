@@ -1,4 +1,12 @@
-Checks if entries has an entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if entries has an entry.
+[:package:](https://www.npmjs.com/package/@extra-entries/has-entry)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/has-entry)
+[:vhs:](https://asciinema.org/a/343720)
+[:moon:](https://www.npmjs.com/package/@extra-entries/has-entry.min)
+[:scroll:](https://unpkg.com/@extra-entries/has-entry/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Alternatives: [has], [hasValue], [hasEntry], [hasSubset], [hasPath].<br>
 > Similar: [entry], [hasEntry].
@@ -41,9 +49,4 @@ entries.hasEntry(x, ["c", 3], null, v => Math.abs(v));
 [hasEntry]: https://github.com/nodef/extra-entries/wiki/hasEntry
 [hasSubset]: https://github.com/nodef/extra-entries/wiki/hasSubset
 [entry]: https://github.com/nodef/extra-entries/wiki/entry
-[:running:]: https://npm.runkit.com/@extra-entries/has-entry
-[:package:]: https://www.npmjs.com/package/@extra-entries/has-entry
-[:moon:]: https://www.npmjs.com/package/@extra-entries/has-entry.min
-[:ledger:]: https://unpkg.com/@extra-entries/has-entry/
-[:vhs:]: https://asciinema.org/a/343720
 [hasPath]: https://github.com/nodef/extra-entries/wiki/hasPath

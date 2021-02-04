@@ -1,4 +1,12 @@
-Gets size of entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets size of entries.
+[:package:](https://www.npmjs.com/package/@extra-entries/size)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/size)
+[:vhs:](https://asciinema.org/a/340396)
+[:moon:](https://www.npmjs.com/package/@extra-entries/size.min)
+[:scroll:](https://unpkg.com/@extra-entries/size/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [size], [isEmpty].
 
@@ -26,10 +34,5 @@ entries.size(x);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[:running:]: https://npm.runkit.com/@extra-entries/size
-[:package:]: https://www.npmjs.com/package/@extra-entries/size
-[:moon:]: https://www.npmjs.com/package/@extra-entries/size.min
-[:ledger:]: https://unpkg.com/@extra-entries/size/
 [size]: https://github.com/nodef/extra-entries/wiki/size
 [isEmpty]: https://github.com/nodef/extra-entries/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/340396

@@ -1,4 +1,12 @@
-Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Reduces values to a single value.
+[:package:](https://www.npmjs.com/package/@extra-entries/reduce)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/reduce)
+[:vhs:](https://asciinema.org/a/340384)
+[:moon:](https://www.npmjs.com/package/@extra-entries/reduce.min)
+[:scroll:](https://unpkg.com/@extra-entries/reduce/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
@@ -33,14 +41,9 @@ entries.reduce(x, (acc, v) => acc+v, 100);
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 - [Array.reduce: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduce)
 
-[:running:]: https://npm.runkit.com/@extra-entries/reduce
-[:package:]: https://www.npmjs.com/package/@extra-entries/reduce
-[:moon:]: https://www.npmjs.com/package/@extra-entries/reduce.min
-[:ledger:]: https://unpkg.com/@extra-entries/reduce/
 [map]: https://github.com/nodef/extra-entries/wiki/map
 [reduce]: https://github.com/nodef/extra-entries/wiki/reduce
 [filter]: https://github.com/nodef/extra-entries/wiki/filter
 [filterAt]: https://github.com/nodef/extra-entries/wiki/filterAt
 [reject]: https://github.com/nodef/extra-entries/wiki/reject
 [rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
-[:vhs:]: https://asciinema.org/a/340384

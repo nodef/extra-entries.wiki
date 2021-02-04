@@ -1,4 +1,12 @@
-Combines matching entries from all entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines matching entries from all entries.
+[:package:](https://www.npmjs.com/package/@extra-entries/zip)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/zip)
+[:vhs:](https://asciinema.org/a/340724)
+[:moon:](https://www.npmjs.com/package/@extra-entries/zip.min)
+[:scroll:](https://unpkg.com/@extra-entries/zip/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [cartesianProduct], [zip].
 
@@ -48,8 +56,3 @@ var y = [["a", 10], ["b", 20]];
 
 [cartesianProduct]: https://github.com/nodef/extra-entries/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-entries/wiki/zip
-[:running:]: https://npm.runkit.com/@extra-entries/zip
-[:vhs:]: https://asciinema.org/a/340724
-[:package:]: https://www.npmjs.com/package/@extra-entries/zip
-[:moon:]: https://www.npmjs.com/package/@extra-entries/zip.min
-[:ledger:]: https://unpkg.com/@extra-entries/zip/

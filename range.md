@@ -1,4 +1,12 @@
-Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds smallest and largest entries.
+[:package:](https://www.npmjs.com/package/@extra-entries/range)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/range)
+[:vhs:](https://asciinema.org/a/340383)
+[:moon:](https://www.npmjs.com/package/@extra-entries/range.min)
+[:scroll:](https://unpkg.com/@extra-entries/range/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [min], [max], [range].
 
@@ -9,7 +17,7 @@ entries.range(x, [fc], [fm]);
 // x:  entries
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
-// --> [smallest, largest]
+// → [smallest, largest]
 ```
 
 ```javascript
@@ -34,11 +42,6 @@ entries.range(x, null, v => Math.abs(v));
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
-[:running:]: https://npm.runkit.com/@extra-entries/range
-[:package:]: https://www.npmjs.com/package/@extra-entries/range
-[:moon:]: https://www.npmjs.com/package/@extra-entries/range.min
-[:ledger:]: https://unpkg.com/@extra-entries/range/
 [min]: https://github.com/nodef/extra-entries/wiki/min
 [max]: https://github.com/nodef/extra-entries/wiki/max
 [range]: https://github.com/nodef/extra-entries/wiki/range
-[:vhs:]: https://asciinema.org/a/340383

@@ -1,4 +1,12 @@
-Appends entries from maps, preferring last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Appends entries from maps, preferring last.
+[:package:](https://www.npmjs.com/package/@extra-entries/concat)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/concat)
+[:vhs:](https://asciinema.org/a/340344)
+[:moon:](https://www.npmjs.com/package/@extra-entries/concat.min)
+[:scroll:](https://unpkg.com/@extra-entries/concat/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 <br>
 
@@ -28,10 +36,3 @@ var z = [["d", 40], ["e", 50]];
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
-
-[:running:]: https://npm.runkit.com/@extra-entries/concat
-[:package:]: https://www.npmjs.com/package/@extra-entries/concat
-[:moon:]: https://www.npmjs.com/package/@extra-entries/concat.min
-[:ledger:]: https://unpkg.com/@extra-entries/concat/
-[concat]: https://github.com/nodef/extra-entries/wiki/concat
-[:vhs:]: https://asciinema.org/a/340344

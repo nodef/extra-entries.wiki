@@ -1,4 +1,12 @@
-Finds smallest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds smallest entry.
+[:package:](https://www.npmjs.com/package/@extra-entries/min)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/min)
+[:vhs:](https://asciinema.org/a/340380)
+[:moon:](https://www.npmjs.com/package/@extra-entries/min.min)
+[:scroll:](https://unpkg.com/@extra-entries/min/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [min], [max], [range].
 
@@ -34,11 +42,6 @@ entries.min(x, null, v => Math.abs(v));
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 - [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)
 
-[:running:]: https://npm.runkit.com/@extra-entries/min
-[:package:]: https://www.npmjs.com/package/@extra-entries/min
-[:moon:]: https://www.npmjs.com/package/@extra-entries/min.min
-[:ledger:]: https://unpkg.com/@extra-entries/min/
 [min]: https://github.com/nodef/extra-entries/wiki/min
 [max]: https://github.com/nodef/extra-entries/wiki/max
 [range]: https://github.com/nodef/extra-entries/wiki/range
-[:vhs:]: https://asciinema.org/a/340380

@@ -1,4 +1,12 @@
-Gets entries without the first entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets entries without the first entry.
+[:package:](https://www.npmjs.com/package/@extra-entries/tail)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/tail)
+[:vhs:](https://asciinema.org/a/340402)
+[:moon:](https://www.npmjs.com/package/@extra-entries/tail.min)
+[:scroll:](https://unpkg.com/@extra-entries/tail/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [head], [tail].
 
@@ -30,10 +38,5 @@ var x = [["a", 1]];
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 - [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)
 
-[:running:]: https://npm.runkit.com/@extra-entries/tail
-[:package:]: https://www.npmjs.com/package/@extra-entries/tail
-[:moon:]: https://www.npmjs.com/package/@extra-entries/tail.min
-[:ledger:]: https://unpkg.com/@extra-entries/tail/
 [head]: https://github.com/nodef/extra-entries/wiki/head
 [tail]: https://github.com/nodef/extra-entries/wiki/tail
-[:vhs:]: https://asciinema.org/a/340402

@@ -1,4 +1,12 @@
-Flattens nested entries to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Flattens nested entries to given depth.
+[:package:](https://www.npmjs.com/package/@extra-entries/flat)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/flat)
+[:vhs:](https://asciinema.org/a/340674)
+[:moon:](https://www.npmjs.com/package/@extra-entries/flat.min)
+[:scroll:](https://unpkg.com/@extra-entries/flat/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Alternatives: [flat], [flatMap].
 
@@ -47,10 +55,5 @@ var x = [
 - [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
 
-[:running:]: https://npm.runkit.com/@extra-entries/flat
-[:package:]: https://www.npmjs.com/package/@extra-entries/flat
-[:moon:]: https://www.npmjs.com/package/@extra-entries/flat.min
-[:ledger:]: https://unpkg.com/@extra-entries/flat/
 [flat]: https://github.com/nodef/extra-entries/wiki/flat
 [flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap
-[:vhs:]: https://asciinema.org/a/340674

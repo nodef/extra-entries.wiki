@@ -1,4 +1,12 @@
-Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds largest entry.
+[:package:](https://www.npmjs.com/package/@extra-entries/max)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/max)
+[:vhs:](https://asciinema.org/a/340379)
+[:moon:](https://www.npmjs.com/package/@extra-entries/max.min)
+[:scroll:](https://unpkg.com/@extra-entries/max/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [min], [max], [range].
 
@@ -34,11 +42,6 @@ entries.max(x, null, v => Math.abs(v));
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
 
-[:running:]: https://npm.runkit.com/@extra-entries/max
-[:package:]: https://www.npmjs.com/package/@extra-entries/max
-[:moon:]: https://www.npmjs.com/package/@extra-entries/max.min
-[:ledger:]: https://unpkg.com/@extra-entries/max/
 [min]: https://github.com/nodef/extra-entries/wiki/min
 [max]: https://github.com/nodef/extra-entries/wiki/max
 [range]: https://github.com/nodef/extra-entries/wiki/range
-[:vhs:]: https://asciinema.org/a/340379

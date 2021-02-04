@@ -1,4 +1,12 @@
-Checks if entries is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if entries is empty.
+[:package:](https://www.npmjs.com/package/@extra-entries/is-empty)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/is-empty)
+[:vhs:](https://asciinema.org/a/340367)
+[:moon:](https://www.npmjs.com/package/@extra-entries/is-empty.min)
+[:scroll:](https://unpkg.com/@extra-entries/is-empty/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [size], [isEmpty].
 
@@ -32,10 +40,5 @@ entries.isEmpty(x);
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 - [Array.isEmpty: sugarjs](https://sugarjs.com/docs/#/Array/isEmpty)
 
-[:running:]: https://npm.runkit.com/@extra-entries/is-empty
-[:package:]: https://www.npmjs.com/package/@extra-entries/is-empty
-[:moon:]: https://www.npmjs.com/package/@extra-entries/is-empty.min
-[:ledger:]: https://unpkg.com/@extra-entries/is-empty/
 [size]: https://github.com/nodef/extra-entries/wiki/size
 [isEmpty]: https://github.com/nodef/extra-entries/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/340367

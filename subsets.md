@@ -1,4 +1,12 @@
-Lists all possible subsets. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible subsets.
+[:package:](https://www.npmjs.com/package/@extra-entries/subsets)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/subsets)
+[:vhs:](https://asciinema.org/a/341129)
+[:moon:](https://www.npmjs.com/package/@extra-entries/subsets.min)
+[:scroll:](https://unpkg.com/@extra-entries/subsets/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [subset], [subsets], [isSubset].
 
@@ -42,8 +50,3 @@ var x = [["a", 1], ["b", 2], ["c", 3]];
 [subset]: https://github.com/nodef/extra-entries/wiki/subset
 [subsets]: https://github.com/nodef/extra-entries/wiki/subsets
 [isSubset]: https://github.com/nodef/extra-entries/wiki/isSubset
-[:running:]: https://npm.runkit.com/@extra-entries/subsets
-[:vhs:]: https://asciinema.org/a/341129
-[:package:]: https://www.npmjs.com/package/@extra-entries/subsets
-[:moon:]: https://www.npmjs.com/package/@extra-entries/subsets.min
-[:ledger:]: https://unpkg.com/@extra-entries/subsets/

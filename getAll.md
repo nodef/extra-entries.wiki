@@ -1,4 +1,12 @@
-Gets values at keys. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets values at keys.
+[:package:](https://www.npmjs.com/package/@extra-entries/get-all)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/get-all)
+[:vhs:](https://asciinema.org/a/340361)
+[:moon:](https://www.npmjs.com/package/@extra-entries/get-all.min)
+[:scroll:](https://unpkg.com/@extra-entries/get-all/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [get], [set], [remove].
@@ -32,13 +40,8 @@ entries.getAll(x, ["e"]);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[:running:]: https://npm.runkit.com/@extra-entries/get-all
-[:package:]: https://www.npmjs.com/package/@extra-entries/get-all
-[:moon:]: https://www.npmjs.com/package/@extra-entries/get-all.min
-[:ledger:]: https://unpkg.com/@extra-entries/get-all/
 [get]: https://github.com/nodef/extra-entries/wiki/get
 [set]: https://github.com/nodef/extra-entries/wiki/set
 [remove]: https://github.com/nodef/extra-entries/wiki/remove
-[:vhs:]: https://asciinema.org/a/340361
 [getAll]: https://github.com/nodef/extra-entries/wiki/getAll
 [getPath]: https://github.com/nodef/extra-entries/wiki/getPath

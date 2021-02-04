@@ -1,4 +1,12 @@
-Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary value.
+[:package:](https://www.npmjs.com/package/@extra-entries/value)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/value)
+[:vhs:](https://asciinema.org/a/340406)
+[:moon:](https://www.npmjs.com/package/@extra-entries/value.min)
+[:scroll:](https://unpkg.com/@extra-entries/value/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [value], [values], [isValue].
 
@@ -29,11 +37,6 @@ entries.value(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:running:]: https://npm.runkit.com/@extra-entries/value
-[:package:]: https://www.npmjs.com/package/@extra-entries/value
-[:moon:]: https://www.npmjs.com/package/@extra-entries/value.min
-[:ledger:]: https://unpkg.com/@extra-entries/value/
 [value]: https://github.com/nodef/extra-entries/wiki/value
 [values]: https://github.com/nodef/extra-entries/wiki/values
 [isValue]: https://github.com/nodef/extra-entries/wiki/isValue
-[:vhs:]: https://asciinema.org/a/340406

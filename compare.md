@@ -1,4 +1,12 @@
-Compares two entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Compares two entries.
+[:package:](https://www.npmjs.com/package/@extra-entries/compare)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/compare)
+[:vhs:](https://asciinema.org/a/340343)
+[:moon:](https://www.npmjs.com/package/@extra-entries/compare.min)
+[:scroll:](https://unpkg.com/@extra-entries/compare/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [compare], [isEqual].
 
@@ -10,7 +18,7 @@ entries.compare(x, y, [fc], [fm]);
 // y:  another entries
 // fc: compare function (a, b)
 // fm: map function (v, k, x)
-// --> x=y: 0, otherwise: -ve/+ve
+// → x=y: 0, otherwise: -ve/+ve
 ```
 
 ```javascript
@@ -48,8 +56,3 @@ entries.compare(x, y, null, v => Math.abs(v));
 
 [compare]: https://github.com/nodef/extra-entries/wiki/compare
 [isEqual]: https://github.com/nodef/extra-entries/wiki/isEqual
-[:running:]: https://npm.runkit.com/@extra-entries/compare
-[:package:]: https://www.npmjs.com/package/@extra-entries/compare
-[:moon:]: https://www.npmjs.com/package/@extra-entries/compare.min
-[:ledger:]: https://unpkg.com/@extra-entries/compare/
-[:vhs:]: https://asciinema.org/a/340343

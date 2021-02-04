@@ -1,4 +1,12 @@
-Lists cartesian product of entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists cartesian product of entries.
+[:package:](https://www.npmjs.com/package/@extra-entries/cartesian-product)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/cartesian-product)
+[:vhs:](https://asciinema.org/a/340340)
+[:moon:](https://www.npmjs.com/package/@extra-entries/cartesian-product.min)
+[:scroll:](https://unpkg.com/@extra-entries/cartesian-product/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [cartesianProduct], [zip].
 
@@ -50,10 +58,5 @@ var y = [["d", 10], ["e", 20]];
 - [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
 
-[:running:]: https://npm.runkit.com/@extra-entries/cartesian-product
-[:package:]: https://www.npmjs.com/package/@extra-entries/cartesian-product
-[:moon:]: https://www.npmjs.com/package/@extra-entries/cartesian-product.min
-[:ledger:]: https://unpkg.com/@extra-entries/cartesian-product/
 [cartesianProduct]: https://github.com/nodef/extra-entries/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-entries/wiki/zip
-[:vhs:]: https://asciinema.org/a/340340

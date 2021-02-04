@@ -1,4 +1,12 @@
-Breaks entries into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks entries into chunks of given size.
+[:package:](https://www.npmjs.com/package/@extra-entries/chunk)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/chunk)
+[:vhs:](https://asciinema.org/a/340342)
+[:moon:](https://www.npmjs.com/package/@extra-entries/chunk.min)
+[:scroll:](https://unpkg.com/@extra-entries/chunk/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 <br>
 
@@ -56,9 +64,3 @@ entries.chunk(x, 4, 3).map(x => [...x]);
 - [chunk: @ryancole](https://www.npmjs.com/package/chunk)
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
-
-[:running:]: https://npm.runkit.com/@extra-entries/chunk
-[:package:]: https://www.npmjs.com/package/@extra-entries/chunk
-[:moon:]: https://www.npmjs.com/package/@extra-entries/chunk.min
-[:ledger:]: https://unpkg.com/@extra-entries/chunk/
-[:vhs:]: https://asciinema.org/a/340342

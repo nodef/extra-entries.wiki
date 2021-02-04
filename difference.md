@@ -1,4 +1,12 @@
-Gives entries not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives entries not present in another.
+[:package:](https://www.npmjs.com/package/@extra-entries/difference)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/difference)
+[:vhs:](https://asciinema.org/a/340347)
+[:moon:](https://www.npmjs.com/package/@extra-entries/difference.min)
+[:scroll:](https://unpkg.com/@extra-entries/difference/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Similar: [union], [intersection], [difference], [symmetricDifference], [isDisjoint].
 
@@ -37,13 +45,8 @@ var y = [["b", -2], ["d", -4]];
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
-[:running:]: https://npm.runkit.com/@extra-entries/difference
-[:package:]: https://www.npmjs.com/package/@extra-entries/difference
-[:moon:]: https://www.npmjs.com/package/@extra-entries/difference.min
-[:ledger:]: https://unpkg.com/@extra-entries/difference/
 [difference]: https://github.com/nodef/extra-entries/wiki/difference
 [union]: https://github.com/nodef/extra-entries/wiki/union
 [intersection]: https://github.com/nodef/extra-entries/wiki/intersection
 [symmetricDifference]: https://github.com/nodef/extra-entries/wiki/symmetricDifference
 [isDisjoint]: https://github.com/nodef/extra-entries/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/340347

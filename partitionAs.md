@@ -1,4 +1,12 @@
-Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Segregates values by similarity.
+[:package:](https://www.npmjs.com/package/@extra-entries/partition-as)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/partition-as)
+[:vhs:](https://asciinema.org/a/340382)
+[:moon:](https://www.npmjs.com/package/@extra-entries/partition-as.min)
+[:scroll:](https://unpkg.com/@extra-entries/partition-as/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 > Alternatives: [partition], [partitionAs].
 
@@ -37,10 +45,5 @@ entries.partitionAs(x, v => v % 3);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[:running:]: https://npm.runkit.com/@extra-entries/partition-as
-[:package:]: https://www.npmjs.com/package/@extra-entries/partition-as
-[:moon:]: https://www.npmjs.com/package/@extra-entries/partition-as.min
-[:ledger:]: https://unpkg.com/@extra-entries/partition-as/
 [partition]: https://github.com/nodef/extra-entries/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-entries/wiki/partitionAs
-[:vhs:]: https://asciinema.org/a/340382

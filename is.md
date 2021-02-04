@@ -1,4 +1,12 @@
-Checks if value is entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if value is entries.
+[:package:](https://www.npmjs.com/package/@extra-entries/is)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
+[:running:](https://npm.runkit.com/@extra-entries/is)
+[:vhs:](https://asciinema.org/a/340365)
+[:moon:](https://www.npmjs.com/package/@extra-entries/is.min)
+[:scroll:](https://unpkg.com/@extra-entries/is/)
+[:newspaper:](https://nodef.github.io/extra-entries/)
+[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
 
 <br>
 
@@ -28,9 +36,3 @@ entries.is(1);
 
 - [Array.isArray: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray)
 - [Array.isArray: sugarjs](https://sugarjs.com/docs/#/ES5/Array/isArray)
-
-[:running:]: https://npm.runkit.com/@extra-entries/is
-[:package:]: https://www.npmjs.com/package/@extra-entries/is
-[:moon:]: https://www.npmjs.com/package/@extra-entries/is.min
-[:ledger:]: https://unpkg.com/@extra-entries/is/
-[:vhs:]: https://asciinema.org/a/340365
