@@ -11,9 +11,9 @@ entries.hasValue(x, v, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', -3]];
+var x = [["a", 1], ["b", 2], ["c", -3]];
 entries.hasValue(x, 3);
 // false
 

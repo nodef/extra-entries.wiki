@@ -9,17 +9,17 @@ entries.subset(x, [n], [r]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
 [...entries.subset(x)];
-// [ [ 'a', 1 ], [ 'd', 4 ] ]
+// [ [ "a", 1 ], [ "d", 4 ] ]
 
 [...entries.subset(x, 3, 0.3)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'd', 4 ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "d", 4 ] ]
 
 [...entries.subset(x, 2, 0.3)];
-// [ [ 'b', 2 ], [ 'd', 4 ] ]
+// [ [ "b", 2 ], [ "d", 4 ] ]
 ```
 
 ### references

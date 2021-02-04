@@ -9,11 +9,11 @@ entries.search(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 2]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 2]];
 entries.search(x, v => v === 2);
-// 'b'                       ^
+// "b"                       ^
 
 entries.search(x, v => v === 4);
 // undefined

@@ -10,17 +10,17 @@ entries.getPath(x, p);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 2], ['b', 4], ['c', 6]];
-var y = [['x', x], ['e', 10], ['f', 12]];
-entries.getPath(y, ['e']);
+var x = [["a", 2], ["b", 4], ["c", 6]];
+var y = [["x", x], ["e", 10], ["f", 12]];
+entries.getPath(y, ["e"]);
 // 10
 
-entries.getPath(y, ['x', 'b']);
+entries.getPath(y, ["x", "b"]);
 // 4
 
-entries.getPath(y, ['x', 'b', 'c']);
+entries.getPath(y, ["x", "b", "c"]);
 // undefined
 ```
 

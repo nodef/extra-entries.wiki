@@ -7,11 +7,11 @@ entries.fromLists(ls);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var ls = [['a', 'b', 'c'], [1, 2, 3]];
+var ls = [["a", "b", "c"], [1, 2, 3]];
 [...entries.fromLists(ls)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ] ]
 ```
 
 ### references

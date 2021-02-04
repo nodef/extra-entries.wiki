@@ -9,15 +9,15 @@ entries.union(x, y, [fc]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3]];
-var y = [['b', 20], ['c', 30], ['d', 40]];
+var x = [["a", 1], ["b", 2], ["c", 3]];
+var y = [["b", 20], ["c", 30], ["d", 40]];
 [...entries.union(x, y)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 40 ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 40 ] ]
 
 [...entries.union(x, y, (a, b) => b)];
-// [ [ 'a', 1 ], [ 'b', 20 ], [ 'c', 30 ], [ 'd', 40 ] ]
+// [ [ "a", 1 ], [ "b", 20 ], [ "c", 30 ], [ "d", 40 ] ]
 ```
 
 ### references

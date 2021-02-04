@@ -9,15 +9,15 @@ entries.partition(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
 entries.partition(x, v => v % 2 == 0).map(x => [...x]);
-// [ [ [ 'b', 2 ], [ 'd', 4 ] ], [ [ 'a', 1 ], [ 'c', 3 ] ] ]
+// [ [ [ "b", 2 ], [ "d", 4 ] ], [ [ "a", 1 ], [ "c", 3 ] ] ]
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
 entries.partition(x, v => v % 2 == 1).map(x => [...x]);
-// [ [ [ 'a', 1 ], [ 'c', 3 ], [ 'e', 5 ] ], [ [ 'b', 2 ], [ 'd', 4 ] ] ]
+// [ [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ], [ [ "b", 2 ], [ "d", 4 ] ] ]
 ```
 
 ### references

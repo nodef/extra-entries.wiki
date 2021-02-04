@@ -8,14 +8,14 @@ entries.entry(x, [r]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3]];
+var x = [["a", 1], ["b", 2], ["c", 3]];
 entries.entry(x);
-// [ 'c', 3 ]
+// [ "c", 3 ]
 
 entries.entry(x, 0.5);
-// [ 'b', 2 ]
+// [ "b", 2 ]
 ```
 
 ### references

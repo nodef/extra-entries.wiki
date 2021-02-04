@@ -8,14 +8,14 @@ entries.swap(x, k, l);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-[...entries.swap(x, 'a', 'b')];
-// [ [ 'a', 2 ], [ 'b', 1 ], [ 'c', 3 ], [ 'd', 4 ] ]
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
+[...entries.swap(x, "a", "b")];
+// [ [ "a", 2 ], [ "b", 1 ], [ "c", 3 ], [ "d", 4 ] ]
 
-[...entries.swap(x, 'a', 'd')];
-// [ [ 'a', 4 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 1 ] ]
+[...entries.swap(x, "a", "d")];
+// [ [ "a", 4 ], [ "b", 2 ], [ "c", 3 ], [ "d", 1 ] ]
 ```
 
 ### references

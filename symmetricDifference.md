@@ -8,16 +8,16 @@ entries.symmetricDifference(x, y);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-var y = [['c', 30], ['d', 40], ['e', 50], ['f', 60]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
+var y = [["c", 30], ["d", 40], ["e", 50], ["f", 60]];
 [...entries.symmetricDifference(x, y)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'e', 50 ], [ 'f', 60 ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "e", 50 ], [ "f", 60 ] ]
 
-var y = [['d', 40], ['e', 50], ['f', 60]];
+var y = [["d", 40], ["e", 50], ["f", 60]];
 [...entries.symmetricDifference(x, y)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'e', 50 ], [ 'f', 60 ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "e", 50 ], [ "f", 60 ] ]
 ```
 
 ### references

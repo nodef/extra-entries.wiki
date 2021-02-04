@@ -9,17 +9,17 @@ entries.max(x, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+var x = [["a", 1], ["b", 2], ["c", -3], ["d", -4]];
 entries.max(x);
-// [ 'b', 2 ]
+// [ "b", 2 ]
 
 entries.max(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 'd', -4 ]
+// [ "d", -4 ]
 
 entries.max(x, null, v => Math.abs(v));
-// [ 'd', -4 ]
+// [ "d", -4 ]
 ```
 
 ### references

@@ -9,15 +9,15 @@ entries.intersection(x, y, [fc]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-var y = [['b', 20], ['c', 30], ['e', 50]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
+var y = [["b", 20], ["c", 30], ["e", 50]];
 [...entries.intersection(x, y)];
-// [ [ 'b', 2 ], [ 'c', 3 ] ]
+// [ [ "b", 2 ], [ "c", 3 ] ]
 
 [...entries.intersection(x, y, (a, b) => b)];
-// [ [ 'b', 20 ], [ 'c', 30 ] ]
+// [ [ "b", 20 ], [ "c", 30 ] ]
 ```
 
 ### references

@@ -9,17 +9,17 @@ entries.min(x, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+var x = [["a", 1], ["b", 2], ["c", -3], ["d", -4]];
 entries.min(x);
-// [ 'd', -4 ]
+// [ "d", -4 ]
 
 entries.min(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 'a', 1 ]
+// [ "a", 1 ]
 
 entries.min(x, null, v => Math.abs(v));
-// [ 'a', 1 ]
+// [ "a", 1 ]
 ```
 
 ### references

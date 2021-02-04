@@ -8,9 +8,9 @@ entries.count(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 1], ['c', 2], ['d', 2], ['e', 4]];
+var x = [["a", 1], ["b", 1], ["c", 2], ["d", 2], ["e", 4]];
 entries.count(x, v => v % 2 === 1);
 // 2
 

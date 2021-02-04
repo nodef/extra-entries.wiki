@@ -10,17 +10,17 @@ entries.range(x, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+var x = [["a", 1], ["b", 2], ["c", -3], ["d", -4]];
 entries.range(x);
-// [ [ 'd', -4 ], [ 'b', 2 ] ]
+// [ [ "d", -4 ], [ "b", 2 ] ]
 
 entries.range(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ [ 'a', 1 ], [ 'd', -4 ] ]
+// [ [ "a", 1 ], [ "d", -4 ] ]
 
 entries.range(x, null, v => Math.abs(v));
-// [ [ 'a', 1 ], [ 'd', -4 ] ]
+// [ [ "a", 1 ], [ "d", -4 ] ]
 ```
 
 ### references

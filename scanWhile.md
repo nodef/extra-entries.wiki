@@ -8,11 +8,11 @@ entries.scanWhile(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 2]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 2]];
 entries.scanWhile(x, v => v % 2 !== 0);
-// 'b'                       ^
+// "b"                       ^
 
 entries.scanWhile(x, v => v % 8 !== 0);
 // undefined

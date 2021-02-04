@@ -9,17 +9,17 @@ entries.hasPath(x, p);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 2], ['b', 4], ['c', 6]];
-var y = [['x', x], ['e', 10], ['f', 12]];
-entries.hasPath(y, ['e']);
+var x = [["a", 2], ["b", 4], ["c", 6]];
+var y = [["x", x], ["e", 10], ["f", 12]];
+entries.hasPath(y, ["e"]);
 // true
 
-entries.hasPath(y, ['x', 'b']);
+entries.hasPath(y, ["x", "b"]);
 // true
 
-entries.hasPath(y, ['x', 'b', 'c']);
+entries.hasPath(y, ["x", "b", "c"]);
 // false
 ```
 

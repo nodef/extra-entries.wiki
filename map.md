@@ -8,11 +8,11 @@ entries.map(x, fm);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
 [...entries.map(x, v => v * 2)];
-// [ [ 'a', 2 ], [ 'b', 4 ], [ 'c', 6 ], [ 'd', 8 ] ]
+// [ [ "a", 2 ], [ "b", 4 ], [ "c", 6 ], [ "d", 8 ] ]
 ```
 
 ### references

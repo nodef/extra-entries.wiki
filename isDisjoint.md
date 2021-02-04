@@ -8,14 +8,14 @@ entries.isDisjoint(x, y);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3]];
-var y = [['c', 3], ['d', 4]];
+var x = [["a", 1], ["b", 2], ["c", 3]];
+var y = [["c", 3], ["d", 4]];
 entries.isDisjoint(x, y);
 // false
 
-var y = [['d', 4]];
+var y = [["d", 4]];
 entries.isDisjoint(x, y);
 // true
 ```

@@ -8,14 +8,14 @@ entries.join(x, [sep], [asc]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3]];
+var x = [["a", 1], ["b", 2], ["c", 3]];
 entries.join(x);
-// 'a=1,b=2,c=3'
+// "a=1,b=2,c=3"
 
-entries.join(x, ', ', ' => ');
-// 'a => 1, b => 2, c => 3'
+entries.join(x, ", ", " => ");
+// "a => 1, b => 2, c => 3"
 ```
 
 ### references

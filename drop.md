@@ -8,14 +8,14 @@ entries.drop(x, [n]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4], ['e', 5]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
 [...entries.drop(x, 2)];
-// [ [ 'c', 3 ], [ 'd', 4 ], [ 'e', 5 ] ]
+// [ [ "c", 3 ], [ "d", 4 ], [ "e", 5 ] ]
 
 [...entries.drop(x, 3)];
-// [ [ 'd', 4 ], [ 'e', 5 ] ]
+// [ [ "d", 4 ], [ "e", 5 ] ]
 ```
 
 ### references

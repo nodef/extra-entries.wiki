@@ -9,14 +9,14 @@ entries.searchAll(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', -2]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", -2]];
 [...entries.searchAll(x, v => v === 2)];
-// [ 'b' ]           ^
+// [ "b" ]           ^
 
 [...entries.searchAll(x, v => Math.abs(v) === 2)];
-// [ 'b', 'd' ]      ^                   ^
+// [ "b", "d" ]      ^                   ^
 ```
 
 ### references

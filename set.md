@@ -9,14 +9,14 @@ entries.set(x, k, v);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
-[...entries.set(x, 'b', 40)];
-// [ [ 'a', 2 ], [ 'b', 40 ], [ 'c', 6 ], [ 'd', 8 ] ]
+var x = [["a", 2], ["b", 4], ["c", 6], ["d", 8]];
+[...entries.set(x, "b", 40)];
+// [ [ "a", 2 ], [ "b", 40 ], [ "c", 6 ], [ "d", 8 ] ]
 
-[...entries.set(x, 'd', 80)];
-// [ [ 'a', 2 ], [ 'b', 4 ], [ 'c', 6 ], [ 'd', 80 ] ]
+[...entries.set(x, "d", 80)];
+// [ [ "a", 2 ], [ "b", 4 ], [ "c", 6 ], [ "d", 80 ] ]
 ```
 
 ### references

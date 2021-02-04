@@ -6,16 +6,16 @@ entries.concat(...xs);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2]];
-var y = [['c', 3], ['d', 4]];
+var x = [["a", 1], ["b", 2]];
+var y = [["c", 3], ["d", 4]];
 [...entries.concat(x, y)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 4 ] ]
 
-var z = [['d', 40], ['e', 50]];
+var z = [["d", 40], ["e", 50]];
 [...entries.concat(x, y, z)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 40 ], [ 'e', 50 ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 40 ], [ "e", 50 ] ]
 ```
 
 ### references

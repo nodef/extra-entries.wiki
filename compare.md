@@ -11,18 +11,18 @@ entries.compare(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2]];
-var y = [['a', 1], ['b', 2], ['c', 3]];
+var x = [["a", 1], ["b", 2]];
+var y = [["a", 1], ["b", 2], ["c", 3]];
 entries.compare(x, y);
 // -1
 
-var y = [['a', 1], ['b', 2]];
+var y = [["a", 1], ["b", 2]];
 entries.compare(x, y);
 // 0
 
-var y = [['a', 1], ['b', -2]];
+var y = [["a", 1], ["b", -2]];
 entries.compare(x, y);
 // 1
 

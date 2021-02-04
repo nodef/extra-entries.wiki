@@ -8,15 +8,15 @@ entries.head(x, [ed]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3]];
+var x = [["a", 1], ["b", 2], ["c", 3]];
 entries.head(x);
-// [ 'a', 1 ]
+// [ "a", 1 ]
 
 var x = [];
-entries.head(x, ['', -1]);
-// [ '', -1 ]
+entries.head(x, ["", -1]);
+// [ "", -1 ]
 ```
 
 ### references

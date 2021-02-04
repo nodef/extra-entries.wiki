@@ -7,9 +7,9 @@ entries.length(x);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3]];
+var x = [["a", 1], ["b", 2], ["c", 3]];
 entries.length(x);
 // 3
 ```

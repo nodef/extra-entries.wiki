@@ -8,14 +8,14 @@ entries.remove(x, k);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
-[...entries.remove(x, 'b')];
-// [ [ 'a', 2 ], [ 'c', 6 ], [ 'd', 8 ] ]
+var x = [["a", 2], ["b", 4], ["c", 6], ["d", 8]];
+[...entries.remove(x, "b")];
+// [ [ "a", 2 ], [ "c", 6 ], [ "d", 8 ] ]
 
-[...entries.remove(x, 'd')];
-// [ [ 'a', 2 ], [ 'b', 4 ], [ 'c', 6 ] ]
+[...entries.remove(x, "d")];
+// [ [ "a", 2 ], [ "b", 4 ], [ "c", 6 ] ]
 ```
 
 ### references

@@ -9,13 +9,13 @@ entries.getAll(x, ks);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 2], ['b', 4], ['c', 6], ['d', 8]];
-entries.getAll(x, ['b', 'd']);
+var x = [["a", 2], ["b", 4], ["c", 6], ["d", 8]];
+entries.getAll(x, ["b", "d"]);
 // [ 4, 8 ]
 
-entries.getAll(x, ['e']);
+entries.getAll(x, ["e"]);
 // [ undefined ]
 ```
 

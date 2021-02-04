@@ -11,16 +11,16 @@ entries.hasEntry(x, e, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', -3]];
-entries.hasEntry(x, ['c', 3]);
+var x = [["a", 1], ["b", 2], ["c", -3]];
+entries.hasEntry(x, ["c", 3]);
 // false
 
-entries.hasEntry(x, ['c', 3], (a, b) => Math.abs(a) - Math.abs(b));
+entries.hasEntry(x, ["c", 3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-entries.hasEntry(x, ['c', 3], null, v => Math.abs(v));
+entries.hasEntry(x, ["c", 3], null, v => Math.abs(v));
 // true
 ```
 

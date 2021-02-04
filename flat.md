@@ -10,25 +10,25 @@ entries.flat(x, [n], [fm], [ft]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
 var x = [
-  ['ab', [['a', 1], ['b', 2]]],
-  ['cde', [['c', 3], ['de', [['d', 4], ['e', [['e', 5]]]]]]]
+  ["ab", [["a", 1], ["b", 2]]],
+  ["cde", [["c", 3], ["de", [["d", 4], ["e", [["e", 5]]]]]]]
 ];
 [...entries.flat(x)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'd', 4 ], [ 'e', 5 ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 4 ], [ "e", 5 ] ]
 
 [...entries.flat(x, 1)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ], [ 'de', [ [Array], [Array] ] ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "de", [ [Array], [Array] ] ] ]
 
 [...entries.flat(x, 2)];
 // [
-//   [ 'a', 1 ],
-//   [ 'b', 2 ],
-//   [ 'c', 3 ],
-//   [ 'd', 4 ],
-//   [ 'e', [ [Array] ] ]
+//   [ "a", 1 ],
+//   [ "b", 2 ],
+//   [ "c", 3 ],
+//   [ "d", 4 ],
+//   [ "e", [ [Array] ] ]
 // ]
 ```
 

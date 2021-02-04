@@ -11,17 +11,17 @@ entries.searchValueAll(x, v, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', -2], ['c', 3], ['d', 2], ['e', 5]];
+var x = [["a", 1], ["b", -2], ["c", 3], ["d", 2], ["e", 5]];
 [...entries.searchValueAll(x, 2)];
-// [ 'd' ]                                ^
+// [ "d" ]                                ^
 
 [...entries.searchValueAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b))];
-// [ 'b', 'd' ]      ^                    ^
+// [ "b", "d" ]      ^                    ^
 
 [...entries.searchValueAll(x, 2, null, v => Math.abs(v))];
-// [ 'b', 'd' ]      ^                    ^
+// [ "b", "d" ]      ^                    ^
 ```
 
 ### references

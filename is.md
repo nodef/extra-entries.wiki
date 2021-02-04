@@ -6,9 +6,9 @@ entries.is(v);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-entries.is([['a', 1], ['b', 2]]);
+entries.is([["a", 1], ["b", 2]]);
 // true
 
 entries.is([]);

@@ -10,14 +10,14 @@ entries.isEqual(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2]];
-var y = [['a', 1], ['b', 2]];
+var x = [["a", 1], ["b", 2]];
+var y = [["a", 1], ["b", 2]];
 entries.isEqual(x, y);
 // true
 
-var y = [['a', 11], ['b', 12]];
+var y = [["a", 11], ["b", 12]];
 entries.isEqual(x, y);
 // false
 

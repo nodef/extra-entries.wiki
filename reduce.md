@@ -9,9 +9,9 @@ entries.reduce(x, fr, [acc]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
 entries.reduce(x, (acc, v) => acc+v);
 // 10
 

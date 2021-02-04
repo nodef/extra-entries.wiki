@@ -11,14 +11,14 @@ entries.hasSubset(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
-var y = [['b', 2], ['d', 4]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
+var y = [["b", 2], ["d", 4]];
 entries.hasSubset(x, y);
 // true
 
-var y = [['b', -2], ['d', -4]];
+var y = [["b", -2], ["d", -4]];
 entries.hasSubset(x, y);
 // false
 

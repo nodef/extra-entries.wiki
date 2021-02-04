@@ -8,9 +8,9 @@ entries.every(x, ft);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', -3], ['d', -4]];
+var x = [["a", 1], ["b", 2], ["c", -3], ["d", -4]];
 entries.every(x, v => v > 0);
 // false
 

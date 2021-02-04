@@ -8,14 +8,14 @@ entries.take(x, [n]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', 3], ['d', 4]];
+var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4]];
 [...entries.take(x, 2)];
-// [ [ 'a', 1 ], [ 'b', 2 ] ]
+// [ [ "a", 1 ], [ "b", 2 ] ]
 
 [...entries.take(x, 3)];
-// [ [ 'a', 1 ], [ 'b', 2 ], [ 'c', 3 ] ]
+// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ] ]
 ```
 
 ### references

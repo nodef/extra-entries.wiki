@@ -10,22 +10,22 @@ entries.zip(xs, [fm], [ft], [vd]);
 ```
 
 ```javascript
-const entries = require('extra-entries');
-const array = require('extra-array');
+const entries = require("extra-entries");
+const array = require("extra-array");
 
-var x = [['a', 1], ['b', 2], ['c', 3]];
-var y = [['a', 10], ['b', 20]];
+var x = [["a", 1], ["b", 2], ["c", 3]];
+var y = [["a", 10], ["b", 20]];
 [...entries.zip([x, y])];
-// [ [ 'a', [ 1, 10 ] ], [ 'b', [ 2, 20 ] ] ] (shortest)
+// [ [ "a", [ 1, 10 ] ], [ "b", [ 2, 20 ] ] ] (shortest)
 
 [...entries.zip([x, y], ([a, b]) => a + b)];
-// [ [ 'a', 11 ], [ 'b', 22 ] ]
+// [ [ "a", 11 ], [ "b", 22 ] ]
 
 [...entries.zip([x, y], null, array.some)];
-// [ [ 'a', [ 1, 10 ] ], [ 'b', [ 2, 20 ] ] ] (shortest)
+// [ [ "a", [ 1, 10 ] ], [ "b", [ 2, 20 ] ] ] (shortest)
 
 [...entries.zip([x, y], null, array.every, 0)];
-// [ [ 'a', [ 1, 10 ] ], [ 'b', [ 2, 20 ] ], [ 'c', [ 3, 0 ] ] ] (longest)
+// [ [ "a", [ 1, 10 ] ], [ "b", [ 2, 20 ] ], [ "c", [ 3, 0 ] ] ] (longest)
 ```
 
 ### references

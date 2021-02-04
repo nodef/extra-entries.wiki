@@ -9,13 +9,13 @@ entries.has(x, k);
 ```
 
 ```javascript
-const entries = require('extra-entries');
+const entries = require("extra-entries");
 
-var x = [['a', 1], ['b', 2], ['c', -3]];
-entries.has(x, 'd');
+var x = [["a", 1], ["b", 2], ["c", -3]];
+entries.has(x, "d");
 // false
 
-entries.has(x, 'c');
+entries.has(x, "c");
 // true
 ```
 
