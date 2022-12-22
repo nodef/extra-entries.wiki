@@ -1,45 +1,37 @@
-Flattens nested entries, using map function.
-[:package:](https://www.npmjs.com/package/@extra-entries/flat-map)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/flat-map)
-[:vhs:](https://asciinema.org/a/340675)
-[:moon:](https://www.npmjs.com/package/@extra-entries/flat-map.min)
-[:scroll:](https://unpkg.com/@extra-entries/flat-map/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Flatten nested entries, based on map function.
 
 > Alternatives: [flat], [flatMap].
 
 <br>
 
 ```javascript
-entries.flatMap(x, [fm], [ft]);
+function flatMap(x, fm, ft)
 // x:  nested entries
 // fm: map function (v, k, x)
-// ft: test function (v, k, x)
+// ft: test function for flatten (v, k, x) [is]
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const entries = require('extra-entries');
 
 var x = [
   ["ab", [["a", 1], ["b", 2]]],
   ["cde", [["c", 3], ["de", [["d", 4], ["e", [["e", 5]]]]]]]
 ];
 [...entries.flatMap(x)];
-// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "de", [ [Array], [Array] ] ] ]
+// → [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "de", [ [Array], [Array] ] ] ]
 
 [...entries.flatMap(x, v => entries.flat(v, 1))];
-// [
-//   [ "a", 1 ],
-//   [ "b", 2 ],
-//   [ "c", 3 ],
-//   [ "d", 4 ],
-//   [ "e", [ [Array] ] ]
-// ]
+// → [
+// →   [ "a", 1 ],
+// →   [ "b", 2 ],
+// →   [ "c", 3 ],
+// →   [ "d", 4 ],
+// →   [ "e", [ [Array] ] ]
+// → ]
 
 [...entries.flatMap(x, v => entries.flat(v))];
-// [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 4 ], [ "e", 5 ] ]
+// → [ [ "a", 1 ], [ "b", 2 ], [ "c", 3 ], [ "d", 4 ], [ "e", 5 ] ]
 ```
 
 <br>
@@ -53,6 +45,7 @@ var x = [
 - [_.flattenDeep: lodash](https://lodash.com/docs/4.17.15#flattenDeep)
 - [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
+
 
 [flat]: https://github.com/nodef/extra-entries/wiki/flat
 [flatMap]: https://github.com/nodef/extra-entries/wiki/flatMap

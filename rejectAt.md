@@ -1,32 +1,24 @@
-Gets entries without given keys.
-[:package:](https://www.npmjs.com/package/@extra-entries/reject-at)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-entries)
-[:running:](https://npm.runkit.com/@extra-entries/reject-at)
-[:vhs:](https://asciinema.org/a/340386)
-[:moon:](https://www.npmjs.com/package/@extra-entries/reject-at.min)
-[:scroll:](https://unpkg.com/@extra-entries/reject-at/)
-[:newspaper:](https://nodef.github.io/extra-entries/)
-[:blue_book:](https://github.com/nodef/extra-entries/wiki/)
+Discard entries with given keys.
 
 > Similar: [map], [reduce], [filter], [filterAt], [reject], [rejectAt].
 
 <br>
 
 ```javascript
-entries.rejectAt(x, ks);
+function rejectAt(x, ks)
 // x:  entries
 // ks: keys
 ```
 
 ```javascript
-const entries = require("extra-entries");
+const entries = require('extra-entries');
 
 var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
 [...entries.rejectAt(x, ["a", "c", "e"])];
-// [ [ "b", 2 ], [ "d", 4 ] ]
+// → [ [ "b", 2 ], [ "d", 4 ] ]
 
 [...entries.rejectAt(x, ["b", "d"])];
-// [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ]
+// → [ [ "a", 1 ], [ "c", 3 ], [ "e", 5 ] ]
 ```
 
 <br>
@@ -49,6 +41,7 @@ var x = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+
 
 [rejectAt]: https://github.com/nodef/extra-entries/wiki/rejectAt
 [map]: https://github.com/nodef/extra-entries/wiki/map
